@@ -1,0 +1,23 @@
+DEBUG reset_start t=0
+DEBUG config row=0 t=105000
+DEBUG config row=1000 t=15105000
+DEBUG config row=2000 t=30105000
+DEBUG config row=3000 t=45105000
+DEBUG config row=4000 t=60105000
+DEBUG config row=5000 t=75105000
+DEBUG config row=6000 t=90105000
+DEBUG config row=7000 t=105105000
+DEBUG config row=8000 t=120105000
+DEBUG config row=9000 t=135105000
+DEBUG config row=10000 t=150105000
+DEBUG config row=11000 t=165105000
+DEBUG config row=12000 t=180105000
+DEBUG config row=13000 t=195105000
+DEBUG config row=14000 t=210105000
+DEBUG config row=15000 t=225105000
+DEBUG config row=16000 t=240105000
+DEBUG config row=17000 t=255105000
+DEBUG config row=18000 t=270105000
+LUT4_CONFIG_DONE rows=18784
+FATAL: /mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut4/lut4_001/tb.v:90: LUT4_FAIL case=lut4_001 mismatched_rows=8
+       Time: 283465000 Scope: tb

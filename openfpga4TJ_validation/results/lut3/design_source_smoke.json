@@ -1,0 +1,71 @@
+{
+  "scope": "Logical design.v plus delivered LUT primitive; separate from full-fabric acceptance",
+  "pass": true,
+  "primitive_model_sha256": "e544e0912fa36278ac3d1b0e5910debc079a1f5010e1c552368641d2c9da5c91",
+  "cases": [
+    {
+      "case_id": "lut3_001",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "eba156bd9df33db7f8a658859c44c3bfa1c7095241087d4e19890377b924d2d1",
+      "expected_sha256": "e7bb04724fece7dc76390b6b8a66be6d92325320d245d0be17168eb8d8919a4c"
+    },
+    {
+      "case_id": "lut3_002",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "34d651eedc6204dbd7405ff3016d34c249f6ceb4033e5c0d76289749a604dbdc",
+      "expected_sha256": "7fbd98688203640af10b9d58537deebad01372db61c30ae199adcfc349d59559"
+    },
+    {
+      "case_id": "lut3_003",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "f65daab02022e65c51ea5737801cdba0c7c3eca84beddebbe2e8c8f5d119feea",
+      "expected_sha256": "d033b936fdf5aec21386213a3badc770e63b37be5aa33ccc29f827d0c88fa103"
+    },
+    {
+      "case_id": "lut3_004",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "04f0725cc952d810dd4821ae49fd32c6d5b049ecabb1face347f693c7042ad56",
+      "expected_sha256": "89c0b254de74d296a781720de006f4d8d43482408afd91a6e95134da9d1c15f7"
+    },
+    {
+      "case_id": "lut3_005",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "eba156bd9df33db7f8a658859c44c3bfa1c7095241087d4e19890377b924d2d1",
+      "expected_sha256": "e7bb04724fece7dc76390b6b8a66be6d92325320d245d0be17168eb8d8919a4c"
+    },
+    {
+      "case_id": "lut3_006",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "34d651eedc6204dbd7405ff3016d34c249f6ceb4033e5c0d76289749a604dbdc",
+      "expected_sha256": "7fbd98688203640af10b9d58537deebad01372db61c30ae199adcfc349d59559"
+    },
+    {
+      "case_id": "lut3_007",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "f65daab02022e65c51ea5737801cdba0c7c3eca84beddebbe2e8c8f5d119feea",
+      "expected_sha256": "d033b936fdf5aec21386213a3badc770e63b37be5aa33ccc29f827d0c88fa103"
+    },
+    {
+      "case_id": "lut3_008",
+      "pass": true,
+      "rows": 8,
+      "bit_comparisons": 960,
+      "design_sha256": "04f0725cc952d810dd4821ae49fd32c6d5b049ecabb1face347f693c7042ad56",
+      "expected_sha256": "89c0b254de74d296a781720de006f4d8d43482408afd91a6e95134da9d1c15f7"
+    }
+  ]
+}

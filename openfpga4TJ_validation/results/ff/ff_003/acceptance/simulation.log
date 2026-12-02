@@ -1,0 +1,7 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/results/ff/ff_003/acceptance/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_003", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/results/ff/ff_003/acceptance", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=10", "+STIMULUS_ROWS=6421", "+DATA_SETUP_NS=10"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ff/ff_003/simulation
+FPGA_CONFIG_DONE rows=18784
+FF_PASS rows=6421 checks=1547461
+
+returncode: 0
+elapsed_seconds: 143.484656

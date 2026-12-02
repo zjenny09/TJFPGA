@@ -1,0 +1,7 @@
+read_verilog -lib "/mnt/d/openFPGA/openfpga4TJ_validation/sim/ram_primitive_sim.v"
+read_verilog "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ram/ram_002/design.v"
+hierarchy -check -top ram_test
+check
+stat
+write_blif "/mnt/d/openFPGA/openfpga4TJ_validation/work/ram/ram_002/synthesis/design.blif"
+write_json "/mnt/d/openFPGA/openfpga4TJ_validation/work/ram/ram_002/synthesis/design.json"

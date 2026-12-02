@@ -1,0 +1,8 @@
+iverilog -o compiled_alu8_mem256_top ./SRC/alu8_mem256_top_include_netlists.v -s alu8_mem256_top_top_formal_verification_random_tb -I ./SRC
+./alu8_mem256_top_output_verilog.v:234: error: Unknown module type: dual_port_ram
+./alu8_mem256_top_output_verilog.v:263: error: Unknown module type: dual_port_ram
+3 error(s) during elaboration.
+*** These modules were missing:
+        dual_port_ram referenced 2 times.
+***
+3

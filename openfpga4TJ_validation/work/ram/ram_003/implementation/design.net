@@ -1,0 +1,1524 @@
+<?xml version="1.0"?>
+<block name="design.net" instance="FPGA_packed_netlist[0]" architecture_id="SHA256:f0783e9670527055bfc896f82eea0ab33a130df834a6514fbc300b3c91544d47" atom_netlist_id="SHA256:4d4c774a2cee25688e40e741f33b9ea4f4fcaee6c5dc300348d3cfb4139c3455">
+	<inputs>clk waddr[0] waddr[1] waddr[2] waddr[3] waddr[4] waddr[5] waddr[6] waddr[7] waddr[8] waddr[9] waddr[10] waddr[11] raddr[0] raddr[1] raddr[2] raddr[3] raddr[4] raddr[5] raddr[6] raddr[7] raddr[8] raddr[9] raddr[10] raddr[11] data_in[0] data_in[1] data_in[2] data_in[3] data_in[4] data_in[5] data_in[6] data_in[7] data_in[8] data_in[9] data_in[10] data_in[11] data_in[12] data_in[13] data_in[14] data_in[15] data_in[16] data_in[17] data_in[18] data_in[19] data_in[20] data_in[21] data_in[22] data_in[23] wen[0] wen[1] wen[2] ren[0] ren[1] ren[2]</inputs>
+	<outputs>out:data_out[0] out:data_out[1] out:data_out[2] out:data_out[3] out:data_out[4] out:data_out[5] out:data_out[6] out:data_out[7] out:data_out[8] out:data_out[9] out:data_out[10] out:data_out[11] out:data_out[12] out:data_out[13] out:data_out[14] out:data_out[15] out:data_out[16] out:data_out[17] out:data_out[18] out:data_out[19] out:data_out[20] out:data_out[21] out:data_out[22] out:data_out[23]</outputs>
+	<clocks>clk</clocks>
+	<block name="data_out[0]" instance="memory[0]" mode="mem_16x8_dp">
+		<inputs>
+			<port name="waddr">waddr[0] waddr[1] waddr[2] waddr[3]</port>
+			<port name="raddr">raddr[0] raddr[1] raddr[2] raddr[3]</port>
+			<port name="d_in">data_in[0] data_in[1] data_in[2] data_in[3] data_in[4] data_in[5] data_in[6] data_in[7]</port>
+			<port name="wen">wen[0]</port>
+			<port name="ren">ren[0]</port>
+		</inputs>
+		<outputs>
+			<port name="d_out">mem_16x8_dp[0].d_out[0]-&gt;dataout mem_16x8_dp[0].d_out[1]-&gt;dataout mem_16x8_dp[0].d_out[2]-&gt;dataout mem_16x8_dp[0].d_out[3]-&gt;dataout mem_16x8_dp[0].d_out[4]-&gt;dataout mem_16x8_dp[0].d_out[5]-&gt;dataout mem_16x8_dp[0].d_out[6]-&gt;dataout mem_16x8_dp[0].d_out[7]-&gt;dataout</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="data_out[0]" instance="mem_16x8_dp[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="waddr">memory.waddr[0]-&gt;waddress memory.waddr[1]-&gt;waddress memory.waddr[2]-&gt;waddress memory.waddr[3]-&gt;waddress</port>
+				<port name="raddr">memory.raddr[0]-&gt;raddress memory.raddr[1]-&gt;raddress memory.raddr[2]-&gt;raddress memory.raddr[3]-&gt;raddress</port>
+				<port name="d_in">memory.d_in[0]-&gt;data_input memory.d_in[1]-&gt;data_input memory.d_in[2]-&gt;data_input memory.d_in[3]-&gt;data_input memory.d_in[4]-&gt;data_input memory.d_in[5]-&gt;data_input memory.d_in[6]-&gt;data_input memory.d_in[7]-&gt;data_input</port>
+				<port name="wen">memory.wen[0]-&gt;writeen</port>
+				<port name="ren">memory.ren[0]-&gt;readen</port>
+			</inputs>
+			<outputs>
+				<port name="d_out">data_out[0] data_out[1] data_out[2] data_out[3] data_out[4] data_out[5] data_out[6] data_out[7]</port>
+			</outputs>
+			<clocks>
+				<port name="clk">memory.clk[0]-&gt;clk</port>
+			</clocks>
+		</block>
+	</block>
+	<block name="data_out[8]" instance="memory[1]" mode="mem_16x8_dp">
+		<inputs>
+			<port name="waddr">waddr[4] waddr[5] waddr[6] waddr[7]</port>
+			<port name="raddr">raddr[4] raddr[5] raddr[6] raddr[7]</port>
+			<port name="d_in">data_in[8] data_in[9] data_in[10] data_in[11] data_in[12] data_in[13] data_in[14] data_in[15]</port>
+			<port name="wen">wen[1]</port>
+			<port name="ren">ren[1]</port>
+		</inputs>
+		<outputs>
+			<port name="d_out">mem_16x8_dp[0].d_out[0]-&gt;dataout mem_16x8_dp[0].d_out[1]-&gt;dataout mem_16x8_dp[0].d_out[2]-&gt;dataout mem_16x8_dp[0].d_out[3]-&gt;dataout mem_16x8_dp[0].d_out[4]-&gt;dataout mem_16x8_dp[0].d_out[5]-&gt;dataout mem_16x8_dp[0].d_out[6]-&gt;dataout mem_16x8_dp[0].d_out[7]-&gt;dataout</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="data_out[8]" instance="mem_16x8_dp[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="waddr">memory.waddr[0]-&gt;waddress memory.waddr[1]-&gt;waddress memory.waddr[2]-&gt;waddress memory.waddr[3]-&gt;waddress</port>
+				<port name="raddr">memory.raddr[0]-&gt;raddress memory.raddr[1]-&gt;raddress memory.raddr[2]-&gt;raddress memory.raddr[3]-&gt;raddress</port>
+				<port name="d_in">memory.d_in[0]-&gt;data_input memory.d_in[1]-&gt;data_input memory.d_in[2]-&gt;data_input memory.d_in[3]-&gt;data_input memory.d_in[4]-&gt;data_input memory.d_in[5]-&gt;data_input memory.d_in[6]-&gt;data_input memory.d_in[7]-&gt;data_input</port>
+				<port name="wen">memory.wen[0]-&gt;writeen</port>
+				<port name="ren">memory.ren[0]-&gt;readen</port>
+			</inputs>
+			<outputs>
+				<port name="d_out">data_out[8] data_out[9] data_out[10] data_out[11] data_out[12] data_out[13] data_out[14] data_out[15]</port>
+			</outputs>
+			<clocks>
+				<port name="clk">memory.clk[0]-&gt;clk</port>
+			</clocks>
+		</block>
+	</block>
+	<block name="data_out[16]" instance="memory[2]" mode="mem_16x8_dp">
+		<inputs>
+			<port name="waddr">waddr[8] waddr[9] waddr[10] waddr[11]</port>
+			<port name="raddr">raddr[8] raddr[9] raddr[10] raddr[11]</port>
+			<port name="d_in">data_in[16] data_in[17] data_in[18] data_in[19] data_in[20] data_in[21] data_in[22] data_in[23]</port>
+			<port name="wen">wen[2]</port>
+			<port name="ren">ren[2]</port>
+		</inputs>
+		<outputs>
+			<port name="d_out">mem_16x8_dp[0].d_out[0]-&gt;dataout mem_16x8_dp[0].d_out[1]-&gt;dataout mem_16x8_dp[0].d_out[2]-&gt;dataout mem_16x8_dp[0].d_out[3]-&gt;dataout mem_16x8_dp[0].d_out[4]-&gt;dataout mem_16x8_dp[0].d_out[5]-&gt;dataout mem_16x8_dp[0].d_out[6]-&gt;dataout mem_16x8_dp[0].d_out[7]-&gt;dataout</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="data_out[16]" instance="mem_16x8_dp[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="waddr">memory.waddr[0]-&gt;waddress memory.waddr[1]-&gt;waddress memory.waddr[2]-&gt;waddress memory.waddr[3]-&gt;waddress</port>
+				<port name="raddr">memory.raddr[0]-&gt;raddress memory.raddr[1]-&gt;raddress memory.raddr[2]-&gt;raddress memory.raddr[3]-&gt;raddress</port>
+				<port name="d_in">memory.d_in[0]-&gt;data_input memory.d_in[1]-&gt;data_input memory.d_in[2]-&gt;data_input memory.d_in[3]-&gt;data_input memory.d_in[4]-&gt;data_input memory.d_in[5]-&gt;data_input memory.d_in[6]-&gt;data_input memory.d_in[7]-&gt;data_input</port>
+				<port name="wen">memory.wen[0]-&gt;writeen</port>
+				<port name="ren">memory.ren[0]-&gt;readen</port>
+			</inputs>
+			<outputs>
+				<port name="d_out">data_out[16] data_out[17] data_out[18] data_out[19] data_out[20] data_out[21] data_out[22] data_out[23]</port>
+			</outputs>
+			<clocks>
+				<port name="clk">memory.clk[0]-&gt;clk</port>
+			</clocks>
+		</block>
+	</block>
+	<block name="out:data_out[0]" instance="io[3]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[0]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[0]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[1]" instance="io[4]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[1]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[1]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[2]" instance="io[5]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[2]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[2]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[3]" instance="io[6]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[3]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[3]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[4]" instance="io[7]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[4]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[4]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[5]" instance="io[8]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[5]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[5]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[6]" instance="io[9]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[6]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[6]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[7]" instance="io[10]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[7]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[7]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[8]" instance="io[11]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[8]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[8]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[9]" instance="io[12]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[9]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[9]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[10]" instance="io[13]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[10]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[10]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[11]" instance="io[14]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[11]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[11]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[12]" instance="io[15]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[12]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[12]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[13]" instance="io[16]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[13]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[13]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[14]" instance="io[17]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[14]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[14]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[15]" instance="io[18]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[15]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[15]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[16]" instance="io[19]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[16]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[16]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[17]" instance="io[20]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[17]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[17]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[18]" instance="io[21]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[18]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[18]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[19]" instance="io[22]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[19]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[19]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[20]" instance="io[23]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[20]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[20]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[21]" instance="io[24]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[21]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[21]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[22]" instance="io[25]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[22]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[22]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:data_out[23]" instance="io[26]" mode="outpad">
+		<inputs>
+			<port name="outpad">data_out[23]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:data_out[23]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="clk" instance="io[27]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="clk" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">clk</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[0]" instance="io[28]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[1]" instance="io[29]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[2]" instance="io[30]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[3]" instance="io[31]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[4]" instance="io[32]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[5]" instance="io[33]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[5]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[5]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[6]" instance="io[34]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[6]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[6]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[7]" instance="io[35]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[7]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[7]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[8]" instance="io[36]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[8]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[8]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[9]" instance="io[37]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[9]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[9]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[10]" instance="io[38]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[10]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[10]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[11]" instance="io[39]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[11]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[11]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[0]" instance="io[40]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[1]" instance="io[41]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[2]" instance="io[42]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[3]" instance="io[43]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[4]" instance="io[44]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[5]" instance="io[45]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[5]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[5]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[6]" instance="io[46]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[6]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[6]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[7]" instance="io[47]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[7]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[7]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[8]" instance="io[48]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[8]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[8]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[9]" instance="io[49]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[9]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[9]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[10]" instance="io[50]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[10]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[10]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[11]" instance="io[51]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[11]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[11]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[0]" instance="io[52]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[1]" instance="io[53]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[2]" instance="io[54]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[3]" instance="io[55]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[4]" instance="io[56]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[5]" instance="io[57]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[5]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[5]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[6]" instance="io[58]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[6]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[6]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[7]" instance="io[59]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[7]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[7]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[8]" instance="io[60]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[8]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[8]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[9]" instance="io[61]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[9]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[9]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[10]" instance="io[62]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[10]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[10]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[11]" instance="io[63]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[11]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[11]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[12]" instance="io[64]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[12]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[12]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[13]" instance="io[65]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[13]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[13]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[14]" instance="io[66]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[14]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[14]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[15]" instance="io[67]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[15]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[15]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[16]" instance="io[68]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[16]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[16]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[17]" instance="io[69]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[17]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[17]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[18]" instance="io[70]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[18]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[18]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[19]" instance="io[71]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[19]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[19]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[20]" instance="io[72]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[20]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[20]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[21]" instance="io[73]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[21]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[21]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[22]" instance="io[74]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[22]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[22]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="data_in[23]" instance="io[75]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="data_in[23]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">data_in[23]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="wen[0]" instance="io[76]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="wen[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">wen[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="wen[1]" instance="io[77]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="wen[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">wen[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="wen[2]" instance="io[78]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="wen[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">wen[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="ren[0]" instance="io[79]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="ren[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">ren[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="ren[1]" instance="io[80]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="ren[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">ren[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="ren[2]" instance="io[81]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="ren[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">ren[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+</block>

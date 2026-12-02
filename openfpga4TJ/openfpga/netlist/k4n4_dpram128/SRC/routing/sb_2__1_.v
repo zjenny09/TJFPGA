@@ -1,0 +1,670 @@
+//-------------------------------------------
+//	FPGA Synthesizable Verilog Netlist
+//	Description: Verilog modules for Unique Switch Blocks[2][1]
+//	Author: Xifan TANG
+//	Organization: University of Utah
+//	Date: Sun Apr 26 19:42:04 2026
+//-------------------------------------------
+//----- Default net type -----
+`default_nettype none
+
+// ----- Verilog module for sb_2__1_ -----
+module sb_2__1_(pReset,
+                chany_top_in,
+                top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_4_,
+                top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_5_,
+                top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_6_,
+                top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_7_,
+                top_right_grid_left_width_0_height_0_subtile_0__pin_O_3_,
+                top_right_grid_left_width_0_height_0_subtile_0__pin_O_7_,
+                chanx_right_in,
+                right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_,
+                right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_6_,
+                right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_,
+                right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_,
+                chany_bottom_in,
+                bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_3_,
+                bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_7_,
+                bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_0_,
+                bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_1_,
+                bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_2_,
+                bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_3_,
+                enable,
+                address,
+                data_in,
+                chany_top_out,
+                chanx_right_out,
+                chany_bottom_out);
+//----- GLOBAL PORTS -----
+input [0:0] pReset;
+//----- INPUT PORTS -----
+input [0:17] chany_top_in;
+//----- INPUT PORTS -----
+input [0:0] top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_4_;
+//----- INPUT PORTS -----
+input [0:0] top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_5_;
+//----- INPUT PORTS -----
+input [0:0] top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_6_;
+//----- INPUT PORTS -----
+input [0:0] top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_7_;
+//----- INPUT PORTS -----
+input [0:0] top_right_grid_left_width_0_height_0_subtile_0__pin_O_3_;
+//----- INPUT PORTS -----
+input [0:0] top_right_grid_left_width_0_height_0_subtile_0__pin_O_7_;
+//----- INPUT PORTS -----
+input [0:17] chanx_right_in;
+//----- INPUT PORTS -----
+input [0:0] right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_;
+//----- INPUT PORTS -----
+input [0:0] right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_6_;
+//----- INPUT PORTS -----
+input [0:0] right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_;
+//----- INPUT PORTS -----
+input [0:0] right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_;
+//----- INPUT PORTS -----
+input [0:17] chany_bottom_in;
+//----- INPUT PORTS -----
+input [0:0] bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_3_;
+//----- INPUT PORTS -----
+input [0:0] bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_7_;
+//----- INPUT PORTS -----
+input [0:0] bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_0_;
+//----- INPUT PORTS -----
+input [0:0] bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_1_;
+//----- INPUT PORTS -----
+input [0:0] bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_2_;
+//----- INPUT PORTS -----
+input [0:0] bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_3_;
+//----- INPUT PORTS -----
+input [0:0] enable;
+//----- INPUT PORTS -----
+input [0:7] address;
+//----- INPUT PORTS -----
+input [0:0] data_in;
+//----- OUTPUT PORTS -----
+output [0:17] chany_top_out;
+//----- OUTPUT PORTS -----
+output [0:17] chanx_right_out;
+//----- OUTPUT PORTS -----
+output [0:17] chany_bottom_out;
+
+//----- BEGIN wire-connection ports -----
+//----- END wire-connection ports -----
+
+
+//----- BEGIN Registered ports -----
+//----- END Registered ports -----
+
+
+wire [0:27] decoder5to28_0_data_out;
+wire [0:1] mux_2level_tapbuf_size2_0_sram;
+wire [0:1] mux_2level_tapbuf_size2_0_sram_inv;
+wire [0:1] mux_2level_tapbuf_size2_1_sram;
+wire [0:1] mux_2level_tapbuf_size2_1_sram_inv;
+wire [0:1] mux_2level_tapbuf_size2_2_sram;
+wire [0:1] mux_2level_tapbuf_size2_2_sram_inv;
+wire [0:1] mux_2level_tapbuf_size2_3_sram;
+wire [0:1] mux_2level_tapbuf_size2_3_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_0_sram;
+wire [0:1] mux_2level_tapbuf_size3_0_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_1_sram;
+wire [0:1] mux_2level_tapbuf_size3_1_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_2_sram;
+wire [0:1] mux_2level_tapbuf_size3_2_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_3_sram;
+wire [0:1] mux_2level_tapbuf_size3_3_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_4_sram;
+wire [0:1] mux_2level_tapbuf_size3_4_sram_inv;
+wire [0:1] mux_2level_tapbuf_size3_5_sram;
+wire [0:1] mux_2level_tapbuf_size3_5_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_0_sram;
+wire [0:5] mux_2level_tapbuf_size4_0_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_1_sram;
+wire [0:5] mux_2level_tapbuf_size4_1_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_2_sram;
+wire [0:5] mux_2level_tapbuf_size4_2_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_3_sram;
+wire [0:5] mux_2level_tapbuf_size4_3_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_4_sram;
+wire [0:5] mux_2level_tapbuf_size4_4_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_5_sram;
+wire [0:5] mux_2level_tapbuf_size4_5_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_6_sram;
+wire [0:5] mux_2level_tapbuf_size4_6_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_7_sram;
+wire [0:5] mux_2level_tapbuf_size4_7_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_8_sram;
+wire [0:5] mux_2level_tapbuf_size4_8_sram_inv;
+wire [0:5] mux_2level_tapbuf_size4_9_sram;
+wire [0:5] mux_2level_tapbuf_size4_9_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_0_sram;
+wire [0:5] mux_2level_tapbuf_size5_0_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_1_sram;
+wire [0:5] mux_2level_tapbuf_size5_1_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_2_sram;
+wire [0:5] mux_2level_tapbuf_size5_2_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_3_sram;
+wire [0:5] mux_2level_tapbuf_size5_3_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_4_sram;
+wire [0:5] mux_2level_tapbuf_size5_4_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_5_sram;
+wire [0:5] mux_2level_tapbuf_size5_5_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_6_sram;
+wire [0:5] mux_2level_tapbuf_size5_6_sram_inv;
+wire [0:5] mux_2level_tapbuf_size5_7_sram;
+wire [0:5] mux_2level_tapbuf_size5_7_sram_inv;
+
+// ----- BEGIN Local short connections -----
+// ----- Local connection due to Wire 0 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[1] = chany_top_in[0];
+// ----- Local connection due to Wire 2 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[3] = chany_top_in[2];
+// ----- Local connection due to Wire 5 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[6] = chany_top_in[5];
+// ----- Local connection due to Wire 6 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[7] = chany_top_in[6];
+// ----- Local connection due to Wire 7 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[8] = chany_top_in[7];
+// ----- Local connection due to Wire 9 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[10] = chany_top_in[9];
+// ----- Local connection due to Wire 10 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[11] = chany_top_in[10];
+// ----- Local connection due to Wire 11 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[12] = chany_top_in[11];
+// ----- Local connection due to Wire 13 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[14] = chany_top_in[13];
+// ----- Local connection due to Wire 14 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[15] = chany_top_in[14];
+// ----- Local connection due to Wire 15 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 1 -----
+	assign chany_bottom_out[16] = chany_top_in[15];
+// ----- Local connection due to Wire 42 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 3 -----
+	assign chanx_right_out[17] = right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_[0];
+// ----- Local connection due to Wire 46 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[1] = chany_bottom_in[0];
+// ----- Local connection due to Wire 47 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chanx_right_out[16] = chany_bottom_in[1];
+// ----- Local connection due to Wire 48 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[3] = chany_bottom_in[2];
+// ----- Local connection due to Wire 49 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chanx_right_out[15] = chany_bottom_in[3];
+// ----- Local connection due to Wire 51 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[6] = chany_bottom_in[5];
+// ----- Local connection due to Wire 52 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[7] = chany_bottom_in[6];
+// ----- Local connection due to Wire 53 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[8] = chany_bottom_in[7];
+// ----- Local connection due to Wire 55 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[10] = chany_bottom_in[9];
+// ----- Local connection due to Wire 56 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[11] = chany_bottom_in[10];
+// ----- Local connection due to Wire 57 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[12] = chany_bottom_in[11];
+// ----- Local connection due to Wire 58 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chanx_right_out[12] = chany_bottom_in[12];
+// ----- Local connection due to Wire 59 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[14] = chany_bottom_in[13];
+// ----- Local connection due to Wire 60 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[15] = chany_bottom_in[14];
+// ----- Local connection due to Wire 61 -----
+// ----- Net source id 0 -----
+// ----- Net sink id 0 -----
+	assign chany_top_out[16] = chany_bottom_in[15];
+// ----- END Local short connections -----
+// ----- BEGIN Local output short connections -----
+// ----- END Local output short connections -----
+
+	mux_2level_tapbuf_size5 mux_top_track_0 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_4_, top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_7_, chanx_right_in[1], chanx_right_in[8], chanx_right_in[15]}),
+		.sram(mux_2level_tapbuf_size5_0_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_0_sram_inv[0:5]),
+		.out(chany_top_out[0]));
+
+	mux_2level_tapbuf_size5 mux_top_track_4 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_5_, top_right_grid_left_width_0_height_0_subtile_0__pin_O_3_, chanx_right_in[2], chanx_right_in[9], chanx_right_in[16]}),
+		.sram(mux_2level_tapbuf_size5_1_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_1_sram_inv[0:5]),
+		.out(chany_top_out[2]));
+
+	mux_2level_tapbuf_size5 mux_top_track_8 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_6_, top_right_grid_left_width_0_height_0_subtile_0__pin_O_7_, chanx_right_in[3], chanx_right_in[10], chanx_right_in[17]}),
+		.sram(mux_2level_tapbuf_size5_2_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_2_sram_inv[0:5]),
+		.out(chany_top_out[4]));
+
+	mux_2level_tapbuf_size5 mux_right_track_12 (
+		.in({chany_top_in[10], chany_top_in[16], right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_6_, right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_, chany_bottom_in[10]}),
+		.sram(mux_2level_tapbuf_size5_3_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_3_sram_inv[0:5]),
+		.out(chanx_right_out[6]));
+
+	mux_2level_tapbuf_size5 mux_right_track_14 (
+		.in({chany_top_in[11], chany_top_in[17], right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_, right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_, chany_bottom_in[11]}),
+		.sram(mux_2level_tapbuf_size5_4_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_4_sram_inv[0:5]),
+		.out(chanx_right_out[7]));
+
+	mux_2level_tapbuf_size5 mux_bottom_track_9 (
+		.in({chanx_right_in[3], chanx_right_in[10], chanx_right_in[17], bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_0_, bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_3_}),
+		.sram(mux_2level_tapbuf_size5_5_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_5_sram_inv[0:5]),
+		.out(chany_bottom_out[4]));
+
+	mux_2level_tapbuf_size5 mux_bottom_track_11 (
+		.in({chanx_right_in[2], chanx_right_in[9], chanx_right_in[16], bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_3_, bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_2_}),
+		.sram(mux_2level_tapbuf_size5_6_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_6_sram_inv[0:5]),
+		.out(chany_bottom_out[5]));
+
+	mux_2level_tapbuf_size5 mux_bottom_track_19 (
+		.in({chanx_right_in[1], chanx_right_in[8], chanx_right_in[15], bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_7_, bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_3_}),
+		.sram(mux_2level_tapbuf_size5_7_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size5_7_sram_inv[0:5]),
+		.out(chany_bottom_out[9]));
+
+	mux_2level_tapbuf_size5_mem mem_top_track_0 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[0]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_0_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_0_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_top_track_4 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[1]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_1_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_1_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_top_track_8 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[2]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_2_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_2_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_right_track_12 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[13]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_3_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_3_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_right_track_14 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[14]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_4_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_4_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_bottom_track_9 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[23]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_5_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_5_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_bottom_track_11 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[24]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_6_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_6_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size5_mem mem_bottom_track_19 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[25]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size5_7_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size5_7_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4 mux_top_track_10 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_4_, top_right_grid_left_width_0_height_0_subtile_0__pin_O_3_, chanx_right_in[4], chanx_right_in[11]}),
+		.sram(mux_2level_tapbuf_size4_0_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_0_sram_inv[0:5]),
+		.out(chany_top_out[5]));
+
+	mux_2level_tapbuf_size4 mux_top_track_18 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_5_, top_right_grid_left_width_0_height_0_subtile_0__pin_O_7_, chanx_right_in[5], chanx_right_in[12]}),
+		.sram(mux_2level_tapbuf_size4_1_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_1_sram_inv[0:5]),
+		.out(chany_top_out[9]));
+
+	mux_2level_tapbuf_size4 mux_top_track_34 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_7_, chanx_right_in[0], chanx_right_in[7], chanx_right_in[14]}),
+		.sram(mux_2level_tapbuf_size4_2_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_2_sram_inv[0:5]),
+		.out(chany_top_out[17]));
+
+	mux_2level_tapbuf_size4 mux_right_track_2 (
+		.in({chany_top_in[1:2], right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_6_, chany_bottom_in[2]}),
+		.sram(mux_2level_tapbuf_size4_3_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_3_sram_inv[0:5]),
+		.out(chanx_right_out[1]));
+
+	mux_2level_tapbuf_size4 mux_right_track_4 (
+		.in({chany_top_in[3], chany_top_in[5], right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_, chany_bottom_in[5]}),
+		.sram(mux_2level_tapbuf_size4_4_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_4_sram_inv[0:5]),
+		.out(chanx_right_out[2]));
+
+	mux_2level_tapbuf_size4 mux_right_track_6 (
+		.in({chany_top_in[4], chany_top_in[6], right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_, chany_bottom_in[6]}),
+		.sram(mux_2level_tapbuf_size4_5_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_5_sram_inv[0:5]),
+		.out(chanx_right_out[3]));
+
+	mux_2level_tapbuf_size4 mux_right_track_10 (
+		.in({chany_top_in[9], chany_top_in[12], right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_, chany_bottom_in[9]}),
+		.sram(mux_2level_tapbuf_size4_6_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_6_sram_inv[0:5]),
+		.out(chanx_right_out[5]));
+
+	mux_2level_tapbuf_size4 mux_bottom_track_1 (
+		.in({chanx_right_in[5], chanx_right_in[12], bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_3_, bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_1_}),
+		.sram(mux_2level_tapbuf_size4_7_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_7_sram_inv[0:5]),
+		.out(chany_bottom_out[0]));
+
+	mux_2level_tapbuf_size4 mux_bottom_track_5 (
+		.in({chanx_right_in[4], chanx_right_in[11], bottom_right_grid_left_width_0_height_0_subtile_0__pin_O_7_, bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_2_}),
+		.sram(mux_2level_tapbuf_size4_8_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_8_sram_inv[0:5]),
+		.out(chany_bottom_out[2]));
+
+	mux_2level_tapbuf_size4 mux_bottom_track_27 (
+		.in({chanx_right_in[0], chanx_right_in[7], chanx_right_in[14], bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_0_}),
+		.sram(mux_2level_tapbuf_size4_9_sram[0:5]),
+		.sram_inv(mux_2level_tapbuf_size4_9_sram_inv[0:5]),
+		.out(chany_bottom_out[13]));
+
+	mux_2level_tapbuf_size4_mem mem_top_track_10 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[3]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_0_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_0_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_top_track_18 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[4]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_1_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_1_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_top_track_34 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[6]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_2_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_2_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_right_track_2 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[8]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_3_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_3_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_right_track_4 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[9]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_4_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_4_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_right_track_6 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[10]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_5_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_5_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_right_track_10 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[12]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_6_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_6_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_bottom_track_1 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[21]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_7_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_7_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_bottom_track_5 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[22]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_8_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_8_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size4_mem mem_bottom_track_27 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[26]),
+		.address(address[0:2]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size4_9_sram[0:5]),
+		.mem_outb(mux_2level_tapbuf_size4_9_sram_inv[0:5]));
+
+	mux_2level_tapbuf_size3 mux_top_track_26 (
+		.in({top_left_grid_right_width_0_height_1_subtile_0__pin_d_out_6_, chanx_right_in[6], chanx_right_in[13]}),
+		.sram(mux_2level_tapbuf_size3_0_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_0_sram_inv[0:1]),
+		.out(chany_top_out[13]));
+
+	mux_2level_tapbuf_size3 mux_right_track_0 (
+		.in({chany_top_in[0], right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_, chany_bottom_in[0]}),
+		.sram(mux_2level_tapbuf_size3_1_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_1_sram_inv[0:1]),
+		.out(chanx_right_out[0]));
+
+	mux_2level_tapbuf_size3 mux_right_track_8 (
+		.in({chany_top_in[7:8], chany_bottom_in[7]}),
+		.sram(mux_2level_tapbuf_size3_2_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_2_sram_inv[0:1]),
+		.out(chanx_right_out[4]));
+
+	mux_2level_tapbuf_size3 mux_right_track_16 (
+		.in({chany_top_in[13], right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_, chany_bottom_in[13]}),
+		.sram(mux_2level_tapbuf_size3_3_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_3_sram_inv[0:1]),
+		.out(chanx_right_out[8]));
+
+	mux_2level_tapbuf_size3 mux_right_track_20 (
+		.in({chany_top_in[15], chany_bottom_in[15], chany_bottom_in[17]}),
+		.sram(mux_2level_tapbuf_size3_4_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_4_sram_inv[0:1]),
+		.out(chanx_right_out[10]));
+
+	mux_2level_tapbuf_size3 mux_bottom_track_35 (
+		.in({chanx_right_in[6], chanx_right_in[13], bottom_left_grid_right_width_0_height_0_subtile_0__pin_d_out_1_}),
+		.sram(mux_2level_tapbuf_size3_5_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size3_5_sram_inv[0:1]),
+		.out(chany_bottom_out[17]));
+
+	mux_2level_tapbuf_size3_mem mem_top_track_26 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[5]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_0_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_0_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size3_mem mem_right_track_0 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[7]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_1_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_1_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size3_mem mem_right_track_8 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[11]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_2_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_2_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size3_mem mem_right_track_16 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[15]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_3_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_3_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size3_mem mem_right_track_20 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[17]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_4_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_4_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size3_mem mem_bottom_track_35 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[27]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size3_5_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size3_5_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size2 mux_right_track_18 (
+		.in({chany_top_in[14], chany_bottom_in[14]}),
+		.sram(mux_2level_tapbuf_size2_0_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size2_0_sram_inv[0:1]),
+		.out(chanx_right_out[9]));
+
+	mux_2level_tapbuf_size2 mux_right_track_22 (
+		.in({right_top_grid_bottom_width_0_height_0_subtile_0__pin_O_2_, chany_bottom_in[16]}),
+		.sram(mux_2level_tapbuf_size2_1_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size2_1_sram_inv[0:1]),
+		.out(chanx_right_out[11]));
+
+	mux_2level_tapbuf_size2 mux_right_track_26 (
+		.in({right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_0_, chany_bottom_in[8]}),
+		.sram(mux_2level_tapbuf_size2_2_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size2_2_sram_inv[0:1]),
+		.out(chanx_right_out[13]));
+
+	mux_2level_tapbuf_size2 mux_right_track_28 (
+		.in({right_bottom_grid_top_width_0_height_0_subtile_0__pin_O_4_, chany_bottom_in[4]}),
+		.sram(mux_2level_tapbuf_size2_3_sram[0:1]),
+		.sram_inv(mux_2level_tapbuf_size2_3_sram_inv[0:1]),
+		.out(chanx_right_out[14]));
+
+	mux_2level_tapbuf_size2_mem mem_right_track_18 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[16]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size2_0_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size2_0_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size2_mem mem_right_track_22 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[18]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size2_1_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size2_1_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size2_mem mem_right_track_26 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[19]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size2_2_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size2_2_sram_inv[0:1]));
+
+	mux_2level_tapbuf_size2_mem mem_right_track_28 (
+		.pReset(pReset),
+		.enable(decoder5to28_0_data_out[20]),
+		.address(address[0]),
+		.data_in(data_in),
+		.mem_out(mux_2level_tapbuf_size2_3_sram[0:1]),
+		.mem_outb(mux_2level_tapbuf_size2_3_sram_inv[0:1]));
+
+	decoder5to28 decoder5to28_0_ (
+		.enable(enable),
+		.address(address[3:7]),
+		.data_out(decoder5to28_0_data_out[0:27]));
+
+endmodule
+// ----- END Verilog module for sb_2__1_ -----
+
+//----- Default net type -----
+`default_nettype wire
+
+
+

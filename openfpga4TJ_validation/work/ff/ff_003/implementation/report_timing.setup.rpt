@@ -1,0 +1,3013 @@
+#Timing report of worst 100 path(s)
+# Unit scale: 1e-09 seconds
+# Output precision: 3
+
+#Path 1
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[170].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[170].in[0] (.names)                                            0.745     0.745
+d[170].out[0] (.names)                                           0.235     0.980
+q[170].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[170].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 2
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[168].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[168].in[0] (.names)                                            0.745     0.745
+d[168].out[0] (.names)                                           0.235     0.980
+q[168].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[168].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 3
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[172].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[172].in[0] (.names)                                            0.745     0.745
+d[172].out[0] (.names)                                           0.235     0.980
+q[172].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[172].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 4
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[166].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[166].in[0] (.names)                                            0.745     0.745
+d[166].out[0] (.names)                                           0.235     0.980
+q[166].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[166].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 5
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[164].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[164].in[0] (.names)                                            0.745     0.745
+d[164].out[0] (.names)                                           0.235     0.980
+q[164].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[164].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 6
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[174].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[174].in[0] (.names)                                            0.745     0.745
+d[174].out[0] (.names)                                           0.235     0.980
+q[174].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[174].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 7
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[162].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[162].in[0] (.names)                                            0.745     0.745
+d[162].out[0] (.names)                                           0.235     0.980
+q[162].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[162].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 8
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[160].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[160].in[0] (.names)                                            0.745     0.745
+d[160].out[0] (.names)                                           0.235     0.980
+q[160].D[0] (.latch)                                             0.000     0.980
+data arrival time                                                          0.980
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[160].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.980
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.004
+
+
+#Path 9
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[220].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[220].in[0] (.names)                                            0.712     0.712
+d[220].out[0] (.names)                                           0.235     0.947
+q[220].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[220].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 10
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[218].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[218].in[0] (.names)                                            0.712     0.712
+d[218].out[0] (.names)                                           0.235     0.947
+q[218].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[218].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 11
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[222].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[222].in[0] (.names)                                            0.712     0.712
+d[222].out[0] (.names)                                           0.235     0.947
+q[222].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[222].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 12
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[216].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[216].in[0] (.names)                                            0.712     0.712
+d[216].out[0] (.names)                                           0.235     0.947
+q[216].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[216].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 13
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[214].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[214].in[0] (.names)                                            0.712     0.712
+d[214].out[0] (.names)                                           0.235     0.947
+q[214].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[214].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 14
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[212].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[212].in[0] (.names)                                            0.712     0.712
+d[212].out[0] (.names)                                           0.235     0.947
+q[212].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[212].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 15
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[210].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[210].in[0] (.names)                                            0.712     0.712
+d[210].out[0] (.names)                                           0.235     0.947
+q[210].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[210].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 16
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[208].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[208].in[0] (.names)                                            0.712     0.712
+d[208].out[0] (.names)                                           0.235     0.947
+q[208].D[0] (.latch)                                             0.000     0.947
+data arrival time                                                          0.947
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[208].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.947
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.971
+
+
+#Path 17
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[62].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[62].in[0] (.names)                                             0.708     0.708
+d[62].out[0] (.names)                                            0.235     0.943
+q[62].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[62].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 18
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[60].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[60].in[0] (.names)                                             0.708     0.708
+d[60].out[0] (.names)                                            0.235     0.943
+q[60].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[60].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 19
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[48].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[48].in[0] (.names)                                             0.708     0.708
+d[48].out[0] (.names)                                            0.235     0.943
+q[48].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[48].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 20
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[50].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[50].in[0] (.names)                                             0.708     0.708
+d[50].out[0] (.names)                                            0.235     0.943
+q[50].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[50].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 21
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[52].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[52].in[0] (.names)                                             0.708     0.708
+d[52].out[0] (.names)                                            0.235     0.943
+q[52].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[52].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 22
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[58].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[58].in[0] (.names)                                             0.708     0.708
+d[58].out[0] (.names)                                            0.235     0.943
+q[58].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[58].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 23
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[54].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[54].in[0] (.names)                                             0.708     0.708
+d[54].out[0] (.names)                                            0.235     0.943
+q[54].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[54].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 24
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[56].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[56].in[0] (.names)                                             0.708     0.708
+d[56].out[0] (.names)                                            0.235     0.943
+q[56].D[0] (.latch)                                              0.000     0.943
+data arrival time                                                          0.943
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[56].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.943
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.967
+
+
+#Path 25
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[106].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[106].in[0] (.names)                                            0.694     0.694
+d[106].out[0] (.names)                                           0.235     0.929
+q[106].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[106].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 26
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[108].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[108].in[0] (.names)                                            0.694     0.694
+d[108].out[0] (.names)                                           0.235     0.929
+q[108].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[108].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 27
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[104].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[104].in[0] (.names)                                            0.694     0.694
+d[104].out[0] (.names)                                           0.235     0.929
+q[104].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[104].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 28
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[96].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[96].in[0] (.names)                                             0.694     0.694
+d[96].out[0] (.names)                                            0.235     0.929
+q[96].D[0] (.latch)                                              0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[96].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 29
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[102].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[102].in[0] (.names)                                            0.694     0.694
+d[102].out[0] (.names)                                           0.235     0.929
+q[102].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[102].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 30
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[98].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[98].in[0] (.names)                                             0.694     0.694
+d[98].out[0] (.names)                                            0.235     0.929
+q[98].D[0] (.latch)                                              0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[98].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 31
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[110].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[110].in[0] (.names)                                            0.694     0.694
+d[110].out[0] (.names)                                           0.235     0.929
+q[110].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[110].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 32
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[100].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[100].in[0] (.names)                                            0.694     0.694
+d[100].out[0] (.names)                                           0.235     0.929
+q[100].D[0] (.latch)                                             0.000     0.929
+data arrival time                                                          0.929
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[100].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.929
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.952
+
+
+#Path 33
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[204].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[204].in[0] (.names)                                            0.691     0.691
+d[204].out[0] (.names)                                           0.235     0.926
+q[204].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[204].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 34
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[198].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[198].in[0] (.names)                                            0.691     0.691
+d[198].out[0] (.names)                                           0.235     0.926
+q[198].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[198].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 35
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[206].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[206].in[0] (.names)                                            0.691     0.691
+d[206].out[0] (.names)                                           0.235     0.926
+q[206].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[206].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 36
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[184].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[184].in[0] (.names)                                            0.691     0.691
+d[184].out[0] (.names)                                           0.235     0.926
+q[184].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[184].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 37
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[221].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[221].in[0] (.names)                                            0.691     0.691
+d[221].out[0] (.names)                                           0.235     0.926
+q[221].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[221].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 38
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[182].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[182].in[0] (.names)                                            0.691     0.691
+d[182].out[0] (.names)                                           0.235     0.926
+q[182].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[182].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 39
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[200].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[200].in[0] (.names)                                            0.691     0.691
+d[200].out[0] (.names)                                           0.235     0.926
+q[200].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[200].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 40
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[180].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[180].in[0] (.names)                                            0.691     0.691
+d[180].out[0] (.names)                                           0.235     0.926
+q[180].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[180].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 41
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[178].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[178].in[0] (.names)                                            0.691     0.691
+d[178].out[0] (.names)                                           0.235     0.926
+q[178].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[178].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 42
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[176].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[176].in[0] (.names)                                            0.691     0.691
+d[176].out[0] (.names)                                           0.235     0.926
+q[176].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[176].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 43
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[202].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[202].in[0] (.names)                                            0.691     0.691
+d[202].out[0] (.names)                                           0.235     0.926
+q[202].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[202].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 44
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[196].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[196].in[0] (.names)                                            0.691     0.691
+d[196].out[0] (.names)                                           0.235     0.926
+q[196].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[196].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 45
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[194].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[194].in[0] (.names)                                            0.691     0.691
+d[194].out[0] (.names)                                           0.235     0.926
+q[194].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[194].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 46
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[192].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[192].in[0] (.names)                                            0.691     0.691
+d[192].out[0] (.names)                                           0.235     0.926
+q[192].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[192].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 47
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[190].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[190].in[0] (.names)                                            0.691     0.691
+d[190].out[0] (.names)                                           0.235     0.926
+q[190].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[190].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 48
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[225].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[225].in[0] (.names)                                            0.691     0.691
+d[225].out[0] (.names)                                           0.235     0.926
+q[225].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[225].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 49
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[188].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[188].in[0] (.names)                                            0.691     0.691
+d[188].out[0] (.names)                                           0.235     0.926
+q[188].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[188].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 50
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[211].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[211].in[0] (.names)                                            0.691     0.691
+d[211].out[0] (.names)                                           0.235     0.926
+q[211].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[211].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 51
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[186].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[186].in[0] (.names)                                            0.691     0.691
+d[186].out[0] (.names)                                           0.235     0.926
+q[186].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[186].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 52
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[213].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[213].in[0] (.names)                                            0.691     0.691
+d[213].out[0] (.names)                                           0.235     0.926
+q[213].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[213].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 53
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[215].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[215].in[0] (.names)                                            0.691     0.691
+d[215].out[0] (.names)                                           0.235     0.926
+q[215].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[215].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 54
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[223].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[223].in[0] (.names)                                            0.691     0.691
+d[223].out[0] (.names)                                           0.235     0.926
+q[223].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[223].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 55
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[217].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[217].in[0] (.names)                                            0.691     0.691
+d[217].out[0] (.names)                                           0.235     0.926
+q[217].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[217].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 56
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[219].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[219].in[0] (.names)                                            0.691     0.691
+d[219].out[0] (.names)                                           0.235     0.926
+q[219].D[0] (.latch)                                             0.000     0.926
+data arrival time                                                          0.926
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[219].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.926
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.949
+
+
+#Path 57
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[239].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[239].in[0] (.names)                                            0.690     0.690
+d[239].out[0] (.names)                                           0.235     0.925
+q[239].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[239].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 58
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[237].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[237].in[0] (.names)                                            0.690     0.690
+d[237].out[0] (.names)                                           0.235     0.925
+q[237].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[237].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 59
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[235].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[235].in[0] (.names)                                            0.690     0.690
+d[235].out[0] (.names)                                           0.235     0.925
+q[235].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[235].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 60
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[233].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[233].in[0] (.names)                                            0.690     0.690
+d[233].out[0] (.names)                                           0.235     0.925
+q[233].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[233].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 61
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[224].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[224].in[0] (.names)                                            0.690     0.690
+d[224].out[0] (.names)                                           0.235     0.925
+q[224].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[224].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 62
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[227].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[227].in[0] (.names)                                            0.690     0.690
+d[227].out[0] (.names)                                           0.235     0.925
+q[227].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[227].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 63
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[231].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[231].in[0] (.names)                                            0.690     0.690
+d[231].out[0] (.names)                                           0.235     0.925
+q[231].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[231].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 64
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[229].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[229].in[0] (.names)                                            0.690     0.690
+d[229].out[0] (.names)                                           0.235     0.925
+q[229].D[0] (.latch)                                             0.000     0.925
+data arrival time                                                          0.925
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[229].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.925
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.948
+
+
+#Path 65
+Startpoint: q[142].Q[0] (.latch clocked by clk)
+Endpoint  : q[144].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[142].clk[0] (.latch)                                           0.042     0.042
+q[142].Q[0] (.latch) [clock-to-output]                           0.124     0.166
+d[144].in[1] (.names)                                            0.517     0.684
+d[144].out[0] (.names)                                           0.235     0.919
+q[144].D[0] (.latch)                                             0.000     0.919
+data arrival time                                                          0.919
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[144].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.919
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.942
+
+
+#Path 66
+Startpoint: q[81].Q[0] (.latch clocked by clk)
+Endpoint  : q[83].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[81].clk[0] (.latch)                                            0.042     0.042
+q[81].Q[0] (.latch) [clock-to-output]                            0.124     0.166
+d[83].in[1] (.names)                                             0.506     0.673
+d[83].out[0] (.names)                                            0.235     0.908
+q[83].D[0] (.latch)                                              0.000     0.908
+data arrival time                                                          0.908
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[83].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.908
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.931
+
+
+#Path 67
+Startpoint: q[49].Q[0] (.latch clocked by clk)
+Endpoint  : q[51].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[49].clk[0] (.latch)                                            0.042     0.042
+q[49].Q[0] (.latch) [clock-to-output]                            0.124     0.166
+d[51].in[1] (.names)                                             0.499     0.665
+d[51].out[0] (.names)                                            0.235     0.900
+q[51].D[0] (.latch)                                              0.000     0.900
+data arrival time                                                          0.900
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[51].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.900
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.924
+
+
+#Path 68
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[146].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[146].in[0] (.names)                                            0.652     0.652
+d[146].out[0] (.names)                                           0.235     0.887
+q[146].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[146].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 69
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[148].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[148].in[0] (.names)                                            0.652     0.652
+d[148].out[0] (.names)                                           0.235     0.887
+q[148].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[148].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 70
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[150].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[150].in[0] (.names)                                            0.652     0.652
+d[150].out[0] (.names)                                           0.235     0.887
+q[150].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[150].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 71
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[152].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[152].in[0] (.names)                                            0.652     0.652
+d[152].out[0] (.names)                                           0.235     0.887
+q[152].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[152].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 72
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[154].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[154].in[0] (.names)                                            0.652     0.652
+d[154].out[0] (.names)                                           0.235     0.887
+q[154].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[154].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 73
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[156].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[156].in[0] (.names)                                            0.652     0.652
+d[156].out[0] (.names)                                           0.235     0.887
+q[156].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[156].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 74
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[158].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[158].in[0] (.names)                                            0.652     0.652
+d[158].out[0] (.names)                                           0.235     0.887
+q[158].D[0] (.latch)                                             0.000     0.887
+data arrival time                                                          0.887
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[158].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.887
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.911
+
+
+#Path 75
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[82].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[82].in[0] (.names)                                             0.650     0.650
+d[82].out[0] (.names)                                            0.235     0.885
+q[82].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[82].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 76
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[80].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[80].in[0] (.names)                                             0.650     0.650
+d[80].out[0] (.names)                                            0.235     0.885
+q[80].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[80].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 77
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[84].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[84].in[0] (.names)                                             0.650     0.650
+d[84].out[0] (.names)                                            0.235     0.885
+q[84].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[84].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 78
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[94].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[94].in[0] (.names)                                             0.650     0.650
+d[94].out[0] (.names)                                            0.235     0.885
+q[94].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[94].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 79
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[86].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[86].in[0] (.names)                                             0.650     0.650
+d[86].out[0] (.names)                                            0.235     0.885
+q[86].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[86].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 80
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[88].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[88].in[0] (.names)                                             0.650     0.650
+d[88].out[0] (.names)                                            0.235     0.885
+q[88].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[88].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 81
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[90].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[90].in[0] (.names)                                             0.650     0.650
+d[90].out[0] (.names)                                            0.235     0.885
+q[90].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[90].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 82
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[92].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[92].in[0] (.names)                                             0.650     0.650
+d[92].out[0] (.names)                                            0.235     0.885
+q[92].D[0] (.latch)                                              0.000     0.885
+data arrival time                                                          0.885
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[92].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.885
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.909
+
+
+#Path 83
+Startpoint: q[30].Q[0] (.latch clocked by clk)
+Endpoint  : q[32].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[30].clk[0] (.latch)                                            0.042     0.042
+q[30].Q[0] (.latch) [clock-to-output]                            0.124     0.166
+d[32].in[1] (.names)                                             0.482     0.649
+d[32].out[0] (.names)                                            0.235     0.884
+q[32].D[0] (.latch)                                              0.000     0.884
+data arrival time                                                          0.884
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[32].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.884
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.907
+
+
+#Path 84
+Startpoint: q[1].Q[0] (.latch clocked by clk)
+Endpoint  : q[3].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[1].clk[0] (.latch)                                             0.042     0.042
+q[1].Q[0] (.latch) [clock-to-output]                             0.124     0.166
+d[3].in[1] (.names)                                              0.475     0.642
+d[3].out[0] (.names)                                             0.235     0.877
+q[3].D[0] (.latch)                                               0.000     0.877
+data arrival time                                                          0.877
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[3].clk[0] (.latch)                                             0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.877
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.900
+
+
+#Path 85
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[78].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[78].in[0] (.names)                                             0.633     0.633
+d[78].out[0] (.names)                                            0.235     0.868
+q[78].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[78].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 86
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[76].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[76].in[0] (.names)                                             0.633     0.633
+d[76].out[0] (.names)                                            0.235     0.868
+q[76].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[76].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 87
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[64].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[64].in[0] (.names)                                             0.633     0.633
+d[64].out[0] (.names)                                            0.235     0.868
+q[64].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[64].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 88
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[66].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[66].in[0] (.names)                                             0.633     0.633
+d[66].out[0] (.names)                                            0.235     0.868
+q[66].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[66].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 89
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[74].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[74].in[0] (.names)                                             0.633     0.633
+d[74].out[0] (.names)                                            0.235     0.868
+q[74].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[74].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 90
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[68].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[68].in[0] (.names)                                             0.633     0.633
+d[68].out[0] (.names)                                            0.235     0.868
+q[68].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[68].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 91
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[72].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[72].in[0] (.names)                                             0.633     0.633
+d[72].out[0] (.names)                                            0.235     0.868
+q[72].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[72].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 92
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[70].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[70].in[0] (.names)                                             0.633     0.633
+d[70].out[0] (.names)                                            0.235     0.868
+q[70].D[0] (.latch)                                              0.000     0.868
+data arrival time                                                          0.868
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[70].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.868
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.891
+
+
+#Path 93
+Startpoint: q[145].Q[0] (.latch clocked by clk)
+Endpoint  : q[147].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[145].clk[0] (.latch)                                           0.042     0.042
+q[145].Q[0] (.latch) [clock-to-output]                           0.124     0.166
+d[147].in[1] (.names)                                            0.447     0.613
+d[147].out[0] (.names)                                           0.235     0.848
+q[147].D[0] (.latch)                                             0.000     0.848
+data arrival time                                                          0.848
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[147].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.848
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.872
+
+
+#Path 94
+Startpoint: q[126].Q[0] (.latch clocked by clk)
+Endpoint  : q[128].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[126].clk[0] (.latch)                                           0.042     0.042
+q[126].Q[0] (.latch) [clock-to-output]                           0.124     0.166
+d[128].in[1] (.names)                                            0.446     0.613
+d[128].out[0] (.names)                                           0.235     0.848
+q[128].D[0] (.latch)                                             0.000     0.848
+data arrival time                                                          0.848
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[128].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.848
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.871
+
+
+#Path 95
+Startpoint: q[17].Q[0] (.latch clocked by clk)
+Endpoint  : q[19].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[17].clk[0] (.latch)                                            0.042     0.042
+q[17].Q[0] (.latch) [clock-to-output]                            0.124     0.166
+d[19].in[1] (.names)                                             0.432     0.598
+d[19].out[0] (.names)                                            0.235     0.833
+q[19].D[0] (.latch)                                              0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[19].clk[0] (.latch)                                            0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#Path 96
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[120].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[120].in[0] (.names)                                            0.598     0.598
+d[120].out[0] (.names)                                           0.235     0.833
+q[120].D[0] (.latch)                                             0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[120].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#Path 97
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[118].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[118].in[0] (.names)                                            0.598     0.598
+d[118].out[0] (.names)                                           0.235     0.833
+q[118].D[0] (.latch)                                             0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[118].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#Path 98
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[116].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[116].in[0] (.names)                                            0.598     0.598
+d[116].out[0] (.names)                                           0.235     0.833
+q[116].D[0] (.latch)                                             0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[116].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#Path 99
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[114].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[114].in[0] (.names)                                            0.598     0.598
+d[114].out[0] (.names)                                           0.235     0.833
+q[114].D[0] (.latch)                                             0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[114].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#Path 100
+Startpoint: toggle.inpad[0] (.input clocked by clk)
+Endpoint  : q[122].D[0] (.latch clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+toggle.inpad[0] (.input)                                         0.000     0.000
+d[122].in[0] (.names)                                            0.598     0.598
+d[122].out[0] (.names)                                           0.235     0.833
+q[122].D[0] (.latch)                                             0.000     0.833
+data arrival time                                                          0.833
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+q[122].clk[0] (.latch)                                           0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.066    -0.024
+data required time                                                        -0.024
+--------------------------------------------------------------------------------
+data required time                                                        -0.024
+data arrival time                                                         -0.833
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.857
+
+
+#End of timing report

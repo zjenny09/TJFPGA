@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "purpose": "A one-bit corruption in a compressed design.v member must be rejected",
+  "member": "openfpga4TJ_validation/vectors/lut4/lut4_001/design.v",
+  "modified_archive_byte_offset": 5142336,
+  "verifier_returncode": 1,
+  "verifier_output": {
+    "error": "Bad CRC-32 for file 'openfpga4TJ_validation/vectors/lut4/lut4_001/design.v'",
+    "error_type": "BadZipFile",
+    "mode": "verify",
+    "pass": false
+  },
+  "stderr": "",
+  "original_archive_was_not_modified": true
+}

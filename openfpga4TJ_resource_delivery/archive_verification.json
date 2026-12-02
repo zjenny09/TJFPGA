@@ -1,0 +1,16 @@
+{
+  "archive": "D:\\openFPGA\\openfpga4TJ_resource_delivery\\openfpga4TJ_resource_vectors_v1.0.zip",
+  "archive_bytes": 13892881,
+  "case_count": 24,
+  "declared_file_count": 1346,
+  "execution_performed": false,
+  "external_sidecar_compared": true,
+  "file_count": 1347,
+  "manifest_member": "openfpga4TJ_validation/delivery_manifest.json",
+  "mode": "verify",
+  "pass": true,
+  "sha256": "6237e84a437253d940559c193c355a870b9970f28abd0834a45a346e86f78ccb",
+  "sha256_size_crc_verified": true,
+  "verification_command": "C:/Python314/python.exe scripts/package_resources.py --verify D:\\openFPGA\\openfpga4TJ_resource_delivery\\openfpga4TJ_resource_vectors_v1.0.zip",
+  "source": "Observed successful package_resources.py verification plus independent SHA256 sidecar comparison"
+}

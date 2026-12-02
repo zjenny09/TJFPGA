@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-24T07:56:07.028765+00:00",
+  "pass": true,
+  "archive": {
+    "file": "openfpga4TJ_resource_vectors_v1.0.zip",
+    "bytes": 13892881,
+    "sha256": "6237e84a437253d940559c193c355a870b9970f28abd0834a45a346e86f78ccb",
+    "sha256_size_crc_verified": true,
+    "external_sidecar_compared": true,
+    "file_count_including_manifest": 1347,
+    "uncompressed_file_bytes": 381458945,
+    "verification_report": "archive_verification.json",
+    "corruption_negative_control": "archive_negative_control.json",
+    "wsl_python38_verification_report": "archive_verification_wsl.json"
+  },
+  "original_formal_acceptance": {
+    "case_count": 24,
+    "family_counts": {
+      "lut4": 8,
+      "lut3": 8,
+      "ff": 4,
+      "ram": 4
+    },
+    "all_accepted_pass": true,
+    "all_mismatch_bits_zero": true,
+    "case_inventory": "delivery_inventory.csv",
+    "full_original_evidence": "Inside ZIP results/<family>/<case>/acceptance and corresponding suite result trees"
+  },
+  "extracted_archive_runtime_smoke": {
+    "case_count": 4,
+    "all_pass": true,
+    "all_mismatch_bits_zero": true,
+    "all_accepted_comparison_counts_matched": true,
+    "cases": [
+      {
+        "case_id": "lut4_001",
+        "family": "lut4",
+        "pass": true,
+        "integrity_pass": true,
+        "actual_comparisons": {
+          "pass": true,
+          "rows": 16,
+          "checks": 1920,
+          "mismatch_bits": 0,
+          "errors": []
+        },
+        "comparison_counts": {
+          "checks": 1920,
+          "memory_bit_comparisons": 0,
+          "state_bit_comparisons": 0,
+          "gpio_bit_comparisons": 1920
+        },
+        "expected_accepted_comparisons_matched": true,
+        "bitstream_sha256": "9316fed2294cc878d2be4ce2d6ade1b3ae9c15bb55ceb806c0983c56e44df948",
+        "elapsed_seconds": 247.53536875500004,
+        "result": "verification/lut4/lut4_001/result.json",
+        "evidence_files": [
+          {
+            "path": "verification/lut4/lut4_001/actual.csv",
+            "sha256": "48dd67153884b50ddfda43859bc66657dac04acbf8ee0f7845d2c9a66fa67c71",
+            "bytes": 1644
+          },
+          {
+            "path": "verification/lut4/lut4_001/compile.log",
+            "sha256": "1a3771f9e7facd6e8db49f42da53df12cd46000ed544593eca37171d957001ce",
+            "bytes": 858
+          },
+          {
+            "path": "verification/lut4/lut4_001/coverage.json",
+            "sha256": "97d11732a9bc1e1e576f29f08c804efaf1fd965f0ba90eeba6bbd6b21d0085a6",
+            "bytes": 830608
+          },
+          {
+            "path": "verification/lut4/lut4_001/mismatch.csv",
+            "sha256": "b8d149aa25585daf9194ba134cf3ad6217724447f6194b3ac20820603ab771c9",
+            "bytes": 55
+          },
+          {
+            "path": "verification/lut4/lut4_001/observed_luts.csv",
+            "sha256": "354d975fe78f654090a9809b80e05f1778fe010392ccd505aeafe55664cc6675",
+            "bytes": 716937
+          },
+          {
+            "path": "verification/lut4/lut4_001/simulation.log",
+            "sha256": "468a2a63808c18ae86fe43fad3b2c5168b6dbc5da7d148ee3d5c8598addc8ebd",
+            "bytes": 675
+          },
+          {
+            "path": "verification/lut4/lut4_001/result.json",
+            "sha256": "3a2cfa259795c52a5a576534ae7ef458b0549ed1ba3156229089648497fc1117",
+            "bytes": 869445
+          }
+        ],
+        "excluded_regenerable_outputs": [
+          {
+            "file": "simulation.vvp",
+            "reason": "Regenerable compiled simulation or waveform cache; not needed for evidence review"
+          }
+        ]
+      },
+      {
+        "case_id": "lut3_001",
+        "family": "lut3",
+        "pass": true,
+        "integrity_pass": true,
+        "actual_comparisons": {
+          "pass": true,
+          "rows": 8,
+          "checks": 960,
+          "mismatch_bits": 0,
+          "errors": []
+        },
+        "comparison_counts": {
+          "checks": 960,
+          "memory_bit_comparisons": 0,
+          "state_bit_comparisons": 0,
+          "gpio_bit_comparisons": 960
+        },
+        "expected_accepted_comparisons_matched": true,
+        "bitstream_sha256": "4036d8cfd206d7e85a0bf2f0688a8e8a19a3c90614fe5860e1360a76f6afa3be",
+        "elapsed_seconds": 256.011448966,
+        "result": "verification/lut3/lut3_001/result.json",
+        "evidence_files": [
+          {
+            "path": "verification/lut3/lut3_001/actual.csv",
+            "sha256": "398a0234952dfb812bf0c95ff23ddfaa9c22b7af92459fe38ac7a615eac8c25b",
+            "bytes": 846
+          },
+          {
+            "path": "verification/lut3/lut3_001/compile.log",
+            "sha256": "a4fc4a95c1525140c598d24edcd52b64a457e023d09c447c94a349202eaeea17",
+            "bytes": 858
+          },
+          {
+            "path": "verification/lut3/lut3_001/coverage.json",
+            "sha256": "2b46c5a6b43b35b0caebc196b7d669d51ed9572c2525a0c4bc46a75bd58cecd3",
+            "bytes": 458063
+          },
+          {
+            "path": "verification/lut3/lut3_001/mismatch.csv",
+            "sha256": "b8d149aa25585daf9194ba134cf3ad6217724447f6194b3ac20820603ab771c9",
+            "bytes": 55
+          },
+          {
+            "path": "verification/lut3/lut3_001/observed_luts.csv",
+            "sha256": "76b69e93e5e16d98e941d696a46bcaeaf32ca56346ffee1beb93a26825295bb7",
+            "bytes": 359102
+          },
+          {
+            "path": "verification/lut3/lut3_001/simulation.log",
+            "sha256": "a94b6ccca6bcdbc1f1ac4fdb24b061313a43dc3d108fac5318d4f66cd77484bf",
+            "bytes": 673
+          },
+          {
+            "path": "verification/lut3/lut3_001/result.json",
+            "sha256": "8b655de184323270067eb0504a89fab0d2bc0b0b440aba25a71902958e48cf64",
+            "bytes": 491197
+          }
+        ],
+        "excluded_regenerable_outputs": [
+          {
+            "file": "simulation.vvp",
+            "reason": "Regenerable compiled simulation or waveform cache; not needed for evidence review"
+          }
+        ]
+      },
+      {
+        "case_id": "ff_001",
+        "family": "ff",
+        "pass": true,
+        "integrity_pass": true,
+        "actual_comparisons": {
+          "pass": true,
+          "rows": 6421,
+          "state_rows": 6421,
+          "checks": 1547461,
+          "mismatch_bits": 0,
+          "errors": []
+        },
+        "comparison_counts": {
+          "checks": 1547461,
+          "gpio_bit_comparisons": 6421,
+          "state_bit_comparisons": 1541040,
+          "memory_bit_comparisons": 0
+        },
+        "expected_accepted_comparisons_matched": true,
+        "bitstream_sha256": "4c29430a8eb53a01ef8c9b13abee0824a9c02d29a7fdd9712857eb76000d3c39",
+        "elapsed_seconds": 254.46776415499994,
+        "result": "verification/ff/ff_001/result.json",
+        "evidence_files": [
+          {
+            "path": "verification/ff/ff_001/actual.csv",
+            "sha256": "3ef23c5d4206b8baecb5bb993df8cf2d1f81371d8231b9149b49dbbb0c4f69f9",
+            "bytes": 263433
+          },
+          {
+            "path": "verification/ff/ff_001/compile.log",
+            "sha256": "f61b29b704c0e58620064143fab31f63b7d914eb12103b408c35f8632e0df14c",
+            "bytes": 834
+          },
+          {
+            "path": "verification/ff/ff_001/coverage.json",
+            "sha256": "b1224f7c000fb1a4a263d3405d7478a309928c739a7d4631ad0c7fc512863b94",
+            "bytes": 152637
+          },
+          {
+            "path": "verification/ff/ff_001/mismatch.csv",
+            "sha256": "238a4d5896766a22bad138f3406dbd0079738eca02eee581b355c157e87c2f81",
+            "bytes": 59
+          },
+          {
+            "path": "verification/ff/ff_001/observed_ffs.csv",
+            "sha256": "5bb391529c59c3bb71fbf6ece4329e9ea9c20357b472f4a87d98de46380d830a",
+            "bytes": 2772825
+          },
+          {
+            "path": "verification/ff/ff_001/simulation.log",
+            "sha256": "a8b08a36075f306b3f205d9577abbb0ef21cf2c94e470d179254fe16ea8b2606",
+            "bytes": 705
+          },
+          {
+            "path": "verification/ff/ff_001/result.json",
+            "sha256": "471daebe01ec15f7b48da415f6e74b15650c52e4923defac9341e276591f1f72",
+            "bytes": 177993
+          }
+        ],
+        "excluded_regenerable_outputs": [
+          {
+            "file": "simulation.vvp",
+            "reason": "Regenerable compiled simulation or waveform cache; not needed for evidence review"
+          }
+        ]
+      },
+      {
+        "case_id": "ram_001",
+        "family": "ram",
+        "pass": true,
+        "integrity_pass": true,
+        "actual_comparisons": {
+          "pass": true,
+          "rows": 6480,
+          "state_rows": 6480,
+          "checks": 2627112,
+          "gpio_bit_comparisons": 153576,
+          "memory_bit_comparisons": 2473536,
+          "mismatch_bits": 0,
+          "errors": []
+        },
+        "comparison_counts": {
+          "checks": 2627112,
+          "gpio_bit_comparisons": 153576,
+          "state_bit_comparisons": 0,
+          "memory_bit_comparisons": 2473536
+        },
+        "expected_accepted_comparisons_matched": true,
+        "bitstream_sha256": "46a7965e0e95b8a0b25796753557c3a18613dfa2929cf9a4fdd70da8ff675457",
+        "elapsed_seconds": 291.9825670989999,
+        "result": "verification/ram/ram_001/result.json",
+        "evidence_files": [
+          {
+            "path": "verification/ram/ram_001/actual.csv",
+            "sha256": "91c339c5f7dc05d1a969bfaac128c0804c7421f201c03c4fbd061c3ff55f424a",
+            "bytes": 665739
+          },
+          {
+            "path": "verification/ram/ram_001/compile.log",
+            "sha256": "b06d916652b70fa2c2fbf960e05593e201200a7498c1403c0913060f683c8861",
+            "bytes": 846
+          },
+          {
+            "path": "verification/ram/ram_001/coverage.json",
+            "sha256": "1d3b469d1b2b05a177e315cd0fa89dd3ccb58333880f083d0b0613e3dd60d4f6",
+            "bytes": 114879
+          },
+          {
+            "path": "verification/ram/ram_001/mismatch.csv",
+            "sha256": "7ee188a0a1f0c55275a6fa734a2ee1a3b92c0533c0947d184485034ca1f06433",
+            "bytes": 51
+          },
+          {
+            "path": "verification/ram/ram_001/observed_rams.csv",
+            "sha256": "eb027d6a95a79f45c431b06df1e1f076cbae23601aebb10386e0d3c8209fa39a",
+            "bytes": 1515323
+          },
+          {
+            "path": "verification/ram/ram_001/simulation.log",
+            "sha256": "647701807747f2b0bd7cdd80adecb95b12831a4a226ce5be48ae460bfcb300ef",
+            "bytes": 804
+          },
+          {
+            "path": "verification/ram/ram_001/result.json",
+            "sha256": "561d00a415dbf8f60db7aba64be54d9677e13254c271943ba411a49aad7d29a8",
+            "bytes": 143081
+          }
+        ],
+        "excluded_regenerable_outputs": [
+          {
+            "file": "simulation.vvp",
+            "reason": "Regenerable compiled simulation or waveform cache; not needed for evidence review"
+          }
+        ]
+      }
+    ],
+    "temporary_extraction_directory_removed": true,
+    "all_24_cases_reexecuted_after_extraction": false,
+    "cache_exclusion_policy": "Regenerable .vvp/.vcd files omitted; raw comparison CSVs, coverage, result and logs retained"
+  },
+  "fixed_design_and_environment": {
+    "report": "frozen_environment_check.json",
+    "counts": {
+      "frozen_local_baseline": 66,
+      "frozen_original_sources": 66,
+      "iverilog_support_components": 39,
+      "tools": 4
+    },
+    "errors": [],
+    "manifest_sha256": "46f0bae9b76a3c00cf81e24327281379c8c4549003916f0f5a8d92d7e48db7d0",
+    "pass": true,
+    "source_root": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128",
+    "original_vector_and_suite_files_rechecked_unchanged": 352,
+    "fpga_design_or_parameters_modified": false,
+    "manifest_modified": false
+  },
+  "manual": {
+    "pdf": "资源测试向量说明书_v1.0.pdf",
+    "docx": "资源测试向量说明书_v1.0.docx",
+    "markdown": "资源测试向量说明书_v1.0.md",
+    "pdf_pages": 42,
+    "chapters": 16,
+    "appendices": 5,
+    "format_qa": "document_render_check.json",
+    "external_copies_match_archive": true,
+    "pdf_pages_visually_reviewed": [
+      15,
+      20,
+      26,
+      38
+    ],
+    "native_word_layout_rendered": false
+  },
+  "scope_limits": [
+    "Resource-vector delivery only; no dedicated interconnect-switch test suite.",
+    "Full-fabric digital simulation is not physical silicon/ATE execution or SDF timing signoff.",
+    "Existing pinned Ubuntu-20.04/WSL tools and original absolute support/source paths remain prerequisites; external installers and binaries are not bundled."
+  ],
+  "cleanup": {
+    "temporary_document_layout_probes_removed": true,
+    "temporary_corrupted_archive_removed": true,
+    "temporary_extraction_removed": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "comparison_source": "Each prior LUT4 acceptance result fingerprints",
+  "cases": [
+    {
+      "case_id": "lut4_001",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_002",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_003",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_004",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_005",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_006",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_007",
+      "case_and_artifacts_byte_identical": true
+    },
+    {
+      "case_id": "lut4_008",
+      "case_and_artifacts_byte_identical": true
+    }
+  ],
+  "runtime_regression": "results/lut4/lut4_001/lut3_compatibility/result.json"
+}

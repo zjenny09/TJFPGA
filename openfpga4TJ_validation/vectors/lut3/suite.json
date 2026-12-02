@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "resource_type": "lut3",
+  "requirements": {
+    "cases": 8,
+    "physical_sites": 120,
+    "physical_halves": 240,
+    "clb_tiles": 30,
+    "truth_bits": 1920,
+    "truth_bit_state_pairs": 3840,
+    "input_combinations_per_half": 8,
+    "mode": 1,
+    "per_case": {
+      "physical_sites": 60,
+      "physical_halves": 120,
+      "clb_tiles": 15,
+      "gpio_rows": 8,
+      "gpio_bit_comparisons": 960
+    }
+  },
+  "coverage_requirements": {
+    "cases": 8,
+    "physical_sites": 120,
+    "physical_halves": 240,
+    "clb_tiles": 30,
+    "truth_bits": 1920,
+    "truth_bit_state_pairs": 3840,
+    "input_combinations_per_half": 8,
+    "mode": 1,
+    "per_case": {
+      "physical_sites": 60,
+      "physical_halves": 120,
+      "clb_tiles": 15,
+      "gpio_rows": 8,
+      "gpio_bit_comparisons": 960
+    }
+  },
+  "groups": {
+    "A": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "B": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "lut3_001",
+      "init_hex": "B2",
+      "alternate_init_hex": "D4",
+      "group_id": "A",
+      "pattern_index": 0,
+      "path": "lut3_001/case.json"
+    },
+    {
+      "case_id": "lut3_002",
+      "init_hex": "D4",
+      "alternate_init_hex": "E8",
+      "group_id": "A",
+      "pattern_index": 1,
+      "path": "lut3_002/case.json"
+    },
+    {
+      "case_id": "lut3_003",
+      "init_hex": "E8",
+      "alternate_init_hex": "71",
+      "group_id": "A",
+      "pattern_index": 2,
+      "path": "lut3_003/case.json"
+    },
+    {
+      "case_id": "lut3_004",
+      "init_hex": "71",
+      "alternate_init_hex": "B2",
+      "group_id": "A",
+      "pattern_index": 3,
+      "path": "lut3_004/case.json"
+    },
+    {
+      "case_id": "lut3_005",
+      "init_hex": "B2",
+      "alternate_init_hex": "D4",
+      "group_id": "B",
+      "pattern_index": 0,
+      "path": "lut3_005/case.json"
+    },
+    {
+      "case_id": "lut3_006",
+      "init_hex": "D4",
+      "alternate_init_hex": "E8",
+      "group_id": "B",
+      "pattern_index": 1,
+      "path": "lut3_006/case.json"
+    },
+    {
+      "case_id": "lut3_007",
+      "init_hex": "E8",
+      "alternate_init_hex": "71",
+      "group_id": "B",
+      "pattern_index": 2,
+      "path": "lut3_007/case.json"
+    },
+    {
+      "case_id": "lut3_008",
+      "init_hex": "71",
+      "alternate_init_hex": "B2",
+      "group_id": "B",
+      "pattern_index": 3,
+      "path": "lut3_008/case.json"
+    }
+  ]
+}

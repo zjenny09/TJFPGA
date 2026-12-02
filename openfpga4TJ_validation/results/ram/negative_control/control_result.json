@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "actual_cli_exit_code": 1,
+  "cli_exit_evidence": "Observed public scripts/run_case.py command returned1 for the isolated negative configuration.",
+  "simulator_exit_code": 0,
+  "changed_configuration_data_bits": 1,
+  "configuration_records_loaded": 18784,
+  "gpio": 144,
+  "external_mismatch_rows": 6399,
+  "external_mismatch_bits": 6399,
+  "memory_mismatch_bits": 0,
+  "known_memory_bit_comparisons": 2473536,
+  "stimulus_rows": 6480,
+  "first_mismatch": {
+    "step": "81",
+    "phase": "march_initial_read0_capture",
+    "signal": "gpio",
+    "bit": "0",
+    "gpio": "144",
+    "actual": "z",
+    "expected": "0",
+    "reason": "unknown_or_high_z"
+  },
+  "lossless_binary_gpio_log": true,
+  "original_bitstream_unchanged": true,
+  "private_workspace_deleted": true,
+  "scope": "Consumer-visible output-loss self-check, not RAM storage fault injection or ATPG coverage.",
+  "evidence": "results/ram/negative_control/cli_rejection"
+}

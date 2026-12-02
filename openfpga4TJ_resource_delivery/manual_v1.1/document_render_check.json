@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "document_version": "v1.1",
+  "resource_vector_version": "v1.0",
+  "pass": true,
+  "source_characters": 55528,
+  "pdf_pages": 43,
+  "chapters": 16,
+  "appendices": 5,
+  "tables": 41,
+  "new_causal_sections": {
+    "1.5 总体设计原则：先建立因果链，再讨论覆盖率": [
+      4
+    ],
+    "8.5 为什么采用这组 LUT4 结构与八套图样": [
+      17
+    ],
+    "9.4 为什么分区域、区分 half，并先 discovery 再正式实现": [
+      19
+    ],
+    "10.7 为什么选 FF 链、XOR、五阶段和四种排列": [
+      22
+    ],
+    "11.6 为什么 RAM 必须组合这些程序，而不是只写一遍再读一遍": [
+      25
+    ],
+    "13.8 为什么验收同时要求功能、映射、完整性和负向对照": [
+      33
+    ]
+  },
+  "all_new_sections_in_markdown_docx_pdf": true,
+  "all_24_case_ids_and_bitstream_sha256s_present": true,
+  "pdf_and_docx_headers_match_document_version": true,
+  "out_of_page_text_spans": 0,
+  "missing_CJK_glyphs": [],
+  "visually_reviewed_final_pdf_pages": [
+    4,
+    17,
+    19,
+    22,
+    25,
+    33
+  ],
+  "native_Word_layout_rendered": false,
+  "word_check_scope": "DOCX ZIP CRC, XML structure, full text, case fingerprints and version header verified; no native Microsoft Word rendering available",
+  "files": {
+    "md": {
+      "file": "资源测试向量说明书_v1.1.md",
+      "sha256": "5b2a4f08b68ef22dc21c267f8952e662b88c7d62a6d21686bcc48fd09c1c3340",
+      "bytes": 98404
+    },
+    "docx": {
+      "file": "资源测试向量说明书_v1.1.docx",
+      "sha256": "bc1ce60a40599875684a93606bc97a062cd2131663b0476b01a25807e01d8f60",
+      "bytes": 93269
+    },
+    "pdf": {
+      "file": "资源测试向量说明书_v1.1.pdf",
+      "sha256": "dc613a98dc63d8c24238837a0af9c73c03a2cbe9cbea76e435dd2f00b0339f5a",
+      "bytes": 423858
+    }
+  }
+}

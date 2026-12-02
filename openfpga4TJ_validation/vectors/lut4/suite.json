@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "resource_type": "lut4",
+  "requirements": {
+    "cases": 8,
+    "physical_sites": 120,
+    "clb_tiles": 30,
+    "truth_bits": 1920,
+    "truth_bit_state_pairs": 3840,
+    "input_combinations_per_site": 16,
+    "mode": 0
+  },
+  "cases": [
+    {
+      "case_id": "lut4_001",
+      "init_hex": "659A",
+      "path": "lut4_001/case.json"
+    },
+    {
+      "case_id": "lut4_002",
+      "init_hex": "9A65",
+      "path": "lut4_002/case.json"
+    },
+    {
+      "case_id": "lut4_003",
+      "init_hex": "A74C",
+      "path": "lut4_003/case.json"
+    },
+    {
+      "case_id": "lut4_004",
+      "init_hex": "58B3",
+      "path": "lut4_004/case.json"
+    },
+    {
+      "case_id": "lut4_005",
+      "init_hex": "3687",
+      "path": "lut4_005/case.json"
+    },
+    {
+      "case_id": "lut4_006",
+      "init_hex": "C978",
+      "path": "lut4_006/case.json"
+    },
+    {
+      "case_id": "lut4_007",
+      "init_hex": "0ED9",
+      "path": "lut4_007/case.json"
+    },
+    {
+      "case_id": "lut4_008",
+      "init_hex": "F126",
+      "path": "lut4_008/case.json"
+    }
+  ]
+}

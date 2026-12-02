@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "purpose": "Deliberately flip only the data value of configuration frame 0; verify the external GPIO oracle rejects the wrong circuit. Not a production vector.",
+  "source_case": "lut4_001",
+  "source_bitstream_sha256": "9316fed2294cc878d2be4ce2d6ade1b3ae9c15bb55ceb806c0983c56e44df948",
+  "corrupted_bitstream_sha256": "b19614feaf7078f4cbb9a71534cf05bada71ae4c6ab1d43745df8ee3888c050f",
+  "address_unchanged": true,
+  "original_frame": "0000000000000000000001",
+  "corrupted_frame": "0000000000000000000000",
+  "exit_code": 0,
+  "elapsed_seconds": 120.84198120003566,
+  "compared_rows": 16,
+  "failed_rows": [
+    {
+      "step": "1",
+      "input_hex": "1",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "3",
+      "input_hex": "3",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "4",
+      "input_hex": "4",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "7",
+      "input_hex": "7",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "8",
+      "input_hex": "8",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "10",
+      "input_hex": "a",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "13",
+      "input_hex": "d",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    },
+    {
+      "step": "14",
+      "input_hex": "e",
+      "actual_hex": "ffff7fffffffffffffffffffffffff",
+      "expected_hex": "ffffffffffffffffffffffffffffff",
+      "mask_hex": "ffffffffffffffffffffffffffffff",
+      "match": "0"
+    }
+  ],
+  "expected_failure_observed": true,
+  "engine_exit_code_note": "Installed Icarus 10.3 returned 0 despite $fatal; the public runner additionally requires the PASS marker and independently compares every GPIO bit.",
+  "public_runner_exit_code": 1,
+  "public_runner_status": "fail",
+  "public_runner_mismatch_bits": 8,
+  "public_runner_evidence": "cli_rejection/result.json"
+}

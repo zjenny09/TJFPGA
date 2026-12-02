@@ -1,0 +1,36 @@
+# Limit this repository to the FPGA project, validation, and delivered artifacts.
+/*
+!/.gitignore
+!/.gitattributes
+!/openfpga4TJ/
+!/openfpga4TJ_validation/
+!/openfpga4TJ_resource_delivery/
+
+# The frozen manifest also checks this one original RAM model in the old tree.
+# Preserve its exact path without adding the unrelated QRPRJ projects.
+!/QRPRJ/
+/QRPRJ/**
+!/QRPRJ/test_for_openFPGA/
+!/QRPRJ/test_for_openFPGA/k4n4_dpram128_mixed/
+!/QRPRJ/test_for_openFPGA/k4n4_dpram128_mixed/cell_library/
+!/QRPRJ/test_for_openFPGA/k4n4_dpram128_mixed/cell_library/dpram128.v
+
+# Third-party installer; not part of the FPGA or its companion software.
+/openfpga4TJ/openfpga/Git-*.exe
+
+# Regenerable simulation and Python caches, not acceptance evidence.
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.pyc
+*.pyo
+__pycache__/
+
+# Installed Icarus symlinks point outside this repository; retain local config.
+/openfpga4TJ_validation/work/**/simulation/iverilog/*
+!/openfpga4TJ_validation/work/**/simulation/iverilog/vvp.conf
+
+# Malformed drive-path output directories from historical example runs.
+# Keep the useful bitstreams, constraints and reports in their parent outputs.
+/openfpga4TJ/openfpga/test*/output/E*/

@@ -1,0 +1,5 @@
+# Preserve frozen sources, bitstreams, CSVs and their recorded SHA256 hashes.
+* -text
+
+# The original archive contains unique GUI source and exceeds GitHub's file limit.
+openfpga4TJ/openfpga/k4n4_dpram128.zip filter=lfs diff=lfs merge=lfs -text

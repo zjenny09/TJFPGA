@@ -1,0 +1,2165 @@
+#Timing report of worst 78 path(s)
+# Unit scale: 1e-09 seconds
+# Output precision: 3
+
+#Path 1
+Startpoint: data_out[0].d_out[2] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[2].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[2] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[2].outpad[0] (.output)                              0.698     1.975
+data arrival time                                                          1.975
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.975
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.975
+
+
+#Path 2
+Startpoint: data_out[16].d_out[3] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[19].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[3] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[19].outpad[0] (.output)                             0.695     1.971
+data arrival time                                                          1.971
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.971
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.971
+
+
+#Path 3
+Startpoint: data_out[0].d_out[6] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[6].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[6] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[6].outpad[0] (.output)                              0.681     1.958
+data arrival time                                                          1.958
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.958
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.958
+
+
+#Path 4
+Startpoint: data_out[8].d_out[2] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[10].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[2] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[10].outpad[0] (.output)                             0.671     1.948
+data arrival time                                                          1.948
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.948
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.948
+
+
+#Path 5
+Startpoint: data_out[16].d_out[7] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[23].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[7] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[23].outpad[0] (.output)                             0.659     1.935
+data arrival time                                                          1.935
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.935
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.935
+
+
+#Path 6
+Startpoint: data_out[8].d_out[0] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[8].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[0] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[8].outpad[0] (.output)                              0.637     1.914
+data arrival time                                                          1.914
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.914
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.914
+
+
+#Path 7
+Startpoint: data_out[16].d_out[4] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[20].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[4] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[20].outpad[0] (.output)                             0.597     1.874
+data arrival time                                                          1.874
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.874
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.874
+
+
+#Path 8
+Startpoint: data_out[16].d_out[1] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[17].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[1] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[17].outpad[0] (.output)                             0.573     1.850
+data arrival time                                                          1.850
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.850
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.850
+
+
+#Path 9
+Startpoint: data_out[8].d_out[6] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[14].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[6] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[14].outpad[0] (.output)                             0.573     1.849
+data arrival time                                                          1.849
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.849
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.849
+
+
+#Path 10
+Startpoint: data_out[8].d_out[7] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[15].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[7] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[15].outpad[0] (.output)                             0.569     1.846
+data arrival time                                                          1.846
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.846
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.846
+
+
+#Path 11
+Startpoint: data_out[16].d_out[0] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[16].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[0] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[16].outpad[0] (.output)                             0.554     1.830
+data arrival time                                                          1.830
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.830
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.830
+
+
+#Path 12
+Startpoint: data_out[16].d_out[5] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[21].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[5] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[21].outpad[0] (.output)                             0.552     1.828
+data arrival time                                                          1.828
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.828
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.828
+
+
+#Path 13
+Startpoint: data_out[16].d_out[2] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[18].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[2] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[18].outpad[0] (.output)                             0.550     1.826
+data arrival time                                                          1.826
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.826
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.826
+
+
+#Path 14
+Startpoint: data_out[8].d_out[4] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[12].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[4] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[12].outpad[0] (.output)                             0.548     1.824
+data arrival time                                                          1.824
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.824
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.824
+
+
+#Path 15
+Startpoint: data_out[16].d_out[6] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[22].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+data_out[16].d_out[6] (dual_port_ram) [clock-to-output]          1.234     1.276
+out:data_out[22].outpad[0] (.output)                             0.532     1.809
+data arrival time                                                          1.809
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.809
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.809
+
+
+#Path 16
+Startpoint: data_out[8].d_out[1] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[9].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[1] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[9].outpad[0] (.output)                              0.532     1.808
+data arrival time                                                          1.808
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.808
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.808
+
+
+#Path 17
+Startpoint: data_out[0].d_out[3] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[3].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[3] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[3].outpad[0] (.output)                              0.523     1.800
+data arrival time                                                          1.800
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.800
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.800
+
+
+#Path 18
+Startpoint: data_out[0].d_out[5] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[5].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[5] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[5].outpad[0] (.output)                              0.487     1.763
+data arrival time                                                          1.763
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.763
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.763
+
+
+#Path 19
+Startpoint: data_out[8].d_out[3] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[11].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[3] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[11].outpad[0] (.output)                             0.485     1.761
+data arrival time                                                          1.761
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.761
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.761
+
+
+#Path 20
+Startpoint: data_out[0].d_out[7] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[7].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[7] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[7].outpad[0] (.output)                              0.468     1.744
+data arrival time                                                          1.744
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.744
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.744
+
+
+#Path 21
+Startpoint: wen[1].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].wen[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+wen[1].inpad[0] (.input)                                         0.000     0.000
+data_out[8].wen[0] (dual_port_ram)                               1.249     1.249
+data arrival time                                                          1.249
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.249
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.716
+
+
+#Path 22
+Startpoint: data_in[6].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[6] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[6].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[6] (dual_port_ram)                              1.247     1.247
+data arrival time                                                          1.247
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.247
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.714
+
+
+#Path 23
+Startpoint: data_out[0].d_out[0] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[0].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[0] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[0].outpad[0] (.output)                              0.412     1.688
+data arrival time                                                          1.688
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.688
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.688
+
+
+#Path 24
+Startpoint: waddr[7].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].waddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[7].inpad[0] (.input)                                       0.000     0.000
+data_out[8].waddr[3] (dual_port_ram)                             1.201     1.201
+data arrival time                                                          1.201
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.201
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.667
+
+
+#Path 25
+Startpoint: data_out[0].d_out[4] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[4].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[4] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[4].outpad[0] (.output)                              0.385     1.661
+data arrival time                                                          1.661
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.661
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.661
+
+
+#Path 26
+Startpoint: data_out[0].d_out[1] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[1].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[0].d_out[1] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[1].outpad[0] (.output)                              0.362     1.639
+data arrival time                                                          1.639
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.639
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.639
+
+
+#Path 27
+Startpoint: data_out[8].d_out[5] (dual_port_ram clocked by clk)
+Endpoint  : out:data_out[13].outpad[0] (.output clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+data_out[8].d_out[5] (dual_port_ram) [clock-to-output]           1.234     1.276
+out:data_out[13].outpad[0] (.output)                             0.344     1.620
+data arrival time                                                          1.620
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                         0.000
+data arrival time                                                         -1.620
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.620
+
+
+#Path 28
+Startpoint: raddr[5].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].raddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[5].inpad[0] (.input)                                       0.000     0.000
+data_out[8].raddr[1] (dual_port_ram)                             1.126     1.126
+data arrival time                                                          1.126
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.126
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.593
+
+
+#Path 29
+Startpoint: raddr[1].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].raddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[1].inpad[0] (.input)                                       0.000     0.000
+data_out[0].raddr[1] (dual_port_ram)                             1.097     1.097
+data arrival time                                                          1.097
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.097
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.564
+
+
+#Path 30
+Startpoint: waddr[0].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].waddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[0].inpad[0] (.input)                                       0.000     0.000
+data_out[0].waddr[0] (dual_port_ram)                             1.078     1.078
+data arrival time                                                          1.078
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.078
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.545
+
+
+#Path 31
+Startpoint: waddr[10].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].waddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[10].inpad[0] (.input)                                      0.000     0.000
+data_out[16].waddr[2] (dual_port_ram)                            1.049     1.049
+data arrival time                                                          1.049
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.049
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.516
+
+
+#Path 32
+Startpoint: waddr[2].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].waddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[2].inpad[0] (.input)                                       0.000     0.000
+data_out[0].waddr[2] (dual_port_ram)                             1.038     1.038
+data arrival time                                                          1.038
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.038
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.504
+
+
+#Path 33
+Startpoint: raddr[7].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].raddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[7].inpad[0] (.input)                                       0.000     0.000
+data_out[8].raddr[3] (dual_port_ram)                             1.017     1.017
+data arrival time                                                          1.017
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.017
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.484
+
+
+#Path 34
+Startpoint: wen[0].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].wen[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+wen[0].inpad[0] (.input)                                         0.000     0.000
+data_out[0].wen[0] (dual_port_ram)                               1.012     1.012
+data arrival time                                                          1.012
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.012
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.478
+
+
+#Path 35
+Startpoint: data_in[4].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[4] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[4].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[4] (dual_port_ram)                              1.004     1.004
+data arrival time                                                          1.004
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.004
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.470
+
+
+#Path 36
+Startpoint: raddr[9].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].raddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[9].inpad[0] (.input)                                       0.000     0.000
+data_out[16].raddr[1] (dual_port_ram)                            1.003     1.003
+data arrival time                                                          1.003
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -1.003
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.470
+
+
+#Path 37
+Startpoint: waddr[3].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].waddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[3].inpad[0] (.input)                                       0.000     0.000
+data_out[0].waddr[3] (dual_port_ram)                             0.995     0.995
+data arrival time                                                          0.995
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.995
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.461
+
+
+#Path 38
+Startpoint: data_in[14].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[6] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[14].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[6] (dual_port_ram)                              0.991     0.991
+data arrival time                                                          0.991
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.991
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.458
+
+
+#Path 39
+Startpoint: data_in[9].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[9].inpad[0] (.input)                                     0.000     0.000
+data_out[8].d_in[1] (dual_port_ram)                              0.989     0.989
+data arrival time                                                          0.989
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.989
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.456
+
+
+#Path 40
+Startpoint: waddr[4].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].waddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[4].inpad[0] (.input)                                       0.000     0.000
+data_out[8].waddr[0] (dual_port_ram)                             0.969     0.969
+data arrival time                                                          0.969
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.969
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.435
+
+
+#Path 41
+Startpoint: ren[1].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].ren[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+ren[1].inpad[0] (.input)                                         0.000     0.000
+data_out[8].ren[0] (dual_port_ram)                               0.967     0.967
+data arrival time                                                          0.967
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.967
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.434
+
+
+#Path 42
+Startpoint: raddr[4].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].raddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[4].inpad[0] (.input)                                       0.000     0.000
+data_out[8].raddr[0] (dual_port_ram)                             0.951     0.951
+data arrival time                                                          0.951
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.951
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.418
+
+
+#Path 43
+Startpoint: data_in[0].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[0].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[0] (dual_port_ram)                              0.949     0.949
+data arrival time                                                          0.949
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.949
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.416
+
+
+#Path 44
+Startpoint: data_in[12].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[4] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[12].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[4] (dual_port_ram)                              0.928     0.928
+data arrival time                                                          0.928
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.928
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.394
+
+
+#Path 45
+Startpoint: data_in[15].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[7] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[15].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[7] (dual_port_ram)                              0.923     0.923
+data arrival time                                                          0.923
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.923
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.390
+
+
+#Path 46
+Startpoint: data_in[3].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[3].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[3] (dual_port_ram)                              0.923     0.923
+data arrival time                                                          0.923
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.923
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.390
+
+
+#Path 47
+Startpoint: data_in[2].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[2].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[2] (dual_port_ram)                              0.919     0.919
+data arrival time                                                          0.919
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.919
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.385
+
+
+#Path 48
+Startpoint: raddr[2].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].raddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[2].inpad[0] (.input)                                       0.000     0.000
+data_out[0].raddr[2] (dual_port_ram)                             0.909     0.909
+data arrival time                                                          0.909
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.909
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.376
+
+
+#Path 49
+Startpoint: waddr[6].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].waddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[6].inpad[0] (.input)                                       0.000     0.000
+data_out[8].waddr[2] (dual_port_ram)                             0.909     0.909
+data arrival time                                                          0.909
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.909
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.376
+
+
+#Path 50
+Startpoint: data_in[8].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[8].inpad[0] (.input)                                     0.000     0.000
+data_out[8].d_in[0] (dual_port_ram)                              0.902     0.902
+data arrival time                                                          0.902
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.902
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.368
+
+
+#Path 51
+Startpoint: raddr[0].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].raddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[0].inpad[0] (.input)                                       0.000     0.000
+data_out[0].raddr[0] (dual_port_ram)                             0.882     0.882
+data arrival time                                                          0.882
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.882
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.349
+
+
+#Path 52
+Startpoint: data_in[13].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[5] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[13].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[5] (dual_port_ram)                              0.873     0.873
+data arrival time                                                          0.873
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.873
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.340
+
+
+#Path 53
+Startpoint: raddr[6].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].raddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[6].inpad[0] (.input)                                       0.000     0.000
+data_out[8].raddr[2] (dual_port_ram)                             0.858     0.858
+data arrival time                                                          0.858
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.858
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.324
+
+
+#Path 54
+Startpoint: data_in[11].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[11].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[3] (dual_port_ram)                              0.837     0.837
+data arrival time                                                          0.837
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.837
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.304
+
+
+#Path 55
+Startpoint: raddr[11].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].raddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[11].inpad[0] (.input)                                      0.000     0.000
+data_out[16].raddr[3] (dual_port_ram)                            0.816     0.816
+data arrival time                                                          0.816
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.816
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.283
+
+
+#Path 56
+Startpoint: data_in[1].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[1].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[1] (dual_port_ram)                              0.792     0.792
+data arrival time                                                          0.792
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.792
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.259
+
+
+#Path 57
+Startpoint: data_in[20].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[4] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[20].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[4] (dual_port_ram)                             0.787     0.787
+data arrival time                                                          0.787
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.787
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.253
+
+
+#Path 58
+Startpoint: waddr[5].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].waddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[5].inpad[0] (.input)                                       0.000     0.000
+data_out[8].waddr[1] (dual_port_ram)                             0.760     0.760
+data arrival time                                                          0.760
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.760
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.226
+
+
+#Path 59
+Startpoint: waddr[1].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].waddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[1].inpad[0] (.input)                                       0.000     0.000
+data_out[0].waddr[1] (dual_port_ram)                             0.753     0.753
+data arrival time                                                          0.753
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.753
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.220
+
+
+#Path 60
+Startpoint: data_in[10].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[8].d_in[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[10].inpad[0] (.input)                                    0.000     0.000
+data_out[8].d_in[2] (dual_port_ram)                              0.733     0.733
+data arrival time                                                          0.733
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[8].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.733
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.200
+
+
+#Path 61
+Startpoint: raddr[10].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].raddr[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[10].inpad[0] (.input)                                      0.000     0.000
+data_out[16].raddr[2] (dual_port_ram)                            0.732     0.732
+data arrival time                                                          0.732
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.732
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.199
+
+
+#Path 62
+Startpoint: ren[0].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].ren[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+ren[0].inpad[0] (.input)                                         0.000     0.000
+data_out[0].ren[0] (dual_port_ram)                               0.713     0.713
+data arrival time                                                          0.713
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.713
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.180
+
+
+#Path 63
+Startpoint: data_in[7].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[7] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[7].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[7] (dual_port_ram)                              0.712     0.712
+data arrival time                                                          0.712
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.712
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.178
+
+
+#Path 64
+Startpoint: data_in[21].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[5] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[21].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[5] (dual_port_ram)                             0.710     0.710
+data arrival time                                                          0.710
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.710
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.176
+
+
+#Path 65
+Startpoint: raddr[3].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].raddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[3].inpad[0] (.input)                                       0.000     0.000
+data_out[0].raddr[3] (dual_port_ram)                             0.691     0.691
+data arrival time                                                          0.691
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.691
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.157
+
+
+#Path 66
+Startpoint: wen[2].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].wen[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+wen[2].inpad[0] (.input)                                         0.000     0.000
+data_out[16].wen[0] (dual_port_ram)                              0.678     0.678
+data arrival time                                                          0.678
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.678
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.144
+
+
+#Path 67
+Startpoint: waddr[11].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].waddr[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[11].inpad[0] (.input)                                      0.000     0.000
+data_out[16].waddr[3] (dual_port_ram)                            0.668     0.668
+data arrival time                                                          0.668
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.668
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.135
+
+
+#Path 68
+Startpoint: waddr[9].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].waddr[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[9].inpad[0] (.input)                                       0.000     0.000
+data_out[16].waddr[1] (dual_port_ram)                            0.651     0.651
+data arrival time                                                          0.651
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.651
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.117
+
+
+#Path 69
+Startpoint: data_in[16].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[16].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[0] (dual_port_ram)                             0.628     0.628
+data arrival time                                                          0.628
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.628
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.095
+
+
+#Path 70
+Startpoint: data_in[5].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[0].d_in[5] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[5].inpad[0] (.input)                                     0.000     0.000
+data_out[0].d_in[5] (dual_port_ram)                              0.622     0.622
+data arrival time                                                          0.622
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[0].clk[0] (dual_port_ram)                               0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.622
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.089
+
+
+#Path 71
+Startpoint: data_in[23].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[7] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[23].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[7] (dual_port_ram)                             0.574     0.574
+data arrival time                                                          0.574
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.574
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.040
+
+
+#Path 72
+Startpoint: waddr[8].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].waddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+waddr[8].inpad[0] (.input)                                       0.000     0.000
+data_out[16].waddr[0] (dual_port_ram)                            0.570     0.570
+data arrival time                                                          0.570
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.570
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -1.037
+
+
+#Path 73
+Startpoint: data_in[22].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[6] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[22].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[6] (dual_port_ram)                             0.531     0.531
+data arrival time                                                          0.531
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.531
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.998
+
+
+#Path 74
+Startpoint: ren[2].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].ren[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+ren[2].inpad[0] (.input)                                         0.000     0.000
+data_out[16].ren[0] (dual_port_ram)                              0.515     0.515
+data arrival time                                                          0.515
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.515
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.981
+
+
+#Path 75
+Startpoint: data_in[19].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[3] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[19].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[3] (dual_port_ram)                             0.479     0.479
+data arrival time                                                          0.479
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.479
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.946
+
+
+#Path 76
+Startpoint: data_in[17].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[1] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[17].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[1] (dual_port_ram)                             0.465     0.465
+data arrival time                                                          0.465
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.465
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.932
+
+
+#Path 77
+Startpoint: data_in[18].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].d_in[2] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+data_in[18].inpad[0] (.input)                                    0.000     0.000
+data_out[16].d_in[2] (dual_port_ram)                             0.440     0.440
+data arrival time                                                          0.440
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.440
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.907
+
+
+#Path 78
+Startpoint: raddr[8].inpad[0] (.input clocked by clk)
+Endpoint  : data_out[16].raddr[0] (dual_port_ram clocked by clk)
+Path Type : setup
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+input external delay                                             0.000     0.000
+raddr[8].inpad[0] (.input)                                       0.000     0.000
+data_out[16].raddr[0] (dual_port_ram)                            0.439     0.439
+data arrival time                                                          0.439
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+data_out[16].clk[0] (dual_port_ram)                              0.042     0.042
+clock uncertainty                                                0.000     0.042
+cell setup time                                                 -0.509    -0.467
+data required time                                                        -0.467
+--------------------------------------------------------------------------------
+data required time                                                        -0.467
+data arrival time                                                         -0.439
+--------------------------------------------------------------------------------
+slack (VIOLATED)                                                          -0.906
+
+
+#End of timing report

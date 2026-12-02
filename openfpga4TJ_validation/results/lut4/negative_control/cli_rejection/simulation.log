@@ -1,0 +1,8 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/negative_workspace/results/lut4/lut4_001/rejected_bit/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/negative_workspace/vectors/lut4/lut4_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/negative_workspace/results/lut4/lut4_001/rejected_bit", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=100"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/negative_workspace/work/lut4/lut4_001/simulation
+LUT4_CONFIG_DONE rows=18784
+FATAL: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/negative_workspace/vectors/lut4/lut4_001/tb.v:90: LUT4_FAIL case=lut4_001 mismatched_rows=8
+       Time: 283465000 Scope: tb
+
+returncode: 0
+elapsed_seconds: 133.608096

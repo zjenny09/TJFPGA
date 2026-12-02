@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "source_root": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128",
+  "frozen_files": [
+    {
+      "path": "baseline/SRC/fabric_netlists.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/fabric_netlists.v",
+      "sha256": "45e0ffcee7e08d70f66f0203adaab7873a49c29da1d469de721ae40eeda2d758"
+    },
+    {
+      "path": "baseline/SRC/fpga_defines.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/fpga_defines.v",
+      "sha256": "1a63e98876d4173449b83efd1b9f1feef060e38eae2d72b48f835acc8718f15c"
+    },
+    {
+      "path": "baseline/SRC/fpga_top.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/fpga_top.v",
+      "sha256": "abf47b9dd2353bdcaec63d9fdfb9d04f02802346eac09f891b6d688ad209e4b3"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_clb.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_clb.v",
+      "sha256": "6bf83172c9866276503ca64bcd48a8745bd415d6b8fe30ff89ab33b4ac8681c9"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_io_bottom.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_io_bottom.v",
+      "sha256": "7d8fa959014575dcc26c208f617f7cd7b3f6f4611e831e6186bb5b53d541cca7"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_io_left.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_io_left.v",
+      "sha256": "4ab9677fdaada21444d49a18102196f8b0282871d97f841585b78cae3b28749b"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_io_right.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_io_right.v",
+      "sha256": "fc01ced26a4e35720b63d8146a421aefe0fc82b9894a7c4f8650df24d1e4f064"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_io_top.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_io_top.v",
+      "sha256": "95fe85da73dacc38668b41739b084066b2c826c0ec8791525ed6bf9c2594af5a"
+    },
+    {
+      "path": "baseline/SRC/lb/grid_memory.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/grid_memory.v",
+      "sha256": "0fdf1186e72ccabe48d5435fffa07e3cba1270d417dc1b8939da97577022e7c9"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_clb_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_clb_.v",
+      "sha256": "3c700f60741c73efb956f42d57b2adaa8da5a1110aecd32eac7758a12827b650"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_default__fle.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_default__fle.v",
+      "sha256": "30cdf93d517aa1e86a0bfc6eb86a106bb099545b76b7ea5cb1fc7960c4d07e4d"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric.v",
+      "sha256": "73483b80471c712fc8f62e155608e1191e82f35ef887572560f765152cce8c48"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__ff.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__ff.v",
+      "sha256": "68c13367d093b423899bd34e2ce63fea2ffdb1f11fa290a03378de5095393694"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic.v",
+      "sha256": "da76b54950bf8828571d7fa95fed68d077a263400ec21554ce1f1cd1373be2c2"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic_mode_default__frac_lut4.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic_mode_default__frac_lut4.v",
+      "sha256": "f107c4422a516337331a3c0de4e693a39dce1802b82c00be2f59bb8d4dffeb4b"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_io_mode_io_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_io_mode_io_.v",
+      "sha256": "bec4994006d568e62758db35aa00f6559a6fe68ec655d0b1324f8215e7f35e8d"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_io_mode_physical__iopad.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_io_mode_physical__iopad.v",
+      "sha256": "faacaba3a845cab6d4a19b7117e8fe8ee3ee3e19bd27cffe35053e3f74001a4c"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp.v",
+      "sha256": "fdd72b543d09fbb566ce26e77f994649c0369b277078713aebe0ff2e8ca9c649"
+    },
+    {
+      "path": "baseline/SRC/lb/logical_tile_memory_mode_memory_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/lb/logical_tile_memory_mode_memory_.v",
+      "sha256": "803c3fe76f30cef8f5c498e8d383a805c67467f6d7f60bbcaeaa042cd8178c8c"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_1__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_1__0_.v",
+      "sha256": "29252b599fc34ef187af9648fc0a85bafde1e48d2f934af5ec3183b51a5e9351"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_1__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_1__1_.v",
+      "sha256": "bc58736ca81129435329cc1f4dca5decd42951fd9870b26be2dcd1e699aeffb8"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_1__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_1__6_.v",
+      "sha256": "f2f0b98a0a916f37abb2873f8ba57b4c328f0e7f549279d34b43754419f7698a"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_2__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_2__0_.v",
+      "sha256": "25db559f414fc1b1b1339751cb0210902066b00e9cac38a6001fa829aa5747d3"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_2__2_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_2__2_.v",
+      "sha256": "8f7ddad1ce257f5c1e5163f2c91c60d717c7e642861f7b721fd73d04b9d393cb"
+    },
+    {
+      "path": "baseline/SRC/routing/cbx_2__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cbx_2__6_.v",
+      "sha256": "36460c112873491608c2dbf12240e3f22feaa225f492ba24a21e2f62bbf338df"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_0__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_0__1_.v",
+      "sha256": "37d1dce32941aa61e998e425f0ea8efcce870b8ca558994d3b6837d61aebab53"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_1__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_1__1_.v",
+      "sha256": "39a3f1c248b06d1a6b9beeee5104dcf6af86e69f74bd93d3684f622b91fcba45"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_2__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_2__1_.v",
+      "sha256": "77dcf57f8b8c26784bb46591210a81992fcb5eba255de031387291fe98611459"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_2__2_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_2__2_.v",
+      "sha256": "bb0771ad5890db4e30e947a1c623607476e26293549ec498bbeb26fe70ddad9e"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_3__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_3__1_.v",
+      "sha256": "8349cc4bf4fa4a09256629139aa0d7d58b3a8cc6d3aa01c0fe64a2a96a49656a"
+    },
+    {
+      "path": "baseline/SRC/routing/cby_6__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/cby_6__1_.v",
+      "sha256": "80e999f19ee66580c4e3fa7bf0c1d947b5149013182e2bac40a8f39abf8ed8cd"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_0__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_0__0_.v",
+      "sha256": "f678ad583add019876256d94a6e4a99691a69b1f69dd380787c11bcc420e20f6"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_0__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_0__1_.v",
+      "sha256": "ace8f2b393902cf901c9a6202d61b5dede2a0da5af4d1fd40ebddccfceba9db4"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_0__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_0__6_.v",
+      "sha256": "2b7ae5c9d158184ce2d8f7192d3897b55c6983c2923aa982c3dd210f01b20f2a"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_1__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_1__0_.v",
+      "sha256": "226934fc774d12a27eac96588a0cc690dff036d8ef5421480182afafc157f23e"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_1__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_1__1_.v",
+      "sha256": "a6df7dabcf7f15de6dd9a3281743b0c8cc58a278b154f311f2b73ae83258d392"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_1__2_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_1__2_.v",
+      "sha256": "437d843aee502ebe6ba1abc5e206fcee32fcf6a7f8c8f48355194a882c551d68"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_1__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_1__6_.v",
+      "sha256": "567d62e1d9cc470de995fd43845737b66b426d0b05683e198762eef90bef114b"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_2__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_2__0_.v",
+      "sha256": "b492fcd1b466cc58fa42db8237c7ca053721f8173f5982c9aa620da206e1e0bb"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_2__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_2__1_.v",
+      "sha256": "9a53e61e0900d14020e17316522a666c0c562e5ab88d3dd149a805d78e671eaa"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_2__2_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_2__2_.v",
+      "sha256": "164b1a3f59a59f1958240a47c93ef589535b12a849a6a5bd2b97a74de1eeb4a0"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_2__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_2__6_.v",
+      "sha256": "2160134362d0062fa594df5da8357a28f271d641ee3e4566d4232126449b9faa"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_3__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_3__0_.v",
+      "sha256": "fe405735594d321ac3e13dae3506ca487b91a86cd3ce7cf6b6b6a20dd93e3b4f"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_3__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_3__1_.v",
+      "sha256": "0281479035b6d1246da4c967640b92e6604c3f6c7b9f3cf5f11c088908d7d34c"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_3__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_3__6_.v",
+      "sha256": "9320ea2ac164d169b025b069bbc332655603214dcf08ce25c109bb52b5d20267"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_6__0_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_6__0_.v",
+      "sha256": "8b658fcb52ce73661542c8ad53fb334474ec73313e67b887c17be9465c4f97b9"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_6__1_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_6__1_.v",
+      "sha256": "31d36d5721269f15cfcb7ffad4891f698c487f6a000726a19fe285ae08fed57c"
+    },
+    {
+      "path": "baseline/SRC/routing/sb_6__6_.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/routing/sb_6__6_.v",
+      "sha256": "0e707849d93925e5ddfae2de54cb8cbf569c31818c97c796a9abc31ede1cdf1e"
+    },
+    {
+      "path": "baseline/SRC/sub_module/arch_encoder.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/arch_encoder.v",
+      "sha256": "ef650f6e9872be9a2fad17b196aed6664bf3b9ad7e7468fd6af8d49dbfa790e8"
+    },
+    {
+      "path": "baseline/SRC/sub_module/inv_buf_passgate.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/inv_buf_passgate.v",
+      "sha256": "73575deced0f7169bc776c10deb7036f219f928d102e95df1f05ab5ed660c290"
+    },
+    {
+      "path": "baseline/SRC/sub_module/local_encoder.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/local_encoder.v",
+      "sha256": "9770ca1cefd5041e0d3afdb2f9465f4d2de97f9e2c713020cc0483953b5f49f1"
+    },
+    {
+      "path": "baseline/SRC/sub_module/luts.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/luts.v",
+      "sha256": "f6eb3082f357c3a0126427083b2deb91ccfc28bafffb3a6461aab22f0c7da883"
+    },
+    {
+      "path": "baseline/SRC/sub_module/memories.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/memories.v",
+      "sha256": "581843664658c895af4e4e35e4f7e393b4fe3cb5c10bc10a9b87af94ab8f6dff"
+    },
+    {
+      "path": "baseline/SRC/sub_module/mux_primitives.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/mux_primitives.v",
+      "sha256": "ce50ed9b85e2f0ee7e20d2965e07384f27bf6d0abf0e839399242474fa2c9d5c"
+    },
+    {
+      "path": "baseline/SRC/sub_module/muxes.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/muxes.v",
+      "sha256": "3cc35819c1b1c74528db24f02f07fb2ba0b9a0367c8839a7599531c118dfcc3a"
+    },
+    {
+      "path": "baseline/SRC/sub_module/shift_register_banks.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/shift_register_banks.v",
+      "sha256": "51e6664831d624b9c4caf05de9dd24d8b79900cb529d2966b216547623397e00"
+    },
+    {
+      "path": "baseline/SRC/sub_module/user_defined_templates.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/user_defined_templates.v",
+      "sha256": "f9bf2b8de34228beb0cef8479752e9918e233e50f84c714e5c213d8324724c28"
+    },
+    {
+      "path": "baseline/SRC/sub_module/wires.v",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/SRC/sub_module/wires.v",
+      "sha256": "f29597779fe0586d3ee907ba7076d8507c5a56f768eb99971506ee5242fb9a82"
+    },
+    {
+      "path": "baseline/arch/fabric_key.xml",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/arch/fabric_key.xml",
+      "sha256": "95b84411fe7917f649da27fc03544afa357f37e800e3c96f1c3c43e4d04826fd"
+    },
+    {
+      "path": "baseline/arch/openfpga_arch.xml",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/arch/openfpga_arch.xml",
+      "sha256": "8c1692f16bb468a492909aed636f65711dd4a5d2eff2e68fc63596a657c75dd0"
+    },
+    {
+      "path": "baseline/arch/simulation.xml",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/arch/simulation.xml",
+      "sha256": "239eaa24e187451740e222aaa0f9d99a5742553f34826016e8aa968dd632dcee"
+    },
+    {
+      "path": "baseline/arch/vpr_arch.xml",
+      "source": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128/arch/vpr_arch.xml",
+      "sha256": "f0783e9670527055bfc896f82eea0ab33a130df834a6514fbc300b3c91544d47"
+    },
+    {
+      "path": "baseline/models/dff.v",
+      "source": "/home/dministrator/OpenFPGA/openfpga_flow/openfpga_cell_library/verilog/dff.v",
+      "sha256": "e217e5cdec5f37b63699da6dcdde7256b6783a5911b2dc93a8615dfede7e643f"
+    },
+    {
+      "path": "baseline/models/latch.v",
+      "source": "/home/dministrator/OpenFPGA/openfpga_flow/openfpga_cell_library/verilog/latch.v",
+      "sha256": "8afe9a7378301f5dba7b5981740b6075feb8e7fd2cb2d8b3bc9b018eec9115a2"
+    },
+    {
+      "path": "baseline/models/gpio.v",
+      "source": "/home/dministrator/OpenFPGA/openfpga_flow/openfpga_cell_library/verilog/gpio.v",
+      "sha256": "108c6f1a82052e0ea963afd5143bdfc36b83647943b9e22a598806d6a24ab4f7"
+    },
+    {
+      "path": "baseline/models/dpram128.v",
+      "source": "/mnt/d/openFPGA/QRPRJ/test_for_openFPGA/k4n4_dpram128_mixed/cell_library/dpram128.v",
+      "sha256": "ab2b7bc59d95129add5417d1133bd1b9ea24acba853b25ef606c2f2174741b35"
+    }
+  ],
+  "tools": {
+    "yosys": {
+      "path": "/mnt/d/openFPGA/openfpga4TJ/openfpga/io_constraint_tool_win/tools/bin/yosys",
+      "sha256": "2ce22951cfa81003242794ac834a431b01d84f117397acba60d68127c94abb33",
+      "version": "Yosys 0.43+22 (git sha1 28ebefda4, g++ 9.4.0-1ubuntu1~20.04.2 -fPIC -Os)"
+    },
+    "openfpga": {
+      "path": "/mnt/d/openFPGA/openfpga4TJ/openfpga/io_constraint_tool_win/tools/bin/openfpga",
+      "sha256": "0c9dded2670834421b3c1113b770862f1647d5dd3bf81349169a76e0daf6e2ea",
+      "version": "Version: 1.2.2520-dev+0d82682a7-dirty"
+    },
+    "iverilog": {
+      "path": "/usr/bin/iverilog",
+      "sha256": "3b6bfe950e42356b73f5a1847457e63822449a90333a8629ce5c7dbd049fc36d",
+      "version": "Icarus Verilog version 10.3 (stable) ()"
+    },
+    "vvp": {
+      "path": "/usr/bin/vvp",
+      "sha256": "8892455ad451df6460bf010de007857c0fbe9df7ee0c6aa6c999413edd4ae34d",
+      "version": "Icarus Verilog runtime version 10.3 (stable) ()"
+    }
+  },
+  "hardware": {
+    "device": "6x6",
+    "route_chan_width": 36,
+    "configuration": "frame_based",
+    "configuration_address_width": 21,
+    "configuration_data_width": 1,
+    "configuration_bits": 18784,
+    "clb_count": 30,
+    "lut4_count": 120,
+    "gpio_count": 192
+  },
+  "scope": "Digital functional LUT4 resource validation; no timing signoff or ATPG fault-coverage claim.",
+  "iverilog_support": {
+    "base": "/usr/lib/x86_64-linux-gnu/ivl",
+    "files": {
+      "blif-s.conf": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c",
+      "blif.conf": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c",
+      "blif.tgt": "95a1d0d060ea76508333bb10c72d69c15714ed333c819e79e908eec2ccbfbe38",
+      "cadpli.vpl": "5d0ab3eb3921ff49a8e76e8a8802d3dd98589548151d1ab6c2ad5724adf75c89",
+      "ivl": "121b37c485a814d8f34a1880bf41f87c88a2de1f01376cddd65d860da324f562",
+      "ivlpp": "09678ef7728f589313769a21bb29ab03d7c67602abbd0883b1fc24e28de503b4",
+      "null-s.conf": "8a4b79342b5d58fcd576238e928403c986bf623e5e9c63fc7e199f5c5bf57fae",
+      "null.conf": "313ef43d707cf69cabac9b02c1cee5223b7179007aa627c0963a567691751cd0",
+      "null.tgt": "a864862e0d2f4e15bb0e251a8a8f9bd8990d039128b730d21f863ce2f0d6cbab",
+      "pcb-s.conf": "2f184346cab431bfa26ef1bf0a906a8d78469aae495f93974896ec952dee3657",
+      "pcb.conf": "5a84492e9e830658590cc28d5c39d8b137124ac2f6e5c111a838d91b99aa3cb9",
+      "pcb.tgt": "f21b0e52084e2eaf030f502c1abc2e9fb64eb5f0565e5f91d74611f496b9996c",
+      "sizer-s.conf": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d",
+      "sizer.conf": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d",
+      "sizer.tgt": "a73229aec443856d9e86573ad7833ec744b7631991d397e7bf9fc9a1662dbb2e",
+      "stub-s.conf": "ca77cff51d74ad77e33efd589c82fb410823ad88a5933a5e4aca86251250b302",
+      "stub.conf": "03c9241decbe4502f087790fe7eaf6568fb7992788fbf56be0f69737a98c67fb",
+      "stub.tgt": "4d361481e49fd5946106e40cbc77e0e5b1427f9305e06711ae45ecde7f9ef836",
+      "system.sft": "336df0f4e6f587331ee6e55fed502ca3640f6ef7f7be3e704b60a8f0bbfcceb2",
+      "system.vpi": "034870e289c19ae03fc79eee45c046f961fe66e1c04784d87fb54c8cdbdbc66a",
+      "v2005_math.sft": "aca6a55f9c3516ab4f82bc742e62b4728c93a9690d9ef8ecee9dcab2395817cd",
+      "v2005_math.vpi": "bf0ff8b136d54ae3df4fa3ce54780b73fe3f35351a2cf04360918ad3c9e76b4b",
+      "v2009.sft": "97bcbbc4782c6799731da12420523aee17dfa334d15d1a58bbdbb613ea78c8d6",
+      "v2009.vpi": "cf3e4457d79d5c28b6c1d96dc5438e64d204aa6dec37caca7e3b62830901c72a",
+      "va_math.sft": "4f62dc9ae0c139039785aa0d207e5e774bb307dcb348e4904652f07563ab60e8",
+      "va_math.vpi": "43d1ed9e67babf15c286abc40cd7c4b0e0e0626eea901e3c55b2f399128d906b",
+      "vhdl-s.conf": "d9b3d7de12e25e14c86738110f4e2baf3711f60a161e34ad329104f13ccabc5d",
+      "vhdl.conf": "7f8563bd0a386bedf111f5f23ce827b8efd6749cb3b104cf236358324ccd840a",
+      "vhdl.tgt": "e2e3a6207f3906b1601cffd8edd98c624603237a2537e9658b92d92d9529fa87",
+      "vhdl_sys.sft": "f7e4eb3ece547c6a9949b6ce5de575c83d55016cf8d3a061358b36d02c3d8e01",
+      "vhdl_sys.vpi": "1675c108ca3e6a59f8e5c5383b39993c334e5c91115ad1ad71b2d83222123406",
+      "vhdlpp": "7327daebee6a5c4bb02b9e52a05dc955168bbe44f781a6293a094dd3e324fd1c",
+      "vlog95-s.conf": "7d28cd58c96b503bfad99ccb94f8ddef0767d1f437641c4804c48e4b62b50f3e",
+      "vlog95.conf": "47d4a923819bdf601c5fa62065b6787f81d2ea64cb0e6b33c33c4e9001d356c0",
+      "vlog95.tgt": "5c5f551603e5ee9d09db65f33c275242ce3315f8f0dad9110a6878eae37dea4c",
+      "vpi_debug.vpi": "0a66bbdbb68809860613d752efb9874267be6ab95bf178aa1de75a3a17bd6029",
+      "vvp-s.conf": "34cc3cf237ec8a86b3b740dd656a6953bbe3ff681da0dd0c7dde004c2d98dd84",
+      "vvp.conf": "6013ffb100e35d3a4656d3a24836be36bb782957c174e527c1c570ffe7aa5b41",
+      "vvp.tgt": "b079293158bd1dec6d399d13b69edb3b87f10bc5f33b31ee2cb84e271b5f863b"
+    }
+  }
+}

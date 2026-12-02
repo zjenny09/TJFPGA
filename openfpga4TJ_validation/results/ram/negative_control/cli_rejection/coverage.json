@@ -1,0 +1,50 @@
+{
+  "pass": false,
+  "errors": [
+    "Bit/frame/architecture memory disagreement"
+  ],
+  "requirements": {
+    "cases": 4,
+    "physical_rams": 3,
+    "depth": 16,
+    "data_width": 8,
+    "memory_bits": 384,
+    "addresses": 48,
+    "address_pairs": 768,
+    "cell_conditions": [
+      "write_0",
+      "write_1",
+      "read_0",
+      "read_1",
+      "write_01",
+      "write_10",
+      "write_disabled"
+    ],
+    "address_conditions": [
+      "written",
+      "read",
+      "read_first",
+      "read_disabled"
+    ],
+    "per_ram": [
+      "hold_high",
+      "hold_low",
+      "falling_hold",
+      "enable_00",
+      "enable_01",
+      "enable_10",
+      "enable_11"
+    ],
+    "bank_write_isolation_pairs": 6,
+    "bank_read_isolation_pairs": 6,
+    "clock_source": "dedicated fpga_top.clk",
+    "initialization": "explicit writes; no reset, preload, force, or invented initial state"
+  },
+  "limits": [
+    "Digital model-based verification, not physical ATE or timing signoff",
+    "Read-first collision behavior follows the frozen dpram128.v model; no independent silicon macro specification is provided",
+    "No quantified ATPG, coupling, retention-time, or transition-delay fault coverage"
+  ],
+  "physical_rams": {},
+  "case_id": "ram_001"
+}

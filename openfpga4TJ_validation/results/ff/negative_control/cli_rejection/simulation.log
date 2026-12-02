@@ -1,0 +1,8 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/work/ff/negative_workspace/results/ff/ff_001/rejected_bypass/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/ff/negative_workspace/vectors/ff/ff_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/ff/negative_workspace/results/ff/ff_001/rejected_bypass", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=10", "+STIMULUS_ROWS=6421", "+DATA_SETUP_NS=10"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ff/negative_workspace/work/ff/ff_001/simulation
+FPGA_CONFIG_DONE rows=18784
+FATAL: /mnt/d/openFPGA/openfpga4TJ_validation/work/ff/negative_workspace/vectors/ff/ff_001/tb.v:126: FF_FAIL case=ff_001 mismatched_rows=2765
+       Time: 410285000 Scope: tb
+
+returncode: 0
+elapsed_seconds: 143.902891

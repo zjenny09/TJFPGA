@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "frozen_files_checked": 66,
+  "original_source_files_checked": 66,
+  "tool_binaries_checked": 4,
+  "icarus_support_files_checked": 39,
+  "manifest_unchanged_from_lut3_acceptance": true,
+  "existing_lut_case_folders_byte_identical": 16
+}

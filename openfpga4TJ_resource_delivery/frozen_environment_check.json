@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "frozen_local_baseline": 66,
+    "frozen_original_sources": 66,
+    "iverilog_support_components": 39,
+    "tools": 4
+  },
+  "errors": [],
+  "manifest_sha256": "46f0bae9b76a3c00cf81e24327281379c8c4549003916f0f5a8d92d7e48db7d0",
+  "pass": true,
+  "source_root": "/mnt/d/openFPGA/openfpga4TJ/openfpga/netlist/k4n4_dpram128"
+}

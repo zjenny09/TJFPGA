@@ -1,0 +1,31 @@
+{
+  "scope": "Isolated negative control, not a production vector",
+  "source_case": "lut3_001",
+  "physical_memory_bit": "fpga_top.grid_clb_6__6_.logical_tile_clb_mode_clb__0.logical_tile_clb_mode_default__fle_3.logical_tile_clb_mode_default__fle_mode_physical__fabric_0.logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic_0.logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic_mode_default__frac_lut4_0.frac_lut4_LATCHR_mem.mem_out[0]",
+  "frame_row_index": 613,
+  "address": "000000001100001000101",
+  "original_frame": "0000000011000010001011",
+  "corrupted_frame": "0000000011000010001010",
+  "target_output_gpio": 57,
+  "source_bitstream_sha256": "4036d8cfd206d7e85a0bf2f0688a8e8a19a3c90614fe5860e1360a76f6afa3be",
+  "corrupted_bitstream_sha256": "11438862d4e32c995914880dbb595cecc04d288bff88148e15c744ec06401461",
+  "expected_failure_observed": true,
+  "cli_exit_code": 1,
+  "runner_status": "fail",
+  "compared_rows": 8,
+  "compared_bits": 960,
+  "mismatch_bits": 1,
+  "mismatches": [
+    {
+      "step": "7",
+      "input_hex": "7",
+      "output_bit": "9",
+      "gpio": "57",
+      "actual": "0",
+      "expected": "1",
+      "reason": "value_mismatch"
+    }
+  ],
+  "production_bitstream_unchanged": true,
+  "runner_evidence": "cli_rejection/result.json"
+}

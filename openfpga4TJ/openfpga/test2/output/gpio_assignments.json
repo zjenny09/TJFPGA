@@ -1,0 +1,239 @@
+{
+    "assignments": [
+        {
+            "edge": "TOP",
+            "gpioIndex": 0,
+            "signal": "a[0]",
+            "subblock": 0,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 1,
+            "signal": "a[1]",
+            "subblock": 1,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 2,
+            "signal": "a[2]",
+            "subblock": 2,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 3,
+            "signal": "a[3]",
+            "subblock": 3,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 4,
+            "signal": "a[4]",
+            "subblock": 4,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 5,
+            "signal": "a[5]",
+            "subblock": 5,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 6,
+            "signal": "a[6]",
+            "subblock": 6,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 7,
+            "signal": "a[7]",
+            "subblock": 7,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 8,
+            "signal": "b[0]",
+            "subblock": 0,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 9,
+            "signal": "b[1]",
+            "subblock": 1,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 10,
+            "signal": "b[2]",
+            "subblock": 2,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 11,
+            "signal": "b[3]",
+            "subblock": 3,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 12,
+            "signal": "b[4]",
+            "subblock": 4,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 13,
+            "signal": "b[5]",
+            "subblock": 5,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 14,
+            "signal": "b[6]",
+            "subblock": 6,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 15,
+            "signal": "b[7]",
+            "subblock": 7,
+            "x": 2,
+            "y": 7
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 88,
+            "signal": "clk",
+            "subblock": 0,
+            "x": 7,
+            "y": 6
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 16,
+            "signal": "op[0]",
+            "subblock": 0,
+            "x": 3,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 17,
+            "signal": "op[1]",
+            "subblock": 1,
+            "x": 3,
+            "y": 7
+        },
+        {
+            "edge": "TOP",
+            "gpioIndex": 18,
+            "signal": "op[2]",
+            "subblock": 2,
+            "x": 3,
+            "y": 7
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 56,
+            "signal": "overflow",
+            "subblock": 0,
+            "x": 7,
+            "y": 2
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 48,
+            "signal": "result[0]",
+            "subblock": 0,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 49,
+            "signal": "result[1]",
+            "subblock": 1,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 50,
+            "signal": "result[2]",
+            "subblock": 2,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 51,
+            "signal": "result[3]",
+            "subblock": 3,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 52,
+            "signal": "result[4]",
+            "subblock": 4,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 53,
+            "signal": "result[5]",
+            "subblock": 5,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 54,
+            "signal": "result[6]",
+            "subblock": 6,
+            "x": 7,
+            "y": 1
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 55,
+            "signal": "result[7]",
+            "subblock": 7,
+            "x": 7,
+            "y": 1
+        }
+    ],
+    "timestamp": "2026-04-28T09:28:59",
+    "topModule": "alu8",
+    "version": "1.0"
+}

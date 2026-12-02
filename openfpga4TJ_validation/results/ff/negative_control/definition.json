@@ -1,0 +1,32 @@
+{
+  "case_id": "ff_001",
+  "chain_stage": 239,
+  "logical_ff": "ff_239",
+  "physical_ff": "grid_clb_6__6_.logical_tile_clb_mode_clb__0.logical_tile_clb_mode_default__fle_3.logical_tile_clb_mode_default__fle_mode_physical__fabric_0.logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__ff_1.DFFSRQ_0_",
+  "gpio": 48,
+  "fault": "Tail registered-output mux changed from legal FF.Q input path 0 to legal combinational LUT output path 1; no design/primitive forcing.",
+  "registered_code": "100",
+  "bypass_code": "010",
+  "bypass_encoding_evidence": "work/lut3/lut3_001/implementation/frame_map.xml at the same physical memory path; LUT3 uses path 1.",
+  "configuration_data_bits_changed": 2,
+  "changes": [
+    {
+      "line_1based": 903,
+      "address": "000000011100001000101",
+      "old_data": "1",
+      "new_data": "0",
+      "physical_path": "fpga_top.grid_clb_6__6_.logical_tile_clb_mode_clb__0.logical_tile_clb_mode_default__fle_3.logical_tile_clb_mode_default__fle_mode_physical__fabric_0.mem_fabric_out_1.mem_out[0]"
+    },
+    {
+      "line_1based": 10607,
+      "address": "100000011100001000101",
+      "old_data": "0",
+      "new_data": "1",
+      "physical_path": "fpga_top.grid_clb_6__6_.logical_tile_clb_mode_clb__0.logical_tile_clb_mode_default__fle_3.logical_tile_clb_mode_default__fle_mode_physical__fabric_0.mem_fabric_out_1.mem_out[1]"
+    }
+  ],
+  "original_bitstream_sha256": "4c29430a8eb53a01ef8c9b13abee0824a9c02d29a7fdd9712857eb76000d3c39",
+  "bad_private_bitstream_sha256": "303ea18450443049a2cd7dbe0b3ebc0b4d1025809e59b875eb369623606d12bc",
+  "expected_results_unchanged": true,
+  "addresses_and_order_unchanged": true
+}

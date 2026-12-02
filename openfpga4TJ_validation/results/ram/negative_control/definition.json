@@ -1,0 +1,18 @@
+{
+  "case_id": "ram_001",
+  "fault": "One RAM output GPIO direction changed from legal output DIR=0 to input DIR=1; external pad becomes high-Z, with no external driver or internal force. RAM contents and model are unchanged.",
+  "gpio": 144,
+  "logical_output_bit": 0,
+  "physical_configuration_path": "fpga_top.grid_io_left_0__1_.logical_tile_io_mode_io__0.logical_tile_io_mode_physical__iopad_0.GPIO_LATCHR_mem.mem_out[0]",
+  "frame_address": "000000000000000001100",
+  "line_1based": 10,
+  "old_data": "0",
+  "new_data": "1",
+  "configuration_records": 18784,
+  "changed_configuration_data_bits": 1,
+  "address_order_unchanged": true,
+  "expected_results_unchanged": true,
+  "original_bitstream_sha256": "46a7965e0e95b8a0b25796753557c3a18613dfa2929cf9a4fdd70da8ff675457",
+  "bad_private_bitstream_sha256": "3de3b70cdb29dca344477ec510558c67769642f7fea5c31dc606c041eb8ffcde",
+  "measurement_note": "actual_bin logs each GPIO bit losslessly; Icarus mixed-Z hexadecimal nibbles cannot locate an individual unknown bit."
+}

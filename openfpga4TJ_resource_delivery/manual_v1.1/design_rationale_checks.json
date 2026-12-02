@@ -1,0 +1,86 @@
+{
+  "purpose": "Logical properties used to explain existing patterns; not new fabric runtime or manufacturing fault coverage",
+  "lut4_four_base_patterns": {
+    "ones_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "all_inputs_essential": true,
+    "address_signatures": [
+      "c",
+      "5",
+      "6",
+      "b",
+      "9",
+      "0",
+      "a",
+      "d",
+      "3",
+      "e",
+      "f",
+      "8",
+      "4",
+      "7",
+      "1",
+      "2"
+    ],
+    "distinct_address_signature_count": 16,
+    "all_truth_bits_have_zero_and_one": false
+  },
+  "lut4_all_eight_patterns": {
+    "ones_counts": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "all_inputs_essential": true,
+    "address_signatures": [
+      "5a",
+      "99",
+      "96",
+      "65",
+      "69",
+      "aa",
+      "66",
+      "59",
+      "a5",
+      "56",
+      "55",
+      "6a",
+      "9a",
+      "95",
+      "a9",
+      "a6"
+    ],
+    "distinct_address_signature_count": 16,
+    "all_truth_bits_have_zero_and_one": true
+  },
+  "lut3_four_patterns": {
+    "ones_counts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "all_inputs_essential": true,
+    "address_signatures": [
+      "8",
+      "1",
+      "2",
+      "4",
+      "b",
+      "d",
+      "e",
+      "7"
+    ],
+    "distinct_address_signature_count": 8,
+    "all_truth_bits_have_zero_and_one": true
+  }
+}

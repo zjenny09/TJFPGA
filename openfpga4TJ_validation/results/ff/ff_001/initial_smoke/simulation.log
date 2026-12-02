@@ -1,0 +1,8 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/results/ff/ff_001/initial_smoke/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/results/ff/ff_001/initial_smoke", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=10", "+STIMULUS_ROWS=6420", "+DATA_SETUP_NS=10"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ff/ff_001/simulation
+FPGA_CONFIG_DONE rows=18784
+FATAL: /mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_001/tb.v:126: FF_FAIL case=ff_001 mismatched_rows=1
+       Time: 410265000 Scope: tb
+
+returncode: 0
+elapsed_seconds: 146.085768

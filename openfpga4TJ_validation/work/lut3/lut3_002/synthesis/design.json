@@ -1,0 +1,2559 @@
+{
+  "creator": "Yosys 0.43+22 (git sha1 28ebefda4, g++ 9.4.0-1ubuntu1~20.04.2 -fPIC -Os)",
+  "modules": {
+    "lut3_test": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:1.1-122.10"
+      },
+      "ports": {
+        "a": {
+          "direction": "input",
+          "bits": [ 2, 3, 4 ]
+        },
+        "y": {
+          "direction": "output",
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124 ]
+        }
+      },
+      "cells": {
+        "lut_000": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:2.50-2.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 5 ]
+          }
+        },
+        "lut_001": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:3.50-3.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 6 ]
+          }
+        },
+        "lut_002": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:4.50-4.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 7 ]
+          }
+        },
+        "lut_003": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:5.50-5.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 8 ]
+          }
+        },
+        "lut_004": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:6.50-6.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 9 ]
+          }
+        },
+        "lut_005": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:7.50-7.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 10 ]
+          }
+        },
+        "lut_006": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:8.50-8.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 11 ]
+          }
+        },
+        "lut_007": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:9.50-9.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 12 ]
+          }
+        },
+        "lut_008": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:10.50-10.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 13 ]
+          }
+        },
+        "lut_009": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:11.50-11.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 14 ]
+          }
+        },
+        "lut_010": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:12.50-12.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 15 ]
+          }
+        },
+        "lut_011": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:13.50-13.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 16 ]
+          }
+        },
+        "lut_012": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:14.50-14.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 17 ]
+          }
+        },
+        "lut_013": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:15.50-15.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 18 ]
+          }
+        },
+        "lut_014": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:16.50-16.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 19 ]
+          }
+        },
+        "lut_015": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:17.50-17.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 20 ]
+          }
+        },
+        "lut_016": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:18.50-18.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 21 ]
+          }
+        },
+        "lut_017": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:19.50-19.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 22 ]
+          }
+        },
+        "lut_018": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:20.50-20.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 23 ]
+          }
+        },
+        "lut_019": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:21.50-21.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 24 ]
+          }
+        },
+        "lut_020": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:22.50-22.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 25 ]
+          }
+        },
+        "lut_021": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:23.50-23.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 26 ]
+          }
+        },
+        "lut_022": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:24.50-24.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 27 ]
+          }
+        },
+        "lut_023": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:25.50-25.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 28 ]
+          }
+        },
+        "lut_024": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:26.50-26.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 29 ]
+          }
+        },
+        "lut_025": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:27.50-27.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 30 ]
+          }
+        },
+        "lut_026": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:28.50-28.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 31 ]
+          }
+        },
+        "lut_027": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:29.50-29.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 32 ]
+          }
+        },
+        "lut_028": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:30.50-30.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 33 ]
+          }
+        },
+        "lut_029": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:31.50-31.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 34 ]
+          }
+        },
+        "lut_030": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:32.50-32.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 35 ]
+          }
+        },
+        "lut_031": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:33.50-33.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 36 ]
+          }
+        },
+        "lut_032": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:34.50-34.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 37 ]
+          }
+        },
+        "lut_033": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:35.50-35.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 38 ]
+          }
+        },
+        "lut_034": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:36.50-36.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 39 ]
+          }
+        },
+        "lut_035": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:37.50-37.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 40 ]
+          }
+        },
+        "lut_036": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:38.50-38.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 41 ]
+          }
+        },
+        "lut_037": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:39.50-39.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 42 ]
+          }
+        },
+        "lut_038": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:40.50-40.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 43 ]
+          }
+        },
+        "lut_039": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:41.50-41.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 44 ]
+          }
+        },
+        "lut_040": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:42.50-42.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 45 ]
+          }
+        },
+        "lut_041": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:43.50-43.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 46 ]
+          }
+        },
+        "lut_042": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:44.50-44.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 47 ]
+          }
+        },
+        "lut_043": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:45.50-45.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 48 ]
+          }
+        },
+        "lut_044": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:46.50-46.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 49 ]
+          }
+        },
+        "lut_045": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:47.50-47.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 50 ]
+          }
+        },
+        "lut_046": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:48.50-48.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 51 ]
+          }
+        },
+        "lut_047": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:49.50-49.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 52 ]
+          }
+        },
+        "lut_048": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:50.50-50.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 53 ]
+          }
+        },
+        "lut_049": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:51.50-51.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 54 ]
+          }
+        },
+        "lut_050": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:52.50-52.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 55 ]
+          }
+        },
+        "lut_051": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:53.50-53.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 56 ]
+          }
+        },
+        "lut_052": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:54.50-54.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 57 ]
+          }
+        },
+        "lut_053": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:55.50-55.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 58 ]
+          }
+        },
+        "lut_054": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:56.50-56.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 59 ]
+          }
+        },
+        "lut_055": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:57.50-57.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 60 ]
+          }
+        },
+        "lut_056": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:58.50-58.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 61 ]
+          }
+        },
+        "lut_057": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:59.50-59.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 62 ]
+          }
+        },
+        "lut_058": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:60.50-60.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 63 ]
+          }
+        },
+        "lut_059": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:61.50-61.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 64 ]
+          }
+        },
+        "lut_060": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:62.50-62.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 65 ]
+          }
+        },
+        "lut_061": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:63.50-63.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 66 ]
+          }
+        },
+        "lut_062": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:64.50-64.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 67 ]
+          }
+        },
+        "lut_063": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:65.50-65.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 68 ]
+          }
+        },
+        "lut_064": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:66.50-66.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 69 ]
+          }
+        },
+        "lut_065": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:67.50-67.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 70 ]
+          }
+        },
+        "lut_066": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:68.50-68.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 71 ]
+          }
+        },
+        "lut_067": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:69.50-69.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 72 ]
+          }
+        },
+        "lut_068": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:70.50-70.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 73 ]
+          }
+        },
+        "lut_069": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:71.50-71.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 74 ]
+          }
+        },
+        "lut_070": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:72.50-72.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 75 ]
+          }
+        },
+        "lut_071": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:73.50-73.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 76 ]
+          }
+        },
+        "lut_072": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:74.50-74.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 77 ]
+          }
+        },
+        "lut_073": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:75.50-75.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 78 ]
+          }
+        },
+        "lut_074": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:76.50-76.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 79 ]
+          }
+        },
+        "lut_075": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:77.50-77.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 80 ]
+          }
+        },
+        "lut_076": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:78.50-78.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 81 ]
+          }
+        },
+        "lut_077": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:79.50-79.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 82 ]
+          }
+        },
+        "lut_078": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:80.50-80.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 83 ]
+          }
+        },
+        "lut_079": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:81.50-81.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 84 ]
+          }
+        },
+        "lut_080": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:82.50-82.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 85 ]
+          }
+        },
+        "lut_081": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:83.50-83.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 86 ]
+          }
+        },
+        "lut_082": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:84.50-84.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 87 ]
+          }
+        },
+        "lut_083": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:85.50-85.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 88 ]
+          }
+        },
+        "lut_084": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:86.50-86.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 89 ]
+          }
+        },
+        "lut_085": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:87.50-87.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 90 ]
+          }
+        },
+        "lut_086": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:88.50-88.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 91 ]
+          }
+        },
+        "lut_087": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:89.50-89.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 92 ]
+          }
+        },
+        "lut_088": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:90.50-90.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 93 ]
+          }
+        },
+        "lut_089": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:91.50-91.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 94 ]
+          }
+        },
+        "lut_090": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:92.50-92.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 95 ]
+          }
+        },
+        "lut_091": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:93.50-93.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 96 ]
+          }
+        },
+        "lut_092": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:94.50-94.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 97 ]
+          }
+        },
+        "lut_093": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:95.50-95.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 98 ]
+          }
+        },
+        "lut_094": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:96.50-96.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 99 ]
+          }
+        },
+        "lut_095": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:97.50-97.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 100 ]
+          }
+        },
+        "lut_096": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:98.50-98.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 101 ]
+          }
+        },
+        "lut_097": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:99.50-99.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 102 ]
+          }
+        },
+        "lut_098": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:100.50-100.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 103 ]
+          }
+        },
+        "lut_099": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:101.50-101.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 104 ]
+          }
+        },
+        "lut_100": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:102.50-102.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 105 ]
+          }
+        },
+        "lut_101": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:103.50-103.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 106 ]
+          }
+        },
+        "lut_102": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:104.50-104.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 107 ]
+          }
+        },
+        "lut_103": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:105.50-105.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 108 ]
+          }
+        },
+        "lut_104": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:106.50-106.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 109 ]
+          }
+        },
+        "lut_105": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:107.50-107.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 110 ]
+          }
+        },
+        "lut_106": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:108.50-108.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 111 ]
+          }
+        },
+        "lut_107": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:109.50-109.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 112 ]
+          }
+        },
+        "lut_108": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:110.50-110.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 113 ]
+          }
+        },
+        "lut_109": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:111.50-111.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 114 ]
+          }
+        },
+        "lut_110": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:112.50-112.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 115 ]
+          }
+        },
+        "lut_111": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:113.50-113.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 116 ]
+          }
+        },
+        "lut_112": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:114.50-114.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 117 ]
+          }
+        },
+        "lut_113": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:115.50-115.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 118 ]
+          }
+        },
+        "lut_114": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:116.50-116.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 119 ]
+          }
+        },
+        "lut_115": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:117.50-117.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 120 ]
+          }
+        },
+        "lut_116": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:118.50-118.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 121 ]
+          }
+        },
+        "lut_117": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:119.50-119.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 122 ]
+          }
+        },
+        "lut_118": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11101000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:120.50-120.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 123 ]
+          }
+        },
+        "lut_119": {
+          "hide_name": 0,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:121.50-121.77"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3, 4 ],
+            "Y": [ 124 ]
+          }
+        }
+      },
+      "netnames": {
+        "a": {
+          "hide_name": 0,
+          "bits": [ 2, 3, 4 ],
+          "attributes": {
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:1.30-1.31"
+          }
+        },
+        "y": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124 ],
+          "attributes": {
+            "src": "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_002/design.v:1.48-1.49"
+          }
+        }
+      }
+    }
+  }
+}

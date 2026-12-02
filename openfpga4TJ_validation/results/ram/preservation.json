@@ -1,0 +1,410 @@
+{
+  "pass": true,
+  "scope": "Final post-integration comparison of all20prior case folders with original acceptance hashes; runtime checks are separately recorded.",
+  "cases": [
+    {
+      "case_id": "lut4_001",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "ec7d875e7d4c65c2f4798b08e39ae902b1bdb4112ab073a52a80e03823cec612",
+        "design.bit": "9316fed2294cc878d2be4ce2d6ade1b3ae9c15bb55ceb806c0983c56e44df948",
+        "design.blif": "8c48ff1d99ea713d9adc61502b11f4775a24309e90365e03325f96e01297d15a",
+        "design.v": "814f3d0dfcf0e9b5c877235f9a712fe4462484b0c3a47c0cbecabde6fad53cd4",
+        "expected.csv": "4123b5c619f95a2b28f289c4786d84580ac88f75527d5c2db10f2dc2734a7a86",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "559a76198e5b8743c104a3fa26c3a73d4e3f33d73152924e9d67405c95619c33",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "bad42fa3921441a2296cc198c5574a75c196d59402d165c532116460f59629ef",
+        "synthesis.ys": "c984128b10750f2138a4d5ecadabc0332e5d8cb86ef6f8f95cb0500648badcc7",
+        "tb.v": "e8eba2a167eb89ef136fbfbd0b038bd0ac83758ed6a99e8514c7a2a274ede815"
+      }
+    },
+    {
+      "case_id": "lut4_002",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "a0ad5bb7c529c948b987ebfbf3cf59b2028acae6b09752ae2899b309417df188",
+        "design.bit": "a6b6d363ff3b5eece5dd28ea025abff2fafcf1b980f2f1da1c54fb433e3dcde9",
+        "design.blif": "b52a41254fc0ad31c289215ac2c46d1cd56cd977535511071b0d51809c010801",
+        "design.v": "9319778e730c60a85cea2796b472a248fbf04ba1a0272a2176e2203122d68e6b",
+        "expected.csv": "9244b0c4ed5e7b31cf806570dfdae6df8920e6706303098a6bdac284112da62c",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "b6fd82f1221ee7a533c6c02505f877e5948f4654b83164370f9dcbfceb1c96b0",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "7d2f0f113c4e08734c3aa4f30eada76fd1fefda0e4e7034ff17d9ba7bb976291",
+        "synthesis.ys": "7c561f88cdbcb15bc6c8ae19350a42851daffe4ad36aab7ab5fd21b5d7219d25",
+        "tb.v": "5a48b550515dc796a5e17f061b7f0bbee1d6393c67bc867a604191515cb8c30b"
+      }
+    },
+    {
+      "case_id": "lut4_003",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "c79350bc5ee0f29d3c49c4ab34b8888181f1d82c16d89f4c7c53d6fcb07fc62b",
+        "design.bit": "83005eb369b30a8162d6fd33a9d2934e431cc352d7b2e1d47c3ef2934e13c138",
+        "design.blif": "562085228932923fdd4e75eafc3440ed854d6f6cffe4bb2a823bdfecc0eda1ad",
+        "design.v": "46ba1aca59ffeac0ef1d3a84ed256115e17824a0558ae7ec1ee527d488480b89",
+        "expected.csv": "7c9c034f077065aea89aee0e5ea511012c0b9627fa2de5cc9f26985e5522d1da",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "41661a02901ae77216af59602f7b7ea1f2e454e50ae01912451746e3150bb188",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "80cfe870ccdd7ea88caa5e43800d4e83c449286873f290cb5779398a9464f889",
+        "synthesis.ys": "7ab2596544c7916803e7235853dc63e97a77c91d108e7211d37609e23a4e737f",
+        "tb.v": "8ef6ea2c66280f94674495a819ad6f0ad2762115b6aac29cb755659aed5c1737"
+      }
+    },
+    {
+      "case_id": "lut4_004",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "e229231192302a1104ba26340ac0e7e79316cbfc149cb672e3a67382a88b68a4",
+        "design.bit": "e7017eab381b5ea95ba24894ae5624070c079c3b2ecb788420a68d3634fe3a15",
+        "design.blif": "4435cb4e00b338e4c30871e3e311ad93fc29211aad81a192a375fd9f8c9d2b43",
+        "design.v": "1eceabca2c16b84a0c454a5413c813ce62c536337d525bea35b3fb8d74bf774f",
+        "expected.csv": "6212af05daab9d29a83bb6339d6fde5e449a5d981121621d2d449377f0cdb25d",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "6e3c31e713ffa2e2a04fd667f0111f45bf5f400212adb053470a277987e90ad0",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "37e13264d33cc46af2218c6a27911c44b21a3a1ed0e774bf623a190b25b26a6f",
+        "synthesis.ys": "b7c1b179a66082bd0ad5d4908b9dc35ad2257f005eff4f5eeb6a19723d7dbfed",
+        "tb.v": "12de70ded1f10f30f3edc3b540fd02bbb57de3d1faf857fe052fc9ebb8cd84cf"
+      }
+    },
+    {
+      "case_id": "lut4_005",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "ff4c58b6a52f54733875b00abd2e4544538b0ffbcda3403a1208c89fb92b4c4a",
+        "design.bit": "fd87a6e92035f86c65b1197c7a69ca7162e4a7765f1da551724d88e35329619d",
+        "design.blif": "765e31af1869ce4ed64d77cc5b4f4e64d2c46167932fdc36b528269a62061782",
+        "design.v": "0a394a10b8e8f9cb4275348d6b54d74b550ae7ff81bf8115fe71adbf66f12392",
+        "expected.csv": "948f12de765181261b4362ac70878c17688a58b669874eafde89be835f5b9429",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "aa2b71082369a278e9c0462c874fe090160fc5e24f391263d7466b15ac5f311d",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "910f774029cc1a0cdfc8ec68f020099f6362c8b62522ffc39fd8dbe35e4e8d22",
+        "synthesis.ys": "8d2506c9d8d84694bbdc9dcde4a22b47bffaba4b95437692774b33654a91c8cd",
+        "tb.v": "e553308c67045575cff7ca795a36eb6416e4a4ee2be06bffe3e049cbe3178b08"
+      }
+    },
+    {
+      "case_id": "lut4_006",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "9dccb4ae405cbc5a34c46efcc70308b6ed3921a4c998da22ccbe1b18a5e32c09",
+        "design.bit": "29dba6509d26cbec5006befc9e8d94cba5646099a6f0b841b7d20d3fed61d44c",
+        "design.blif": "cd5453d71a390ce3744e1e019448d20e7bf20729cac8b73165fa0b211b9e975a",
+        "design.v": "b63fd41f69e25c9768c150835117efb19c2eb7045dc75f4eef7c2856ac95a075",
+        "expected.csv": "74383d217cd9a753741b89162aff6117dddbcdae1c77b05aa4f893ab131d0ff5",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "21e0c2238de9b80dded8587be3790c04a5cc0cdddccac54dabf1cebb9bf56795",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "214d8eac9314d0f13829b957df31558fd7de11ed4b4b7667d55b7e156bcf9cb3",
+        "synthesis.ys": "10b7bce06ba59e6218617149d287b77b5a5fdce763a3cee50a6b066ad13169dc",
+        "tb.v": "d0bf84f4b9ec59262e06724dd9f6d6c68937939b529367441915643a3b1e7602"
+      }
+    },
+    {
+      "case_id": "lut4_007",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "d78d4dd894f425688917d9b0f42277c3f369d32df6f66699e67913c89b240402",
+        "design.bit": "a762442459b5643b05e20731919d42ab574cb5316ea278620593f2fa4af21971",
+        "design.blif": "3b41c5867ec634b17523675b471d9c8500cc5f08cbb52b8d134cd0fe5fc1e985",
+        "design.v": "3b40805c790333a52572e86b554754a6e1e19edd20e4fd6f2fe0c3c66ffca2f3",
+        "expected.csv": "99c8b44a566a3841d74dba144ad26a00fabc1e5963113a1efeaebe29fa7d7540",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "8012880aca59bcc51dbf2449ee499c537d9a440a6e79418e018d908965ee0a45",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "a61ba57b096a97d7c76fdd2a4ffac2676d9eac9083f16351b94926d2d401008a",
+        "synthesis.ys": "56513b26643b2a59f7e4bf893302614e3c46398eb6da5f49b5bf360062d86426",
+        "tb.v": "94f4a3d3ad41771c5092ff95c948fd5cde80894f13814f2689822d536f44829f"
+      }
+    },
+    {
+      "case_id": "lut4_008",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "727bcf5150efda2c9aaaaba10a05cb05249fea99449363446cfcb3744673d9fd",
+        "design.bit": "76aadb4c34351f152b6a5129f651416dbc70422324a1f42e30a48a403ef42625",
+        "design.blif": "c82c85371b94a29f3a065c2a2586183dc23c380029339f31e76eed1dd37207d1",
+        "design.v": "a69e99c9217da2d9fe9c92d670e3f2d40770b06166c03bae6934292a8ac964e6",
+        "expected.csv": "31e417e585f204e4f2d1f85c395446ca9eea71392477425e1ed773fa13f5e7dc",
+        "fix_pins.place": "21f6c8e784cc5372fc726eba6dcb3436347456b2b0ce4159095f347bb258ae65",
+        "implementation.openfpga": "24d82454649d06959a746fd99416669e2835d5364bc96652216e3922635f6e74",
+        "pin_constraints.xml": "239d7a4185b22520b1455537be12e2eceaa3edb0c5ed7f555062ddd53d1b48b0",
+        "resource_map.csv": "52381908338d41f75d5530dfb4b950966e5335b2fa49a19b217b8a869c735550",
+        "synthesis.ys": "5afc0690d60054e6b1fbd74af493d6828a9b47484948ef0a405acb94ea041ac4",
+        "tb.v": "7916ae1163591ab5ee37e091cf25648ce6143c1664a4b9fe56afcfcc07bdb561"
+      }
+    },
+    {
+      "case_id": "lut3_001",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "00baa987026313fb04cc258224fdd14d2b5dba8b73e2645a16f89fe90cb77e3c",
+        "design.bit": "4036d8cfd206d7e85a0bf2f0688a8e8a19a3c90614fe5860e1360a76f6afa3be",
+        "design.blif": "b82842badd83ff977b0ec679af000daf4cadc14d7b93caeef413823d7c79cfa3",
+        "design.v": "eba156bd9df33db7f8a658859c44c3bfa1c7095241087d4e19890377b924d2d1",
+        "discovery_design.v": "db036d04fb235560d82e2df582c359e520b79a68e8bef9e4cb5b7456e66c09a0",
+        "discovery_packing.openfpga": "fd3213be59864fdf9dec1be12f7becb652157f5a9bbd2ba2e8f443ca60264fe6",
+        "discovery_synthesis.ys": "72fe6076660f5a3e0a66cd4a9fe037edbd3e9e611489fb41ad426d289d724947",
+        "expected.csv": "e7bb04724fece7dc76390b6b8a66be6d92325320d245d0be17168eb8d8919a4c",
+        "fix_clusters.place": "5d71c98876fd38bf04b00638926b9e003584b6e8c3e37e468f822132d4926876",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "7e22a68df8bd66bf0e7c690ecc7111c2c03228f2d570f1be5f9473bf515a0a02",
+        "packing.openfpga": "ad943aa54d276013e66a2af77d289c7ed8ca5acd56a53ef3e94cce1acda9471d",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "949d18ee972e5132e6c26397ff6c944a31e0634cb7b47b9be6ae0d1190db2018",
+        "resource_map.csv": "f9941597a5c8a22628b40aced8d335ca9cf3448b1c9d3bc32709e816a16da4a7",
+        "synthesis.ys": "a549a070465eec2fce9a621c662e718f53e06633c6ca78d4d9c5213262252552",
+        "tb.v": "ee64e36bfd11f830dab8b0132bc4f4aae7759f22d27a05d33a8a307a6656b6af"
+      }
+    },
+    {
+      "case_id": "lut3_002",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "2a68171bc0eef703c6b0136eff4903ebb5af3fb3b71e677c74a0f33eeb73c40e",
+        "design.bit": "80d6652632c9788b23672e54e5465496d15317ea875f60eed6b93cabc0b83d7e",
+        "design.blif": "a765550f31c1c048cc71d1a0bedfe1ebc45a3c028346e4e48ffe8e8931e9ff33",
+        "design.v": "34d651eedc6204dbd7405ff3016d34c249f6ceb4033e5c0d76289749a604dbdc",
+        "discovery_design.v": "302157e8fc37b6098d61dd8944adf8fd36a1a4b3a20438a3b4131e9d69d095f0",
+        "discovery_packing.openfpga": "20737d6572ea7889bc7c5290f137f2fe90fc6ba0b817b31dc370234cb3636515",
+        "discovery_synthesis.ys": "583215bcc56e3b3d520a22fab04fe2945bfae46c92a865630bae4c45ca24cccd",
+        "expected.csv": "7fbd98688203640af10b9d58537deebad01372db61c30ae199adcfc349d59559",
+        "fix_clusters.place": "5d71c98876fd38bf04b00638926b9e003584b6e8c3e37e468f822132d4926876",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "72a5cdb7071fe395f2ac0abbc81b3700f50112ea2176e48e569f7a02115c99e5",
+        "packing.openfpga": "f0765b74d4cede28a5ff8670cad831fe67017bcd02521a48b470bdcd0ea34951",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "949d18ee972e5132e6c26397ff6c944a31e0634cb7b47b9be6ae0d1190db2018",
+        "resource_map.csv": "eb97d0c45e55bca733d4c505f8193391ebf5b0a18e2350781046babb6046702a",
+        "synthesis.ys": "c926e6988e44df83195e808fcc80992f11920bfb615c58272b6345b2a7d1a8d9",
+        "tb.v": "004596aedc1b9b27687dc7a4477c5ed22260287992e81a2867bc7060e4518c02"
+      }
+    },
+    {
+      "case_id": "lut3_003",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "0502c634c6e085530b0fd938c0761a6ba0fdb9e43771e1ec408e44ac2774cb86",
+        "design.bit": "e81316cfd5498423af74c40c7e1b9a9a6bc09d584bcd324d8e547590edbbe62d",
+        "design.blif": "4cab25e0088876cbc8cb83a4de4bfd03f4f31826c8a7c37a0bf1f28ecac44b34",
+        "design.v": "f65daab02022e65c51ea5737801cdba0c7c3eca84beddebbe2e8c8f5d119feea",
+        "discovery_design.v": "6c3b5390ad3a59efddda7d8f1a4f899212a8d5bcc267a61330ca761528e11c2e",
+        "discovery_packing.openfpga": "32e84657c84725236a92b2181aa221fa87a265b71d53eb3249a3a564b71a0282",
+        "discovery_synthesis.ys": "f46aa5dd347c4b31a42430cbf9e5ad6641db4a7f36aeb5c463aa6d196f9c6aa3",
+        "expected.csv": "d033b936fdf5aec21386213a3badc770e63b37be5aa33ccc29f827d0c88fa103",
+        "fix_clusters.place": "5d71c98876fd38bf04b00638926b9e003584b6e8c3e37e468f822132d4926876",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "d4f27b6f9f3603e1deefe02f3ac97c1154692b495d4f5f8a3b5077c94883c13a",
+        "packing.openfpga": "a33abd336d39b435bce2e6eed7c6c16f9e81d520f03a972496addf0aa078ab0e",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "949d18ee972e5132e6c26397ff6c944a31e0634cb7b47b9be6ae0d1190db2018",
+        "resource_map.csv": "1e43f983655bc7c512ada007d160588a4684aca1a86d0c39f18251f98363af6d",
+        "synthesis.ys": "e27a599bccdd7dbf6ec95f98a295d3bd68f7a52870911dbd993a3e0f7f0fa5ea",
+        "tb.v": "82860dbdfad6ae143aba0a8213f4e3ade6495416b565f50bca59c099d9417f8a"
+      }
+    },
+    {
+      "case_id": "lut3_004",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "26df1c3ee8e0d0c5d39c4427b5c71ccaff74c1d830edb01c1e6b5ce9c2c70d7b",
+        "design.bit": "70e3f7f61f493f487500a36c8a3d47a9e829df73a452f244e3a1bd10471d2f4b",
+        "design.blif": "a84ee7141ac7821ef674342ed7f9207860c7c6c9f2f8e7b85251d765ead44230",
+        "design.v": "04f0725cc952d810dd4821ae49fd32c6d5b049ecabb1face347f693c7042ad56",
+        "discovery_design.v": "377b58298d9e12ed5d636c473a07aad91084966b5e9601d01be0530f9350760c",
+        "discovery_packing.openfpga": "03b48ce2132f8afe6fb1fbd4df32b84bb26594ca2122ea61b018a2a5f451afee",
+        "discovery_synthesis.ys": "d013e2ba7b378bc84a2577505735987a2aed5cd5d47ed41108a7abae42caa5fe",
+        "expected.csv": "89c0b254de74d296a781720de006f4d8d43482408afd91a6e95134da9d1c15f7",
+        "fix_clusters.place": "5d71c98876fd38bf04b00638926b9e003584b6e8c3e37e468f822132d4926876",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "7df50df588a3b452a1ea17838e14f00306680da577173ecb5c3fc4cbaa0f4cee",
+        "packing.openfpga": "2c49f8c3fdb06ea20bce5842400912b0c13cd916e48116a36a834af08f939f9f",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "949d18ee972e5132e6c26397ff6c944a31e0634cb7b47b9be6ae0d1190db2018",
+        "resource_map.csv": "68d07f34b895ad3c97498b08f3f47674d7de8a2d40083ee76cf32d8b466cd2d2",
+        "synthesis.ys": "96e3bc5213fa7e3b2eea90c244daca9b6ab3f5b71009a5a2c85628b5ed63403d",
+        "tb.v": "7ad789dea01617dd251e47372a950891d71b44e53d4f004d4973407da9118608"
+      }
+    },
+    {
+      "case_id": "lut3_005",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "d00b16528df8fbfd3052b92b99ef71639da55308b61ee5decc6f0181be32542f",
+        "design.bit": "2d335edfdf552cd02c59afd7e9d879a71c28f59d75f8769279ebf2d11c2d6396",
+        "design.blif": "b82842badd83ff977b0ec679af000daf4cadc14d7b93caeef413823d7c79cfa3",
+        "design.v": "eba156bd9df33db7f8a658859c44c3bfa1c7095241087d4e19890377b924d2d1",
+        "discovery_design.v": "db036d04fb235560d82e2df582c359e520b79a68e8bef9e4cb5b7456e66c09a0",
+        "discovery_packing.openfpga": "8e208dccb3086330dd2fdb361493f794d5869ee8316280bba3671906aed6c07e",
+        "discovery_synthesis.ys": "ad84b53b3633482bd134bde354437a24f18c44f0c27f0ef59357e9535a962a84",
+        "expected.csv": "e7bb04724fece7dc76390b6b8a66be6d92325320d245d0be17168eb8d8919a4c",
+        "fix_clusters.place": "4d86845b4293fc4dec4c59346935ac3241df62dc5b6e5939a12bb2a239e505e3",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "9183fe012fdf9f36d6af6ec5eb45dfd66067a988f0d887c3e465f8e5e761aa28",
+        "packing.openfpga": "5a7d4296e0bc7823f900a5a2f360ce8b78a9c3dc2ef9c1e2a448c47b4167259c",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "498f1f4ff6a9a8460715a4d16030e007f63baf71e13de21f511d82c0b9c595c5",
+        "resource_map.csv": "9db31e06b20263bd2a7d750570bcb0c65314506d2009730fbf7909dd8eac3d2b",
+        "synthesis.ys": "5462244a95d7bd639bbaeeba03725ffff05773447c66944ee31b002812550fb9",
+        "tb.v": "98785c6960d1caea6543778b999951628ace8ac9769fed2a130b2bbe761e6d85"
+      }
+    },
+    {
+      "case_id": "lut3_006",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "d9e7daee933d2c341a13bccb8b92fcc5ba716bb0aab68c7fcab15be60e785b12",
+        "design.bit": "46c24291075e20bc49c47d5f51b2cec703646469c06ce68991fc624f05048396",
+        "design.blif": "a765550f31c1c048cc71d1a0bedfe1ebc45a3c028346e4e48ffe8e8931e9ff33",
+        "design.v": "34d651eedc6204dbd7405ff3016d34c249f6ceb4033e5c0d76289749a604dbdc",
+        "discovery_design.v": "302157e8fc37b6098d61dd8944adf8fd36a1a4b3a20438a3b4131e9d69d095f0",
+        "discovery_packing.openfpga": "6a1a9cc2425e06be3cbb6825a0b0d828151da8d84b3f27b1aadef8f45d64f1d1",
+        "discovery_synthesis.ys": "0a3771785fda1ea2b17dfd6c21dc9e4c665140fcfc279a7d5bd0cf6effa603e8",
+        "expected.csv": "7fbd98688203640af10b9d58537deebad01372db61c30ae199adcfc349d59559",
+        "fix_clusters.place": "4d86845b4293fc4dec4c59346935ac3241df62dc5b6e5939a12bb2a239e505e3",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "bff629972c87f80f2577527d47798f62cacf2771eebc66a797ecddd03d2e71c9",
+        "packing.openfpga": "59278fff3971c13cc59e33b29166e009ce86cbd29ea5ec5e5828cbbcd467c71f",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "498f1f4ff6a9a8460715a4d16030e007f63baf71e13de21f511d82c0b9c595c5",
+        "resource_map.csv": "df2ab6845ee9b990400eac8801f0f537092a5adb24e2392de080696549da91ba",
+        "synthesis.ys": "9efa8fbaa26b1d2098a2625476e99c1f1452732e9280c014e017b92a94fa31ee",
+        "tb.v": "3fbf5b62d08d08e71ddaebf0724e77fa73e4b7099cb581e819ac3f6109578237"
+      }
+    },
+    {
+      "case_id": "lut3_007",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "624a0c6f407313f25da0ccfbebef1d5a9a2b273725edb0c361eb3cc921987b6e",
+        "design.bit": "e30df241883083cf6f927a5fa4389e180556d816150d3bfd387d5491a3ff311d",
+        "design.blif": "4cab25e0088876cbc8cb83a4de4bfd03f4f31826c8a7c37a0bf1f28ecac44b34",
+        "design.v": "f65daab02022e65c51ea5737801cdba0c7c3eca84beddebbe2e8c8f5d119feea",
+        "discovery_design.v": "6c3b5390ad3a59efddda7d8f1a4f899212a8d5bcc267a61330ca761528e11c2e",
+        "discovery_packing.openfpga": "c85838b8c16485030ed395b7d2f9430fd4ea341e4a308cfe07a4b65997dac5f5",
+        "discovery_synthesis.ys": "6fe07af2370b08fdc9fe197bc08a83d48e5397b59ba14fff7fe0b05a4c21cf80",
+        "expected.csv": "d033b936fdf5aec21386213a3badc770e63b37be5aa33ccc29f827d0c88fa103",
+        "fix_clusters.place": "4d86845b4293fc4dec4c59346935ac3241df62dc5b6e5939a12bb2a239e505e3",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "143839e92de59061e342dec4a58fcec5a95fcfb0219ee90ee85a339d307dc9f9",
+        "packing.openfpga": "a55d4c7fce90815a38e1170a95fefd72468daef3f08528e7e34914cb0c6e5c7f",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "498f1f4ff6a9a8460715a4d16030e007f63baf71e13de21f511d82c0b9c595c5",
+        "resource_map.csv": "e82e7baf77fd3a191a6fc9ff41d9f761eb70116af1bd0f1bb9ba1c6a13ab33fc",
+        "synthesis.ys": "a7e648ddfe9feda3f60c4aa40e7ccc0bcc457ba544bf49ac415f50d526920421",
+        "tb.v": "77dc24ed629e51ea6419a1f3daab72768ea21cc00ac296a6df22a6bec81eba11"
+      }
+    },
+    {
+      "case_id": "lut3_008",
+      "byte_identical": true,
+      "sha256": {
+        "case.json": "da755c27ba66def783f17aaf5659fafa5d5fc76430cd2fb9b425c7055a69f5bf",
+        "design.bit": "37a6fd3427016f7a983cb18842212b0102ed2d55562b0e2971529b12a83d7974",
+        "design.blif": "a84ee7141ac7821ef674342ed7f9207860c7c6c9f2f8e7b85251d765ead44230",
+        "design.v": "04f0725cc952d810dd4821ae49fd32c6d5b049ecabb1face347f693c7042ad56",
+        "discovery_design.v": "377b58298d9e12ed5d636c473a07aad91084966b5e9601d01be0530f9350760c",
+        "discovery_packing.openfpga": "28abaa8b5a759360bbe88de5ef30b55938cca1106cf955baa1ebafb3298b5a41",
+        "discovery_synthesis.ys": "f3369f4c2a08d972042ec7280162e4257c4df40574aef3dca71c46ab55540700",
+        "expected.csv": "89c0b254de74d296a781720de006f4d8d43482408afd91a6e95134da9d1c15f7",
+        "fix_clusters.place": "4d86845b4293fc4dec4c59346935ac3241df62dc5b6e5939a12bb2a239e505e3",
+        "fix_pins.place": "1137e72f01c3ff9d0a4f8a1d5a8429ec0fb1f1efc8601cfe5533c97db5700200",
+        "implementation.openfpga": "bab26a4656b5f443734cd9ec7856a531b6b051b1cee5152eff3c7e6d5578e560",
+        "packing.openfpga": "4b67ea60416df89548dab5b141c302fb91ffa99fd7ba86625f6c6f093c7f187d",
+        "pin_constraints.xml": "b2a72a258d5f40af87b513a2e61ae5ea7646adaf9508b27a7ff99e9b5a58c6dd",
+        "placement_proof.json": "498f1f4ff6a9a8460715a4d16030e007f63baf71e13de21f511d82c0b9c595c5",
+        "resource_map.csv": "47868a19d53c143498983c4c9d907462b70924925c62a46e046f12a6c7d70261",
+        "synthesis.ys": "cfff3ab9ef300e00a602b2aeaabbb916df8c1bd25612af685add51c0c48af928",
+        "tb.v": "10e05b25dfc099b865e1c55ce2831e52d289eab80e800f305ddbdbfbc0c45df0"
+      }
+    },
+    {
+      "case_id": "ff_001",
+      "byte_identical": true,
+      "sha256": {
+        "architecture_bitstream.xml": "b0e390b95ac84b1ddd49abd13203671df2633275f18a2bd48edf8d72844dc0f2",
+        "case.json": "1fe1a9ffc14f9a44723c2ffc1c2aea01335e356d7fe9a29064a64e04394c88c5",
+        "design.bit": "4c29430a8eb53a01ef8c9b13abee0824a9c02d29a7fdd9712857eb76000d3c39",
+        "design.blif": "3d3b896bc849372100514ac348a32f859104e30a5ddf5e476a1d1e50c9cba7fa",
+        "design.json": "4e90dddafd92f136d505fe5d2ae8b5acf1d42cc3503c9bc3a2a9b7147feaa969",
+        "design.v": "682b92115c6b7ccc449e5c5034147211fdc865029da47f3a39fec2487f734e1d",
+        "expected.csv": "fdd749ebc8efc8664727807462b27b299b8e8b9a642e86a1fe8c2e3802876c0b",
+        "fix_pins.place": "c2a51e8eebfe81c4070ce33c3b1110647216b2a448f90a1ae5971fa6d82f733f",
+        "frame_map.xml": "6193c9233b62fd9b0ca132840f3f04bbc0e9baac9fce940ba4b679f8f7a9743b",
+        "implementation.openfpga": "9547e0d2983462ff7bed38cdfe27129ffc6c8469dbb5464870dd438ad69a2810",
+        "packing.openfpga": "1c2e5c82e24609b83d0139dd9ff3a148fc8c07bdcdba18153f9c529df61c6f53",
+        "pin_constraints.xml": "064093c4dbfa798d513e44b49740dd477c28baa9ab0af1225c34147d5a671e1e",
+        "resource_map.csv": "3f9291c2d951973099e8b213555217807b7c419a4044fe715555cda9cc5bfe9f",
+        "synthesis.ys": "974d87dae55dc36e6f1bd1e6cfa6dcc25a7adfbf569d9a0a7b1c02ceca0dbf8c",
+        "tb.v": "08e5aedb1a06c349d50b05d3d604747d2980a9cb029328ee161aa935b8136e49"
+      }
+    },
+    {
+      "case_id": "ff_002",
+      "byte_identical": true,
+      "sha256": {
+        "architecture_bitstream.xml": "ddea6e52a1fee0ffcb8b4aeb85658c288ba9b9e96e772fb2463faedffbe5608e",
+        "case.json": "65db69efcc9898f1d72cfbd32355831cecffe5d95c93d7f109b2301d7ec53884",
+        "design.bit": "983e4b49d7f3b8d282736db8449ac3a467dd7ac65c4fb03727788990579986d8",
+        "design.blif": "88e5ec1be6430c1fcc6a61fb3edac5b4a28ec8815015daca8e9e726874a347e4",
+        "design.json": "be927b0942eab929c81df379f284232ed28047a0714b09841e90934ab1c16c1d",
+        "design.v": "484181fcba1261acc4a9af883b1f134b32bb8e9587df6e9a7cd9348d8b867717",
+        "expected.csv": "24c996c63f3e856e00234ac47fcf3d3051d6cea3084adb800309ae4056133315",
+        "fix_pins.place": "9b9d732ab47e6d1bc624454d302f1a096c47ffd5810439c8730f5da91356c742",
+        "frame_map.xml": "eed93812e8b113d8a5933b2bd9d0173d4d997eda582ba2187484a6528061dc1f",
+        "implementation.openfpga": "120bb68ad5bc7bdaec56b50b27a5b7a1d2128c261a2279022dba886fe773a2c4",
+        "packing.openfpga": "a79ed6644e20abfbd41408c1e1193fca080b5f49a69ac0fff3da7c2baf30d93d",
+        "pin_constraints.xml": "3b4811579159be3ebe393c936e67abfbb8a923fc2a0ce4f4aa69c75a31998471",
+        "resource_map.csv": "872ff36abdb1bddf06777e1571029ef10047cecaf18d522c6bd5faa8c20a6186",
+        "synthesis.ys": "39c68defd4aea31399d1e4b999e053811944ef638aa7c8046d55b39bb8e733ff",
+        "tb.v": "6ffa5869d9f4d9b46133dfe25fcb0e91aa1de8cdfe5106cb1007cae8ad868afb"
+      }
+    },
+    {
+      "case_id": "ff_003",
+      "byte_identical": true,
+      "sha256": {
+        "architecture_bitstream.xml": "7f01ec244f4933e23ac8c854ef57f85163b11de114857c4a19ab3d6b71c5def6",
+        "case.json": "1b7653701440f38372a1d0ff08beada10ffaac8c9e057f7d36df63684a55992c",
+        "design.bit": "da5766a4044fb6eeaac386bd2458317e518111c2e1a968f2aef086c414e8f58d",
+        "design.blif": "5b58b829bf9c0466afa7c108197a90502e4fcc62546600c65e562c8f7be796f1",
+        "design.json": "79dfbb00b6e2dc985cf80f8d86cd17574f8027b34b25bf031136f223768b7626",
+        "design.v": "eb1cbc08a7f6c18748d9abea9e897fbde14b3d2ee1383b65a7cb3b9a0adaf20d",
+        "expected.csv": "481143df04ae55d86171306445dfcb1bd41c52df9c813dfd41452523ea4004a4",
+        "fix_pins.place": "84850c1e533fae7dea63ca03220decce2555d0cdc00fbef81414168861c8048e",
+        "frame_map.xml": "9a1cb62f14bb76ee4928ff15d6340903aca037e676c9d0f15a954a7732edd31c",
+        "implementation.openfpga": "bcfce6115a30fe9f538ab068e2dfcabe467683a04f0db44b18ec7df8429cb4e3",
+        "packing.openfpga": "2dc5d7fa62a5dbaf5b833cd1b246e287710c19705cd38c1b2c6c5ee418025460",
+        "pin_constraints.xml": "4a8ceff6de2632be3a306460ccdd88b9f46faaef0bc8d624451aebd4bc87ff9f",
+        "resource_map.csv": "203d8b01681902c4f616f3e47310c8e3ff1ccfe9597b775789eac404fa2cfa92",
+        "synthesis.ys": "d8d5ac9ea2d784f1504d7df26d4b7b412d3a649d56645a17f05aacebab02a00b",
+        "tb.v": "69af1053d9e633260e1b573f8d1ac674b6aa301132b9319664a0f36d87dc6d1c"
+      }
+    },
+    {
+      "case_id": "ff_004",
+      "byte_identical": true,
+      "sha256": {
+        "architecture_bitstream.xml": "a52cd86f399502135b540db059b73e2e11398f35708217882e6c9060fc3a9c44",
+        "case.json": "513e51c6611468020c3eebda4d5f652c2942efd82ebcadfb0016378eb436ac0c",
+        "design.bit": "373e7ea40d2ce6e753227fb6fb9441750d7912d4641f487319f63a11836eb6e9",
+        "design.blif": "bf78b7742fe3c7bcbf019a244a041455cbbdc82b7330b3ad1f9720042c5167fe",
+        "design.json": "d992e370c8e7c242d5b0c351ab1d691b3c2753522d93d7109ba8a4b5ab7acae1",
+        "design.v": "2b74e781b5db8b9203430de675cfd3084f104c58aaf0835cb10d2498575f6693",
+        "expected.csv": "9335ca8425ae1127541d9706b025c9bfdd92cb79cbb563d55ac29b5efe02d774",
+        "fix_pins.place": "56b38904710161610649318c30a8c3e9c5eace8cbc4d577e1eda9acd604201e7",
+        "frame_map.xml": "92aa3ce5f3c73b5eb6eb6637a8b54687d584049a332c900384eba72e34a6fa1b",
+        "implementation.openfpga": "2b473adb3a969631fff8b72d6f29b1fc4b50c504e9286b0e0837911e585ebdd6",
+        "packing.openfpga": "c16f7ff15f1e84fdc59d4cb3295ce477b52f0ebcad8ab5f4d674dc3bd5b31628",
+        "pin_constraints.xml": "43976eb380ebf0c8e5806bab6b0b5a29deecac351df6ae538cb6311875725b4e",
+        "resource_map.csv": "e05d7938692b8799cad0bd21fc4c9a9fb3b88310649fbc8dc74b0f01ae5febb9",
+        "synthesis.ys": "62c029b9f15ef46b14c561cf41430e2c570f64292a6da3eed9434334a163720d",
+        "tb.v": "1982e86fc357a36f387fb9d0756bcec1fa68d316768bec405de9936249de9583"
+      }
+    }
+  ]
+}

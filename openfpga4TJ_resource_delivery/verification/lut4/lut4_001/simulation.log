@@ -1,0 +1,7 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_delivery_smoke/openfpga4TJ_validation/results/lut4/lut4_001/delivery_smoke/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_delivery_smoke/openfpga4TJ_validation/vectors/lut4/lut4_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_delivery_smoke/openfpga4TJ_validation/results/lut4/lut4_001/delivery_smoke", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=100"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_delivery_smoke/openfpga4TJ_validation/work/lut4/lut4_001/simulation
+FPGA_CONFIG_DONE rows=18784
+LUT4_PASS rows=16 checks=1920
+
+returncode: 0
+elapsed_seconds: 200.616291

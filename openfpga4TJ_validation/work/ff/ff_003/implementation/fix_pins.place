@@ -1,0 +1,4 @@
+seed 6 0 0
+toggle 6 0 1
+clk 6 0 2
+out:observed 1 7 0

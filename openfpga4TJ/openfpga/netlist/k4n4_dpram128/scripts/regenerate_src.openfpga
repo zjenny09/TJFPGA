@@ -1,0 +1,39 @@
+# OpenFPGA script to regenerate SRC with channel width 36
+# Usage: openfpga -f regenerate_src.openfpga
+# Prerequisite: Run yosys first to generate intermediate/alu8_mem256_top.blif
+
+# Step 1: VPR with channel width 36 (pack, place, route)
+vpr arch/vpr_arch.xml intermediate/alu8_mem256_top.blif --device 6x6 --constant_net_method route --route_chan_width 36
+
+# Step 2: Read OpenFPGA architecture
+read_openfpga_arch -f arch/openfpga_arch.xml
+read_openfpga_simulation_setting -f arch/simulation.xml
+
+# Step 3: Link architecture
+link_openfpga_arch --sort_gsb_chan_node_in_edges
+
+# Step 4: Check netlist naming
+check_netlist_naming_conflict --fix
+
+# Step 5: LUT truth table fixup
+lut_truth_table_fixup
+
+# Step 6: Build fabric with compress_routing and generate new fabric_key
+build_fabric --compress_routing --write_fabric_key arch/fabric_key.xml
+
+# Step 7: Write fabric Verilog (SRC)
+write_fabric_verilog --file SRC --explicit_port_mapping --include_timing --print_user_defined_template
+
+# Step 8: Write fabric SDC
+write_fabric_sdc --file SDC --explicit_port_mapping --include_timing
+
+# Step 9: Repack design
+repack
+
+# Step 10: Build bitstream for verification
+build_architecture_bitstream --write_file bitstream/fabric_independent_bitstream.xml
+build_fabric_bitstream
+write_fabric_bitstream --file bitstream/fabric_bitstream.bit --format plain_text
+
+# Exit
+exit

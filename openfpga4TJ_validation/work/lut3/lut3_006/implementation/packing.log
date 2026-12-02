@@ -1,0 +1,314 @@
+command: ["/mnt/d/openFPGA/openfpga4TJ/openfpga/io_constraint_tool_win/tools/bin/openfpga", "-f", "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_006/packing.openfpga"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation
+Reading script file /mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_006/packing.openfpga...
+
+            ___                   _____ ____   ____    _     
+           / _ \ _ __   ___ _ __ |  ___|  _ \ / ___|  / \    
+          | | | | '_ \ / _ \ '_ \| |_  | |_) | |  _  / _ \   
+          | |_| | |_) |  __/ | | |  _| |  __/| |_| |/ ___ \  
+           \___/| .__/ \___|_| |_|_|   |_|    \____/_/   \_\ 
+                |_|                                          
+
+               OpenFPGA: An Open-source FPGA IP Generator
+                     Versatile Place and Route (VPR)
+                           FPGA-Verilog
+                           FPGA-SPICE
+                           FPGA-SDC
+                           FPGA-Bitstream
+
+             This is a free software under the MIT License
+
+             Copyright (c) 2018 LNIS - The University of Utah
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+
+Command line to execute: vpr "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/vpr_arch.xml" "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation/design.blif" --device 6x6 --constant_net_method route --route_chan_width 36 --pack
+VPR FPGA Placement and Routing.
+Version: 8.1.0-dev+v8.0.0-10863-gddc3ac408
+Revision: v8.0.0-10863-gddc3ac408
+Compiled: 2024-07-24T01:26:42
+Compiler: GNU 9.4.0 on Linux-5.15.0-116-generic x86_64
+Build Info: release IPO VTR_ASSERT_LEVEL=2
+
+University of Toronto
+verilogtorouting.org
+vtr-users@googlegroups.com
+This is free open source code under MIT license.
+
+VPR was run with the following command-line:
+vpr /mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/vpr_arch.xml /mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation/design.blif --device 6x6 --constant_net_method route --route_chan_width 36 --pack
+
+
+Architecture file: /mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/vpr_arch.xml
+Circuit name: design
+
+# Loading Architecture Description
+Warning 1: Model 'io' input port 'outpad' has no timing specification (no clock specified to create a sequential input port, not combinationally connected to any outputs, not a clock input)
+Warning 2: Model 'io' output port 'inpad' has no timing specification (no clock specified to create a sequential output port, not combinationally connected to any inputs, not a clock output)
+Warning 3: Model 'frac_lut4' input port 'in' has no timing specification (no clock specified to create a sequential input port, not combinationally connected to any outputs, not a clock input)
+Warning 4: Model 'frac_lut4' output port 'lut4_out' has no timing specification (no clock specified to create a sequential output port, not combinationally connected to any inputs, not a clock output)
+Warning 5: Model 'frac_lut4' output port 'lut3_out' has no timing specification (no clock specified to create a sequential output port, not combinationally connected to any inputs, not a clock output)
+mode 'io[physical]' is defined by user to be disabled in packing
+mode 'fle[physical]' is defined by user to be disabled in packing
+mode 'fabric[default]' is defined by user to be disabled in packing
+mode 'frac_logic[default]' is defined by user to be disabled in packing
+# Loading Architecture Description took 0.04 seconds (max_rss 18.6 MiB, delta_rss +1.4 MiB)
+
+Timing analysis: ON
+Circuit netlist file: design.net
+Circuit placement file: design.place
+Circuit routing file: design.route
+Circuit SDC file: design.sdc
+Vpr floorplanning constraints file: not specified
+
+Packer: ENABLED
+Placer: DISABLED
+Router: DISABLED
+Analysis: DISABLED
+
+VPR was run with the following options:
+
+NetlistOpts.abosrb_buffer_luts            : true
+NetlistOpts.sweep_dangling_primary_ios    : true
+NetlistOpts.sweep_dangling_nets           : true
+NetlistOpts.sweep_dangling_blocks         : true
+NetlistOpts.sweep_constant_primary_outputs: false
+NetlistOpts.netlist_verbosity             : 1
+NetlistOpts.const_gen_inference           : COMB_SEQ
+
+PackerOpts.allow_unrelated_clustering: auto
+PackerOpts.alpha_clustering: 0.750000
+PackerOpts.beta_clustering: 0.900000
+PackerOpts.cluster_seed_type: BLEND2
+PackerOpts.connection_driven: true
+PackerOpts.global_clocks: true
+PackerOpts.hill_climbing_flag: false
+PackerOpts.inter_cluster_net_delay: 1.000000
+PackerOpts.timing_driven: true
+PackerOpts.target_external_pin_util: auto
+
+# Building complex block graph
+# Building complex block graph took 0.01 seconds (max_rss 19.0 MiB, delta_rss +0.4 MiB)
+Circuit file: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation/design.blif
+# Load circuit
+Found constant-zero generator '$false'
+Found constant-one generator '$true'
+Found constant-zero generator '$undef'
+# Load circuit took 0.02 seconds (max_rss 19.5 MiB, delta_rss +0.5 MiB)
+# Clean circuit
+Absorbed 0 LUT buffers
+Inferred    0 additional primitive pins as constant generators since they have no combinationally connected inputs
+Inferred    0 additional primitive pins as constant generators due to constant inputs
+Inferred    0 additional primitive pins as constant generators since they have no combinationally connected inputs
+Inferred    0 additional primitive pins as constant generators due to constant inputs
+Inferred    0 additional primitive pins as constant generators since they have no combinationally connected inputs
+Inferred    0 additional primitive pins as constant generators due to constant inputs
+Swept input(s)      : 0
+Swept output(s)     : 0 (0 dangling, 0 constant)
+Swept net(s)        : 3
+Swept block(s)      : 3
+Constant Pins Marked: 0
+# Clean circuit took 0.01 seconds (max_rss 19.5 MiB, delta_rss +0.0 MiB)
+# Compress circuit
+# Compress circuit took 0.01 seconds (max_rss 19.6 MiB, delta_rss +0.1 MiB)
+# Verify circuit
+# Verify circuit took 0.00 seconds (max_rss 19.6 MiB, delta_rss +0.0 MiB)
+Circuit Statistics:
+  Blocks: 243
+    .input :       3
+    .output:     120
+    4-LUT  :     120
+  Nets  : 123
+    Avg Fanout:     3.9
+    Max Fanout:   120.0
+    Min Fanout:     1.0
+  Netlist Clocks: 0
+# Build Timing Graph
+  Timing Graph Nodes: 603
+  Timing Graph Edges: 840
+  Timing Graph Levels: 4
+# Build Timing Graph took 0.01 seconds (max_rss 19.6 MiB, delta_rss +0.0 MiB)
+Netlist contains 0 clocks
+# Load Timing Constraints
+
+SDC file 'design.sdc' not found
+Setting default timing constraints:
+   * constrain all primay inputs and primary outputs on a virtual external clock 'virtual_io_clock'
+   * optimize virtual clock to run as fast as possible
+Timing constraints created 1 clocks
+  Constrained Clock 'virtual_io_clock' (Virtual Clock)
+
+# Load Timing Constraints took 0.00 seconds (max_rss 19.6 MiB, delta_rss +0.0 MiB)
+# Packing
+Begin packing '/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation/design.blif'.
+
+After removing unused inputs...
+	total blocks: 243, total nets: 123, total inputs: 3, total outputs: 120
+Begin prepacking.
+0 attraction groups were created during prepacking.
+Finish prepacking.
+Using inter-cluster delay: 1.33777e-09
+Packing with pin utilization targets: io:1,1 clb:0.8,1 memory:1,1
+Packing with high fanout thresholds: io:128 clb:32 memory:128
+Starting Clustering - Clustering Progress: 
+-------------------   --------------------------   ---------
+Molecules processed   Number of clusters created   FPGA size
+-------------------   --------------------------   ---------
+     9/243       3%                            1     8 x 8     
+    18/243       7%                            3     8 x 8     
+    27/243      11%                            4     8 x 8     
+    36/243      14%                            5     8 x 8     
+    45/243      18%                            6     8 x 8     
+    54/243      22%                            7     8 x 8     
+    63/243      25%                            8     8 x 8     
+    72/243      29%                            9     8 x 8     
+    81/243      33%                           10     8 x 8     
+    90/243      37%                           12     8 x 8     
+    99/243      40%                           13     8 x 8     
+   108/243      44%                           14     8 x 8     
+   117/243      48%                           15     8 x 8     
+   126/243      51%                           20     8 x 8     
+   135/243      55%                           29     8 x 8     
+   144/243      59%                           38     8 x 8     
+   153/243      62%                           47     8 x 8     
+   162/243      66%                           56     8 x 8     
+   171/243      70%                           65     8 x 8     
+   180/243      74%                           74     8 x 8     
+   189/243      77%                           83     8 x 8     
+   198/243      81%                           92     8 x 8     
+   207/243      85%                          101     8 x 8     
+   216/243      88%                          110     8 x 8     
+   225/243      92%                          119     8 x 8     
+   234/243      96%                          128     8 x 8     
+   243/243     100%                          137     8 x 8     
+
+Logic Element (fle) detailed count:
+  Total number of Logic Elements used : 60
+  LEs used for logic and registers    : 0
+  LEs used for logic only             : 60
+  LEs used for registers only         : 0
+
+Incr Slack updates 1 in 0.000267637 sec
+Full Max Req/Worst Slack updates 1 in 0.000181225 sec
+Incr Max Req/Worst Slack updates 0 in 0 sec
+Incr Criticality updates 0 in 0 sec
+Full Criticality updates 1 in 0.000682109 sec
+FPGA sized to 8 x 8 (6x6)
+Device Utilization: 0.47 (target 1.00)
+	Block Utilization: 0.64 Type: io
+	Block Utilization: 0.50 Type: clb
+
+Start the iterative improvement process
+the iterative improvement process is done
+Final Clustering Statistics: 
+----------   --------   ------------------------------------   --------------------------
+Block Type   # Blocks   Avg. # of input clocks and pins used   Avg. # of output pins used
+----------   --------   ------------------------------------   --------------------------
+     EMPTY          0                                      0                            0   
+        io        123                                0.97561                    0.0243902   
+       clb         15                                      3                            8   
+    memory          0                                      0                            0   
+Absorbed logical nets 0 out of 123 nets, 123 nets not absorbed.
+
+Netlist conversion complete.
+
+# Packing took 0.23 seconds (max_rss 20.9 MiB, delta_rss +1.2 MiB)
+# Load packing
+Begin loading packed FPGA netlist file.
+Netlist generated from file 'design.net'.
+Detected 0 constant generators (to see names run with higher pack verbosity)
+Finished loading packed FPGA netlist file (took 0.143513 seconds).
+# Load packing took 0.19 seconds (max_rss 59.1 MiB, delta_rss +38.2 MiB)
+Warning 6: Netlist contains 0 global net to non-global architecture pin connections
+Cluster level netlist and block usage statistics
+Netlist num_nets: 123
+Netlist num_blocks: 138
+Netlist EMPTY blocks: 0.
+Netlist io blocks: 123.
+Netlist clb blocks: 15.
+Netlist memory blocks: 0.
+Netlist inputs pins: 3
+Netlist output pins: 120
+
+Pb types usage...
+  io             : 123
+   inpad         : 3
+   outpad        : 120
+  clb            : 15
+   fle           : 60
+    lut3inter    : 60
+     ble3        : 120
+      lut3       : 120
+       lut       : 120
+
+# Create Device
+## Build Device Grid
+FPGA sized to 8 x 8: 64 grid tiles (6x6)
+
+Resource usage...
+	Netlist
+		123	blocks of type: io
+	Architecture
+		192	blocks of type: io
+	Netlist
+		15	blocks of type: clb
+	Architecture
+		30	blocks of type: clb
+	Netlist
+		0	blocks of type: memory
+	Architecture
+		3	blocks of type: memory
+
+Device Utilization: 0.47 (target 1.00)
+	Physical Tile io:
+	Block Utilization: 0.64 Logical Block: io
+	Physical Tile clb:
+	Block Utilization: 0.50 Logical Block: clb
+	Physical Tile memory:
+	Block Utilization: 0.00 Logical Block: memory
+
+## Build Device Grid took 0.01 seconds (max_rss 59.2 MiB, delta_rss +0.0 MiB)
+Warning 7: Tileable routing resource graph does not support clock modeling yet! Related options are ignored...
+## Build tileable routing resource graph
+X-direction routing channel width is 36
+Y-direction routing channel width is 36
+## Build tileable routing resource graph took 0.29 seconds (max_rss 59.2 MiB, delta_rss +0.0 MiB)
+  RR Graph Nodes: 3368
+  RR Graph Edges: 12271
+# Create Device took 0.30 seconds (max_rss 59.2 MiB, delta_rss +0.0 MiB)
+
+
+Flow timing analysis took 0.0052438 seconds (0.00407933 STA, 0.00116448 slack) (1 full updates: 1 setup, 0 hold, 0 combined).
+VPR suceeded
+The entire flow of VPR took 1.01 seconds (max_rss 59.2 MiB)
+
+Command line to execute: exit
+
+Confirm selected options when call command 'exit':
+
+Finish execution with 0 errors
+
+The entire OpenFPGA flow took 0.824416 seconds
+
+Thank you for using OpenFPGA!
+
+returncode: 0
+elapsed_seconds: 1.233160

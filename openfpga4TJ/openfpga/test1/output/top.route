@@ -1,0 +1,12 @@
+Placement_File: top.place Placement_ID: SHA256:04881c1d5ee34084dce1284d69be3ac4aff48c8e495786313bcc1ee31a1fd913
+Array size: 8 x 8 logic blocks.
+
+Routing:
+
+Net 0 (a)
+
+Node:	98	SOURCE (0,4,0)  Pad: 5  Switch: 0
+Node:	114	  OPIN (0,4,0)  Pad: 5  Switch: 2
+Node:	1930	 CHANX (0,4,0) to (6,0)  Track: 10  Switch: 1
+Node:	120	  IPIN (0,4,0)  Pad: 0  Switch: 0
+Node:	104	  SINK (0,4,0)  Pad: 0  Switch: -1 Net_pin_index: 1

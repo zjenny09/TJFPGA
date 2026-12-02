@@ -1,0 +1,7 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/results/lut3/lut3_001/initial_smoke/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/results/lut3/lut3_001/initial_smoke", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=100"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_001/simulation
+FPGA_CONFIG_DONE rows=18784
+LUT3_PASS rows=8 checks=960
+
+returncode: 0
+elapsed_seconds: 208.943624

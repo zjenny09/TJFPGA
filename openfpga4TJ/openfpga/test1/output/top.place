@@ -1,0 +1,7 @@
+Netlist_File: top.net Netlist_ID: SHA256:efc55c449998f7c481286c19111315076f55f208ce4861f45a57b26f1440d94a
+Array size: 8 x 8 logic blocks
+
+#block name	x	y	subblk	layer	block number
+#----------	--	--	------	-----	------------
+out:b		4	0	0	0	#0
+a		4	0	2	0	#1

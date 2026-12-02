@@ -1,0 +1,6 @@
+read_verilog -icells "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_004/discovery_design.v"
+hierarchy -check -top lut3_test
+check
+stat
+write_blif "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_004/synthesis/design.blif"
+write_json "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_004/synthesis/design.json"

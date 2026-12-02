@@ -1,0 +1,1151 @@
+fpga_top:
+  grid_io_top:
+    logical_tile_io_mode_io_:
+      logical_tile_io_mode_physical__iopad:
+        GPIO:
+        GPIO_LATCHR_mem:
+          - decoder1to1
+          - LATCHR
+      direct_interc:
+    decoder3to8:
+  grid_io_right:
+    logical_tile_io_mode_io_:
+      logical_tile_io_mode_physical__iopad:
+        GPIO:
+        GPIO_LATCHR_mem:
+          - decoder1to1
+          - LATCHR
+      direct_interc:
+    decoder3to8:
+  grid_io_bottom:
+    logical_tile_io_mode_io_:
+      logical_tile_io_mode_physical__iopad:
+        GPIO:
+        GPIO_LATCHR_mem:
+          - decoder1to1
+          - LATCHR
+      direct_interc:
+    decoder3to8:
+  grid_io_left:
+    logical_tile_io_mode_io_:
+      logical_tile_io_mode_physical__iopad:
+        GPIO:
+        GPIO_LATCHR_mem:
+          - decoder1to1
+          - LATCHR
+      direct_interc:
+    decoder3to8:
+  grid_clb:
+    logical_tile_clb_mode_clb_:
+      logical_tile_clb_mode_default__fle:
+        logical_tile_clb_mode_default__fle_mode_physical__fabric:
+          logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic:
+            logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__frac_logic_mode_default__frac_lut4:
+              frac_lut4:
+                OR2:
+                INVTX1:
+                buf4:
+                frac_lut4_mux:
+                  INVTX1:
+                  frac_lut4_mux_basis_input2_mem1:
+                    - TGATE
+                  buf4:
+              frac_lut4_LATCHR_mem:
+                - decoder5to17
+                - LATCHR
+            mux_1level_tapbuf_size2:
+              INVTX1:
+              const1:
+              tap_buf4:
+              mux_1level_tapbuf_basis_input3_mem3:
+                - TGATE
+            mux_1level_tapbuf_size2_mem:
+              - decoder2to3
+              - LATCHR
+            direct_interc:
+            decoder1to2:
+          logical_tile_clb_mode_default__fle_mode_physical__fabric_mode_default__ff:
+            - DFFSRQ
+          mux_1level_tapbuf_size2:
+            INVTX1:
+            const1:
+            tap_buf4:
+            mux_1level_tapbuf_basis_input3_mem3:
+              - TGATE
+          mux_1level_tapbuf_size2_mem:
+            - decoder2to3
+            - LATCHR
+          direct_interc:
+          decoder2to3:
+        direct_interc:
+      direct_interc:
+      mux_2level_size20:
+        INVTX1:
+        const1:
+        mux_2level_basis_input5_mem5:
+          - TGATE
+      mux_2level_size20_mem:
+        - decoder4to10
+        - LATCHR
+      decoder5to20:
+  grid_memory:
+    logical_tile_memory_mode_memory_:
+      logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp:
+        - dpram_16x8
+      direct_interc:
+  sb_0__0_:
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to28:
+  sb_0__1_:
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_0__6_:
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to28:
+  sb_1__0_:
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_1__1_:
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_1__2_:
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_1__6_:
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_2__0_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to22:
+  sb_2__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_2__2_:
+    mux_2level_tapbuf_size9:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input4_mem4:
+        - TGATE
+    mux_2level_tapbuf_size9_mem:
+      - decoder3to8
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_2__6_:
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_3__0_:
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_3__1_:
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    decoder5to20:
+  sb_3__6_:
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_6__0_:
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to28:
+  sb_6__1_:
+    mux_2level_tapbuf_size8:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size8_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size7:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size7_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size5:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+      mux_2level_tapbuf_basis_input2_mem2:
+        - TGATE
+    mux_2level_tapbuf_size5_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to20:
+  sb_6__6_:
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size3:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size3_mem:
+      - decoder1to2
+      - LATCHR
+    mux_2level_tapbuf_size2:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input2_mem1:
+        - TGATE
+    mux_2level_tapbuf_size2_mem:
+      - decoder1to2
+      - LATCHR
+    decoder5to28:
+  cbx_1__0_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to11:
+  cbx_1__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder3to6:
+  cbx_1__6_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to11:
+  cbx_2__0_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder3to8:
+  cbx_2__2_:
+  cbx_2__6_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder3to8:
+  cby_0__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to11:
+  cby_1__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder2to3:
+  cby_2__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to12:
+  cby_2__2_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to12:
+  cby_3__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    mux_2level_tapbuf_size4:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size4_mem:
+      - decoder3to6
+      - LATCHR
+    decoder3to6:
+  cby_6__1_:
+    mux_2level_tapbuf_size6:
+      INVTX1:
+      const1:
+      tap_buf4:
+      mux_2level_tapbuf_basis_input3_mem3:
+        - TGATE
+    mux_2level_tapbuf_size6_mem:
+      - decoder3to6
+      - LATCHR
+    decoder4to11:
+  decoder8to182:

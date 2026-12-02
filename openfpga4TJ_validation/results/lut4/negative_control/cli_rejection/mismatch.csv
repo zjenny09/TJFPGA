@@ -1,0 +1,9 @@
+step,input_hex,output_bit,gpio,actual,expected,reason
+1,1,103,151,0,1,value_mismatch
+3,3,103,151,0,1,value_mismatch
+4,4,103,151,0,1,value_mismatch
+7,7,103,151,0,1,value_mismatch
+8,8,103,151,0,1,value_mismatch
+10,a,103,151,0,1,value_mismatch
+13,d,103,151,0,1,value_mismatch
+14,e,103,151,0,1,value_mismatch

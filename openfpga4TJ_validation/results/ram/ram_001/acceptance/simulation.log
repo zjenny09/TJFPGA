@@ -1,0 +1,7 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/results/ram/ram_001/acceptance/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ram/ram_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/results/ram/ram_001/acceptance", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=10", "+STIMULUS_ROWS=6480", "+DATA_SETUP_NS=10", "+GPIO_CHECKS=153576", "+MEMORY_CHECKS=2473536"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ram/ram_001/simulation
+FPGA_CONFIG_DONE rows=18784
+RAM_PASS rows=6480 checks=2627112 gpio_checks=153576 memory_checks=2473536
+
+returncode: 0
+elapsed_seconds: 136.095946

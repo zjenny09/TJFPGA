@@ -1,0 +1,12 @@
+vpr "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/vpr_arch.xml" "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/lut4_008/implementation/design.blif" --device 6x6 --constant_net_method route --route_chan_width 36 --fix_clusters "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut4/lut4_008/fix_pins.place"
+read_openfpga_arch -f "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/openfpga_arch.xml"
+read_openfpga_simulation_setting -f "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/simulation.xml"
+link_openfpga_arch --sort_gsb_chan_node_in_edges
+check_netlist_naming_conflict --fix
+lut_truth_table_fixup
+build_fabric --compress_routing --load_fabric_key "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/fabric_key.xml"
+repack
+build_architecture_bitstream --write_file architecture_bitstream.xml
+build_fabric_bitstream
+write_fabric_bitstream --file fabric_bitstream.bit --format plain_text
+exit

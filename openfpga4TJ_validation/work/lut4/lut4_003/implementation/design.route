@@ -1,0 +1,2042 @@
+Placement_File: design.place Placement_ID: SHA256:86d7b645d3c160da5d516489b4727385db6c35333e0644884674052bb51695d5
+Array size: 8 x 8 logic blocks.
+
+Routing:
+
+Net 0 (a[2])
+
+Node:	1670	SOURCE (0,1,7)  Pad: 5  Switch: 0
+Node:	1686	  OPIN (0,1,7)  Pad: 5  Switch: 2
+Node:	2534	 CHANX (0,1,6) to (2,6)  Track: 14  Switch: 2
+Node:	2919	 CHANY (0,2,5) to (2,6)  Track: 7  Switch: 2
+Node:	2354	 CHANX (0,3,4)  Track: 8  Switch: 2
+Node:	2997	 CHANY (0,3,3) to (3,4)  Track: 7  Switch: 2
+Node:	2148	 CHANX (0,4,2)  Track: 8  Switch: 1
+Node:	578	  IPIN (0,4,2)  Pin: 4   clb.I[4] Switch: 0
+Node:	567	  SINK (0,4,2)  Class: 0  Switch: -1 Net_pin_index: 16
+Node:	2534	 CHANX (0,1,6) to (2,6)  Track: 14  Switch: 2
+Node:	2829	 CHANY (0,1,6)  Track: 9  Switch: 2
+Node:	2439	 CHANX (0,1,5)  Track: 33  Switch: 2
+Node:	2669	 CHANY (0,0,2) to (0,5)  Track: 17  Switch: 1
+Node:	746	  IPIN (0,1,3)  Pin: 11   clb.I[11] Switch: 0
+Node:	724	  SINK (0,1,3)  Class: 0  Switch: -1 Net_pin_index: 21
+Node:	2669	 CHANY (0,0,2) to (0,5)  Track: 17  Switch: 2
+Node:	1974	 CHANX (0,1,1)  Track: 8  Switch: 1
+Node:	243	  IPIN (0,1,1)  Pin: 4   clb.I[4] Switch: 0
+Node:	232	  SINK (0,1,1)  Class: 0  Switch: -1 Net_pin_index: 30
+Node:	1686	  OPIN (0,1,7)  Pad: 5  Switch: 2
+Node:	2524	 CHANX (0,1,6) to (2,6)  Track: 4  Switch: 2
+Node:	2825	 CHANY (0,1,6)  Track: 3  Switch: 1
+Node:	1504	  IPIN (0,1,6)  Pin: 5   clb.I[5] Switch: 0
+Node:	1489	  SINK (0,1,6)  Class: 0  Switch: -1 Net_pin_index: 23
+Node:	1686	  OPIN (0,1,7)  Pad: 5  Switch: 2
+Node:	2546	 CHANX (0,1,6) to (4,6)  Track: 26  Switch: 2
+Node:	3017	 CHANY (0,3,4) to (3,6)  Track: 25  Switch: 2
+Node:	2490	 CHANX (0,4,5)  Track: 34  Switch: 1
+Node:	1343	  IPIN (0,4,5)  Pin: 4   clb.I[4] Switch: 0
+Node:	1332	  SINK (0,4,5)  Class: 0  Switch: -1 Net_pin_index: 9
+Node:	2490	 CHANX (0,4,5)  Track: 34  Switch: 2
+Node:	3097	 CHANY (0,4,2) to (4,5)  Track: 33  Switch: 2
+Node:	2043	 CHANX (0,4,1)  Track: 9  Switch: 2
+Node:	2955	 CHANY (0,3,1)  Track: 11  Switch: 1
+Node:	368	  IPIN (0,4,1)  Pin: 3   clb.I[3] Switch: 0
+Node:	348	  SINK (0,4,1)  Class: 0  Switch: -1 Net_pin_index: 20
+Node:	3017	 CHANY (0,3,4) to (3,6)  Track: 25  Switch: 2
+Node:	2268	 CHANX (0,4,3) to (6,3)  Track: 26  Switch: 2
+Node:	3116	 CHANY (0,4,4) to (4,5)  Track: 4  Switch: 2
+Node:	2500	 CHANX (0,5,5) to (6,5)  Track: 18  Switch: 1
+Node:	1406	  IPIN (0,6,5)  Pin: 8   clb.I[8] Switch: 0
+Node:	1394	  SINK (0,6,5)  Class: 0  Switch: -1 Net_pin_index: 3
+Node:	2268	 CHANX (0,4,3) to (6,3)  Track: 26  Switch: 1
+Node:	1138	  IPIN (0,6,4)  Pin: 2   clb.I[2] Switch: 0
+Node:	1121	  SINK (0,6,4)  Class: 0  Switch: -1 Net_pin_index: 5
+Node:	2268	 CHANX (0,4,3) to (6,3)  Track: 26  Switch: 1
+Node:	850	  IPIN (0,4,3)  Pin: 0   clb.I[0] Switch: 0
+Node:	840	  SINK (0,4,3)  Class: 0  Switch: -1 Net_pin_index: 15
+Node:	2268	 CHANX (0,4,3) to (6,3)  Track: 26  Switch: 2
+Node:	3299	 CHANY (0,6,2) to (6,3)  Track: 3  Switch: 1
+Node:	918	  IPIN (0,6,3)  Pin: 9   clb.I[9] Switch: 0
+Node:	902	  SINK (0,6,3)  Class: 0  Switch: -1 Net_pin_index: 12
+Node:	3299	 CHANY (0,6,2) to (6,3)  Track: 3  Switch: 2
+Node:	2053	 CHANX (0,5,1) to (6,1)  Track: 3  Switch: 1
+Node:	422	  IPIN (0,6,1)  Pin: 8   clb.I[8] Switch: 0
+Node:	410	  SINK (0,6,1)  Class: 0  Switch: -1 Net_pin_index: 11
+Node:	2053	 CHANX (0,5,1) to (6,1)  Track: 3  Switch: 1
+Node:	646	  IPIN (0,6,2)  Pin: 2   clb.I[2] Switch: 0
+Node:	629	  SINK (0,6,2)  Class: 0  Switch: -1 Net_pin_index: 7
+Node:	2268	 CHANX (0,4,3) to (6,3)  Track: 26  Switch: 1
+Node:	1108	  IPIN (0,5,4)  Pin: 6   clb.I[6] Switch: 0
+Node:	1090	  SINK (0,5,4)  Class: 0  Switch: -1 Net_pin_index: 10
+Node:	3017	 CHANY (0,3,4) to (3,6)  Track: 25  Switch: 2
+Node:	2233	 CHANX (0,3,3)  Track: 11  Switch: 1
+Node:	821	  IPIN (0,3,3)  Pin: 8   clb.I[8] Switch: 0
+Node:	809	  SINK (0,3,3)  Class: 0  Switch: -1 Net_pin_index: 17
+Node:	2233	 CHANX (0,3,3)  Track: 11  Switch: 1
+Node:	1045	  IPIN (0,3,4)  Pin: 2   clb.I[2] Switch: 0
+Node:	1028	  SINK (0,3,4)  Class: 0  Switch: -1 Net_pin_index: 27
+Node:	3017	 CHANY (0,3,4) to (3,6)  Track: 25  Switch: 2
+Node:	2364	 CHANX (0,4,4) to (5,4)  Track: 0  Switch: 1
+Node:	1381	  IPIN (0,5,5)  Pin: 6   clb.I[6] Switch: 0
+Node:	1363	  SINK (0,5,5)  Class: 0  Switch: -1 Net_pin_index: 4
+Node:	2364	 CHANX (0,4,4) to (5,4)  Track: 0  Switch: 1
+Node:	1071	  IPIN (0,4,4)  Pin: 8   clb.I[8] Switch: 0
+Node:	1059	  SINK (0,4,4)  Class: 0  Switch: -1 Net_pin_index: 8
+Node:	2364	 CHANX (0,4,4) to (5,4)  Track: 0  Switch: 2
+Node:	3234	 CHANY (0,5,5) to (5,6)  Track: 0  Switch: 1
+Node:	1634	  IPIN (0,6,6)  Pin: 7   clb.I[7] Switch: 0
+Node:	1613	  SINK (0,6,6)  Class: 0  Switch: -1 Net_pin_index: 2
+Node:	3017	 CHANY (0,3,4) to (3,6)  Track: 25  Switch: 1
+Node:	1571	  IPIN (0,4,6)  Pin: 3   clb.I[3] Switch: 0
+Node:	1551	  SINK (0,4,6)  Class: 0  Switch: -1 Net_pin_index: 6
+Node:	2546	 CHANX (0,1,6) to (4,6)  Track: 26  Switch: 1
+Node:	1532	  IPIN (0,3,6)  Pin: 8   clb.I[8] Switch: 0
+Node:	1520	  SINK (0,3,6)  Class: 0  Switch: -1 Net_pin_index: 26
+Node:	2546	 CHANX (0,1,6) to (4,6)  Track: 26  Switch: 2
+Node:	2897	 CHANY (0,2,3) to (2,6)  Track: 25  Switch: 1
+Node:	1321	  IPIN (0,3,5)  Pin: 3   clb.I[3] Switch: 0
+Node:	1301	  SINK (0,3,5)  Class: 0  Switch: -1 Net_pin_index: 24
+Node:	2897	 CHANY (0,2,3) to (2,6)  Track: 25  Switch: 2
+Node:	2452	 CHANX (0,3,5) to (6,5)  Track: 10  Switch: 1
+Node:	1601	  IPIN (0,5,6)  Pin: 10   clb.I[10] Switch: 0
+Node:	1582	  SINK (0,5,6)  Class: 0  Switch: -1 Net_pin_index: 1
+Node:	2897	 CHANY (0,2,3) to (2,6)  Track: 25  Switch: 2
+Node:	2140	 CHANX (0,3,2) to (6,2)  Track: 26  Switch: 2
+Node:	3169	 CHANY (0,5,1) to (5,2)  Track: 13  Switch: 2
+Node:	1927	 CHANX (0,4,0) to (5,0)  Track: 7  Switch: 1
+Node:	398	  IPIN (0,5,1)  Pin: 10   clb.I[10] Switch: 0
+Node:	379	  SINK (0,5,1)  Class: 0  Switch: -1 Net_pin_index: 18
+Node:	3169	 CHANY (0,5,1) to (5,2)  Track: 13  Switch: 1
+Node:	614	  IPIN (0,5,2)  Pin: 9   clb.I[9] Switch: 0
+Node:	598	  SINK (0,5,2)  Class: 0  Switch: -1 Net_pin_index: 14
+Node:	2140	 CHANX (0,3,2) to (6,2)  Track: 26  Switch: 1
+Node:	888	  IPIN (0,5,3)  Pin: 2   clb.I[2] Switch: 0
+Node:	871	  SINK (0,5,3)  Class: 0  Switch: -1 Net_pin_index: 13
+Node:	2140	 CHANX (0,3,2) to (6,2)  Track: 26  Switch: 1
+Node:	546	  IPIN (0,3,2)  Pin: 0   clb.I[0] Switch: 0
+Node:	536	  SINK (0,3,2)  Class: 0  Switch: -1 Net_pin_index: 19
+Node:	2140	 CHANX (0,3,2) to (6,2)  Track: 26  Switch: 2
+Node:	2951	 CHANY (0,3,1) to (3,2)  Track: 7  Switch: 1
+Node:	331	  IPIN (0,3,1)  Pin: 1   clb.I[1] Switch: 0
+Node:	317	  SINK (0,3,1)  Class: 0  Switch: -1 Net_pin_index: 22
+Node:	1686	  OPIN (0,1,7)  Pad: 5  Switch: 2
+Node:	2529	 CHANX (0,1,6)  Track: 9  Switch: 2
+Node:	2727	 CHANY (0,0,6)  Track: 25  Switch: 2
+Node:	2416	 CHANX (0,1,5)  Track: 10  Switch: 2
+Node:	2777	 CHANY (0,1,2) to (1,5)  Track: 25  Switch: 1
+Node:	1011	  IPIN (0,1,4)  Pin: 1   clb.I[1] Switch: 0
+Node:	997	  SINK (0,1,4)  Class: 0  Switch: -1 Net_pin_index: 29
+Node:	2777	 CHANY (0,1,2) to (1,5)  Track: 25  Switch: 2
+Node:	2081	 CHANX (0,1,2)  Track: 1  Switch: 1
+Node:	517	  IPIN (0,1,2)  Pin: 8   clb.I[8] Switch: 0
+Node:	505	  SINK (0,1,2)  Class: 0  Switch: -1 Net_pin_index: 25
+Node:	2416	 CHANX (0,1,5)  Track: 10  Switch: 1
+Node:	1226	  IPIN (0,1,5)  Pin: 0   clb.I[0] Switch: 0
+Node:	1216	  SINK (0,1,5)  Class: 0  Switch: -1 Net_pin_index: 28
+
+
+Net 1 (a[0])
+
+Node:	1668	SOURCE (0,1,7)  Pad: 1  Switch: 0
+Node:	1684	  OPIN (0,1,7)  Pad: 1  Switch: 2
+Node:	2531	 CHANX (0,1,6)  Track: 11  Switch: 2
+Node:	2713	 CHANY (0,0,5) to (0,6)  Track: 25  Switch: 2
+Node:	2310	 CHANX (0,1,4) to (4,4)  Track: 10  Switch: 1
+Node:	1007	  IPIN (0,1,4)  Pin: 0   clb.I[0] Switch: 0
+Node:	997	  SINK (0,1,4)  Class: 0  Switch: -1 Net_pin_index: 29
+Node:	2310	 CHANX (0,1,4) to (4,4)  Track: 10  Switch: 1
+Node:	1320	  IPIN (0,3,5)  Pin: 10   clb.I[10] Switch: 0
+Node:	1301	  SINK (0,3,5)  Class: 0  Switch: -1 Net_pin_index: 24
+Node:	2310	 CHANX (0,1,4) to (4,4)  Track: 10  Switch: 2
+Node:	2969	 CHANY (0,3,1) to (3,4)  Track: 25  Switch: 1
+Node:	860	  IPIN (0,4,3)  Pin: 3   clb.I[3] Switch: 0
+Node:	840	  SINK (0,4,3)  Class: 0  Switch: -1 Net_pin_index: 15
+Node:	2310	 CHANX (0,1,4) to (4,4)  Track: 10  Switch: 1
+Node:	1069	  IPIN (0,4,4)  Pin: 0   clb.I[0] Switch: 0
+Node:	1059	  SINK (0,4,4)  Class: 0  Switch: -1 Net_pin_index: 8
+Node:	2531	 CHANX (0,1,6)  Track: 11  Switch: 1
+Node:	1499	  IPIN (0,1,6)  Pin: 0   clb.I[0] Switch: 0
+Node:	1489	  SINK (0,1,6)  Class: 0  Switch: -1 Net_pin_index: 23
+Node:	1684	  OPIN (0,1,7)  Pad: 1  Switch: 2
+Node:	2542	 CHANX (0,1,6) to (2,6)  Track: 22  Switch: 2
+Node:	2817	 CHANY (0,1,5) to (1,6)  Track: 17  Switch: 2
+Node:	2415	 CHANX (0,1,5)  Track: 9  Switch: 1
+Node:	1227	  IPIN (0,1,5)  Pin: 4   clb.I[4] Switch: 0
+Node:	1216	  SINK (0,1,5)  Class: 0  Switch: -1 Net_pin_index: 28
+Node:	2817	 CHANY (0,1,5) to (1,6)  Track: 17  Switch: 2
+Node:	2344	 CHANX (0,2,4) to (5,4)  Track: 18  Switch: 2
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 2
+Node:	2123	 CHANX (0,2,2) to (5,2)  Track: 17  Switch: 1
+Node:	608	  IPIN (0,5,2)  Pin: 0   clb.I[0] Switch: 0
+Node:	598	  SINK (0,5,2)  Class: 0  Switch: -1 Net_pin_index: 14
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 2
+Node:	2074	 CHANX (0,6,1)  Track: 18  Switch: 1
+Node:	421	  IPIN (0,6,1)  Pin: 4   clb.I[4] Switch: 0
+Node:	410	  SINK (0,6,1)  Class: 0  Switch: -1 Net_pin_index: 11
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 1
+Node:	651	  IPIN (0,6,2)  Pin: 11   clb.I[11] Switch: 0
+Node:	629	  SINK (0,6,2)  Class: 0  Switch: -1 Net_pin_index: 7
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 2
+Node:	2025	 CHANX (0,3,1) to (5,1)  Track: 23  Switch: 1
+Node:	360	  IPIN (0,4,1)  Pin: 8   clb.I[8] Switch: 0
+Node:	348	  SINK (0,4,1)  Class: 0  Switch: -1 Net_pin_index: 20
+Node:	2025	 CHANX (0,3,1) to (5,1)  Track: 23  Switch: 1
+Node:	584	  IPIN (0,4,2)  Pin: 2   clb.I[2] Switch: 0
+Node:	567	  SINK (0,4,2)  Class: 0  Switch: -1 Net_pin_index: 16
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 1
+Node:	393	  IPIN (0,5,1)  Pin: 1   clb.I[1] Switch: 0
+Node:	379	  SINK (0,5,1)  Class: 0  Switch: -1 Net_pin_index: 18
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 1
+Node:	1141	  IPIN (0,6,4)  Pin: 3   clb.I[3] Switch: 0
+Node:	1121	  SINK (0,6,4)  Class: 0  Switch: -1 Net_pin_index: 5
+Node:	3173	 CHANY (0,5,1) to (5,4)  Track: 17  Switch: 1
+Node:	923	  IPIN (0,6,3)  Pin: 7   clb.I[7] Switch: 0
+Node:	902	  SINK (0,6,3)  Class: 0  Switch: -1 Net_pin_index: 12
+Node:	2344	 CHANX (0,2,4) to (5,4)  Track: 18  Switch: 2
+Node:	3240	 CHANY (0,5,5) to (5,6)  Track: 10  Switch: 1
+Node:	1377	  IPIN (0,5,5)  Pin: 1   clb.I[1] Switch: 0
+Node:	1363	  SINK (0,5,5)  Class: 0  Switch: -1 Net_pin_index: 4
+Node:	3240	 CHANY (0,5,5) to (5,6)  Track: 10  Switch: 2
+Node:	2510	 CHANX (0,6,5)  Track: 8  Switch: 1
+Node:	1405	  IPIN (0,6,5)  Pin: 4   clb.I[4] Switch: 0
+Node:	1394	  SINK (0,6,5)  Class: 0  Switch: -1 Net_pin_index: 3
+Node:	2344	 CHANX (0,2,4) to (5,4)  Track: 18  Switch: 1
+Node:	1040	  IPIN (0,3,4)  Pin: 8   clb.I[8] Switch: 0
+Node:	1028	  SINK (0,3,4)  Class: 0  Switch: -1 Net_pin_index: 27
+Node:	2542	 CHANX (0,1,6) to (2,6)  Track: 22  Switch: 2
+Node:	2933	 CHANY (0,2,6)  Track: 7  Switch: 2
+Node:	2446	 CHANX (0,3,5) to (4,5)  Track: 4  Switch: 1
+Node:	1342	  IPIN (0,4,5)  Pin: 0   clb.I[0] Switch: 0
+Node:	1332	  SINK (0,4,5)  Class: 0  Switch: -1 Net_pin_index: 9
+Node:	2446	 CHANX (0,3,5) to (4,5)  Track: 4  Switch: 2
+Node:	3154	 CHANY (0,4,6)  Track: 34  Switch: 1
+Node:	1566	  IPIN (0,4,6)  Pin: 5   clb.I[5] Switch: 0
+Node:	1551	  SINK (0,4,6)  Class: 0  Switch: -1 Net_pin_index: 6
+Node:	3154	 CHANY (0,4,6)  Track: 34  Switch: 2
+Node:	2602	 CHANX (0,5,6)  Track: 8  Switch: 1
+Node:	1593	  IPIN (0,5,6)  Pin: 4   clb.I[4] Switch: 0
+Node:	1582	  SINK (0,5,6)  Class: 0  Switch: -1 Net_pin_index: 1
+Node:	2446	 CHANX (0,3,5) to (4,5)  Track: 4  Switch: 1
+Node:	1539	  IPIN (0,3,6)  Pin: 10   clb.I[10] Switch: 0
+Node:	1520	  SINK (0,3,6)  Class: 0  Switch: -1 Net_pin_index: 26
+Node:	1684	  OPIN (0,1,7)  Pad: 1  Switch: 2
+Node:	2554	 CHANX (0,1,6)  Track: 34  Switch: 2
+Node:	2789	 CHANY (0,1,3) to (1,6)  Track: 17  Switch: 2
+Node:	2195	 CHANX (0,1,3)  Track: 9  Switch: 1
+Node:	735	  IPIN (0,1,3)  Pin: 4   clb.I[4] Switch: 0
+Node:	724	  SINK (0,1,3)  Class: 0  Switch: -1 Net_pin_index: 21
+Node:	2789	 CHANY (0,1,3) to (1,6)  Track: 17  Switch: 2
+Node:	2342	 CHANX (0,2,4) to (5,4)  Track: 10  Switch: 2
+Node:	3242	 CHANY (0,5,5) to (5,6)  Track: 18  Switch: 1
+Node:	1633	  IPIN (0,6,6)  Pin: 3   clb.I[3] Switch: 0
+Node:	1613	  SINK (0,6,6)  Class: 0  Switch: -1 Net_pin_index: 2
+Node:	2342	 CHANX (0,2,4) to (5,4)  Track: 10  Switch: 1
+Node:	1100	  IPIN (0,5,4)  Pin: 0   clb.I[0] Switch: 0
+Node:	1090	  SINK (0,5,4)  Class: 0  Switch: -1 Net_pin_index: 10
+Node:	2789	 CHANY (0,1,3) to (1,6)  Track: 17  Switch: 2
+Node:	2124	 CHANX (0,2,2) to (5,2)  Track: 18  Switch: 2
+Node:	2867	 CHANY (0,2,1) to (2,2)  Track: 29  Switch: 1
+Node:	338	  IPIN (0,3,1)  Pin: 7   clb.I[7] Switch: 0
+Node:	317	  SINK (0,3,1)  Class: 0  Switch: -1 Net_pin_index: 22
+Node:	2124	 CHANX (0,2,2) to (5,2)  Track: 18  Switch: 1
+Node:	826	  IPIN (0,3,3)  Pin: 2   clb.I[2] Switch: 0
+Node:	809	  SINK (0,3,3)  Class: 0  Switch: -1 Net_pin_index: 17
+Node:	2124	 CHANX (0,2,2) to (5,2)  Track: 18  Switch: 1
+Node:	548	  IPIN (0,3,2)  Pin: 8   clb.I[8] Switch: 0
+Node:	536	  SINK (0,3,2)  Class: 0  Switch: -1 Net_pin_index: 19
+Node:	2124	 CHANX (0,2,2) to (5,2)  Track: 18  Switch: 2
+Node:	3100	 CHANY (0,4,3) to (4,4)  Track: 0  Switch: 1
+Node:	891	  IPIN (0,5,3)  Pin: 3   clb.I[3] Switch: 0
+Node:	871	  SINK (0,5,3)  Class: 0  Switch: -1 Net_pin_index: 13
+Node:	2789	 CHANY (0,1,3) to (1,6)  Track: 17  Switch: 2
+Node:	2099	 CHANX (0,1,2)  Track: 19  Switch: 2
+Node:	2678	 CHANY (0,0,3) to (0,4)  Track: 4  Switch: 2
+Node:	2188	 CHANX (0,1,3)  Track: 2  Switch: 2
+Node:	2769	 CHANY (0,1,2) to (1,3)  Track: 3  Switch: 2
+Node:	1967	 CHANX (0,1,1)  Track: 1  Switch: 1
+Node:	244	  IPIN (0,1,1)  Pin: 8   clb.I[8] Switch: 0
+Node:	232	  SINK (0,1,1)  Class: 0  Switch: -1 Net_pin_index: 30
+Node:	2099	 CHANX (0,1,2)  Track: 19  Switch: 1
+Node:	516	  IPIN (0,1,2)  Pin: 4   clb.I[4] Switch: 0
+Node:	505	  SINK (0,1,2)  Class: 0  Switch: -1 Net_pin_index: 25
+
+
+Net 2 (a[3])
+
+Node:	1671	SOURCE (0,1,7)  Pad: 7  Switch: 0
+Node:	1687	  OPIN (0,1,7)  Pad: 7  Switch: 2
+Node:	2521	 CHANX (0,1,6)  Track: 1  Switch: 1
+Node:	1501	  IPIN (0,1,6)  Pin: 8   clb.I[8] Switch: 0
+Node:	1489	  SINK (0,1,6)  Class: 0  Switch: -1 Net_pin_index: 23
+Node:	2521	 CHANX (0,1,6)  Track: 1  Switch: 2
+Node:	2729	 CHANY (0,0,6)  Track: 33  Switch: 2
+Node:	2418	 CHANX (0,1,5)  Track: 12  Switch: 2
+Node:	2779	 CHANY (0,1,2) to (1,5)  Track: 33  Switch: 2
+Node:	1993	 CHANX (0,1,1)  Track: 27  Switch: 1
+Node:	242	  IPIN (0,1,1)  Pin: 0   clb.I[0] Switch: 0
+Node:	232	  SINK (0,1,1)  Class: 0  Switch: -1 Net_pin_index: 30
+Node:	2779	 CHANY (0,1,2) to (1,5)  Track: 33  Switch: 2
+Node:	2122	 CHANX (0,2,2) to (5,2)  Track: 10  Switch: 2
+Node:	3071	 CHANY (0,4,1) to (4,2)  Track: 21  Switch: 1
+Node:	582	  IPIN (0,4,2)  Pin: 5   clb.I[5] Switch: 0
+Node:	567	  SINK (0,4,2)  Class: 0  Switch: -1 Net_pin_index: 16
+Node:	3071	 CHANY (0,4,1) to (4,2)  Track: 21  Switch: 1
+Node:	364	  IPIN (0,4,1)  Pin: 9   clb.I[9] Switch: 0
+Node:	348	  SINK (0,4,1)  Class: 0  Switch: -1 Net_pin_index: 20
+Node:	2779	 CHANY (0,1,2) to (1,5)  Track: 33  Switch: 1
+Node:	738	  IPIN (0,1,3)  Pin: 1   clb.I[1] Switch: 0
+Node:	724	  SINK (0,1,3)  Class: 0  Switch: -1 Net_pin_index: 21
+Node:	1687	  OPIN (0,1,7)  Pad: 7  Switch: 2
+Node:	2548	 CHANX (0,1,6) to (3,6)  Track: 28  Switch: 2
+Node:	2791	 CHANY (0,1,3) to (1,6)  Track: 25  Switch: 2
+Node:	2335	 CHANX (0,1,4)  Track: 35  Switch: 1
+Node:	1008	  IPIN (0,1,4)  Pin: 4   clb.I[4] Switch: 0
+Node:	997	  SINK (0,1,4)  Class: 0  Switch: -1 Net_pin_index: 29
+Node:	2335	 CHANX (0,1,4)  Track: 35  Switch: 2
+Node:	2695	 CHANY (0,0,4)  Track: 9  Switch: 2
+Node:	2192	 CHANX (0,1,3)  Track: 6  Switch: 2
+Node:	2787	 CHANY (0,1,3)  Track: 9  Switch: 2
+Node:	2107	 CHANX (0,1,2)  Track: 27  Switch: 1
+Node:	515	  IPIN (0,1,2)  Pin: 0   clb.I[0] Switch: 0
+Node:	505	  SINK (0,1,2)  Class: 0  Switch: -1 Net_pin_index: 25
+Node:	2791	 CHANY (0,1,3) to (1,6)  Track: 25  Switch: 1
+Node:	1230	  IPIN (0,1,5)  Pin: 1   clb.I[1] Switch: 0
+Node:	1216	  SINK (0,1,5)  Class: 0  Switch: -1 Net_pin_index: 28
+Node:	2791	 CHANY (0,1,3) to (1,6)  Track: 25  Switch: 2
+Node:	2126	 CHANX (0,2,2) to (5,2)  Track: 26  Switch: 2
+Node:	3106	 CHANY (0,4,3) to (4,6)  Track: 10  Switch: 1
+Node:	1565	  IPIN (0,4,6)  Pin: 1   clb.I[1] Switch: 0
+Node:	1551	  SINK (0,4,6)  Class: 0  Switch: -1 Net_pin_index: 6
+Node:	2126	 CHANX (0,2,2) to (5,2)  Track: 26  Switch: 2
+Node:	2985	 CHANY (0,3,2)  Track: 9  Switch: 1
+Node:	551	  IPIN (0,3,2)  Pin: 5   clb.I[5] Switch: 0
+Node:	536	  SINK (0,3,2)  Class: 0  Switch: -1 Net_pin_index: 19
+Node:	2985	 CHANY (0,3,2)  Track: 9  Switch: 2
+Node:	2029	 CHANX (0,3,1)  Track: 27  Switch: 1
+Node:	327	  IPIN (0,3,1)  Pin: 0   clb.I[0] Switch: 0
+Node:	317	  SINK (0,3,1)  Class: 0  Switch: -1 Net_pin_index: 22
+Node:	2126	 CHANX (0,2,2) to (5,2)  Track: 26  Switch: 2
+Node:	3177	 CHANY (0,5,1) to (5,2)  Track: 21  Switch: 1
+Node:	395	  IPIN (0,5,1)  Pin: 9   clb.I[9] Switch: 0
+Node:	379	  SINK (0,5,1)  Class: 0  Switch: -1 Net_pin_index: 18
+Node:	3177	 CHANY (0,5,1) to (5,2)  Track: 21  Switch: 1
+Node:	430	  IPIN (0,6,1)  Pin: 3   clb.I[3] Switch: 0
+Node:	410	  SINK (0,6,1)  Class: 0  Switch: -1 Net_pin_index: 11
+Node:	3177	 CHANY (0,5,1) to (5,2)  Track: 21  Switch: 1
+Node:	613	  IPIN (0,5,2)  Pin: 5   clb.I[5] Switch: 0
+Node:	598	  SINK (0,5,2)  Class: 0  Switch: -1 Net_pin_index: 14
+Node:	2126	 CHANX (0,2,2) to (5,2)  Track: 26  Switch: 1
+Node:	857	  IPIN (0,4,3)  Pin: 2   clb.I[2] Switch: 0
+Node:	840	  SINK (0,4,3)  Class: 0  Switch: -1 Net_pin_index: 15
+Node:	2548	 CHANX (0,1,6) to (3,6)  Track: 28  Switch: 2
+Node:	2911	 CHANY (0,2,4) to (2,6)  Track: 25  Switch: 1
+Node:	1540	  IPIN (0,3,6)  Pin: 3   clb.I[3] Switch: 0
+Node:	1520	  SINK (0,3,6)  Class: 0  Switch: -1 Net_pin_index: 26
+Node:	2911	 CHANY (0,2,4) to (2,6)  Track: 25  Switch: 2
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 1
+Node:	819	  IPIN (0,3,3)  Pin: 0   clb.I[0] Switch: 0
+Node:	809	  SINK (0,3,3)  Class: 0  Switch: -1 Net_pin_index: 17
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 2
+Node:	3228	 CHANY (0,5,4) to (5,6)  Track: 18  Switch: 1
+Node:	1379	  IPIN (0,5,5)  Pin: 9   clb.I[9] Switch: 0
+Node:	1363	  SINK (0,5,5)  Class: 0  Switch: -1 Net_pin_index: 4
+Node:	3228	 CHANY (0,5,4) to (5,6)  Track: 18  Switch: 2
+Node:	2567	 CHANX (0,2,6) to (5,6)  Track: 33  Switch: 1
+Node:	1592	  IPIN (0,5,6)  Pin: 0   clb.I[0] Switch: 0
+Node:	1582	  SINK (0,5,6)  Class: 0  Switch: -1 Net_pin_index: 1
+Node:	3228	 CHANY (0,5,4) to (5,6)  Track: 18  Switch: 2
+Node:	2402	 CHANX (0,6,4)  Track: 26  Switch: 2
+Node:	3342	 CHANY (0,6,5) to (6,6)  Track: 4  Switch: 1
+Node:	1627	  IPIN (0,6,6)  Pin: 1   clb.I[1] Switch: 0
+Node:	1613	  SINK (0,6,6)  Class: 0  Switch: -1 Net_pin_index: 2
+Node:	2402	 CHANX (0,6,4)  Track: 26  Switch: 1
+Node:	1131	  IPIN (0,6,4)  Pin: 0   clb.I[0] Switch: 0
+Node:	1121	  SINK (0,6,4)  Class: 0  Switch: -1 Net_pin_index: 5
+Node:	3228	 CHANY (0,5,4) to (5,6)  Track: 18  Switch: 1
+Node:	1414	  IPIN (0,6,5)  Pin: 3   clb.I[3] Switch: 0
+Node:	1394	  SINK (0,6,5)  Class: 0  Switch: -1 Net_pin_index: 3
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 1
+Node:	1077	  IPIN (0,4,4)  Pin: 6   clb.I[6] Switch: 0
+Node:	1059	  SINK (0,4,4)  Class: 0  Switch: -1 Net_pin_index: 8
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 2
+Node:	3179	 CHANY (0,5,1) to (5,3)  Track: 23  Switch: 1
+Node:	886	  IPIN (0,5,3)  Pin: 5   clb.I[5] Switch: 0
+Node:	871	  SINK (0,5,3)  Class: 0  Switch: -1 Net_pin_index: 13
+Node:	3179	 CHANY (0,5,1) to (5,3)  Track: 23  Switch: 1
+Node:	649	  IPIN (0,6,2)  Pin: 3   clb.I[3] Switch: 0
+Node:	629	  SINK (0,6,2)  Class: 0  Switch: -1 Net_pin_index: 7
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 1
+Node:	912	  IPIN (0,6,3)  Pin: 0   clb.I[0] Switch: 0
+Node:	902	  SINK (0,6,3)  Class: 0  Switch: -1 Net_pin_index: 12
+Node:	2232	 CHANX (0,3,3) to (6,3)  Track: 10  Switch: 1
+Node:	1109	  IPIN (0,5,4)  Pin: 10   clb.I[10] Switch: 0
+Node:	1090	  SINK (0,5,4)  Class: 0  Switch: -1 Net_pin_index: 10
+Node:	2911	 CHANY (0,2,4) to (2,6)  Track: 25  Switch: 2
+Node:	2350	 CHANX (0,3,4) to (4,4)  Track: 0  Switch: 2
+Node:	2995	 CHANY (0,3,3) to (3,4)  Track: 3  Switch: 1
+Node:	1044	  IPIN (0,3,4)  Pin: 9   clb.I[9] Switch: 0
+Node:	1028	  SINK (0,3,4)  Class: 0  Switch: -1 Net_pin_index: 27
+Node:	2350	 CHANX (0,3,4) to (4,4)  Track: 0  Switch: 1
+Node:	1318	  IPIN (0,3,5)  Pin: 2   clb.I[2] Switch: 0
+Node:	1301	  SINK (0,3,5)  Class: 0  Switch: -1 Net_pin_index: 24
+Node:	2350	 CHANX (0,3,4) to (4,4)  Track: 0  Switch: 1
+Node:	1350	  IPIN (0,4,5)  Pin: 6   clb.I[6] Switch: 0
+Node:	1332	  SINK (0,4,5)  Class: 0  Switch: -1 Net_pin_index: 9
+
+
+Net 3 (a[1])
+
+Node:	1669	SOURCE (0,1,7)  Pad: 3  Switch: 0
+Node:	1685	  OPIN (0,1,7)  Pad: 3  Switch: 2
+Node:	2525	 CHANX (0,1,6)  Track: 5  Switch: 2
+Node:	2701	 CHANY (0,0,4) to (0,6)  Track: 33  Switch: 2
+Node:	2320	 CHANX (0,1,4) to (3,4)  Track: 20  Switch: 2
+Node:	2961	 CHANY (0,3,1) to (3,4)  Track: 17  Switch: 1
+Node:	589	  IPIN (0,4,2)  Pin: 11   clb.I[11] Switch: 0
+Node:	567	  SINK (0,4,2)  Class: 0  Switch: -1 Net_pin_index: 16
+Node:	2961	 CHANY (0,3,1) to (3,4)  Track: 17  Switch: 2
+Node:	2046	 CHANX (0,4,1) to (6,1)  Track: 18  Switch: 1
+Node:	391	  IPIN (0,5,1)  Pin: 8   clb.I[8] Switch: 0
+Node:	379	  SINK (0,5,1)  Class: 0  Switch: -1 Net_pin_index: 18
+Node:	2046	 CHANX (0,4,1) to (6,1)  Track: 18  Switch: 1
+Node:	359	  IPIN (0,4,1)  Pin: 4   clb.I[4] Switch: 0
+Node:	348	  SINK (0,4,1)  Class: 0  Switch: -1 Net_pin_index: 20
+Node:	2961	 CHANY (0,3,1) to (3,4)  Track: 17  Switch: 2
+Node:	2021	 CHANX (0,3,1)  Track: 19  Switch: 1
+Node:	328	  IPIN (0,3,1)  Pin: 4   clb.I[4] Switch: 0
+Node:	317	  SINK (0,3,1)  Class: 0  Switch: -1 Net_pin_index: 22
+Node:	2320	 CHANX (0,1,4) to (3,4)  Track: 20  Switch: 2
+Node:	2889	 CHANY (0,2,3) to (2,4)  Track: 3  Switch: 1
+Node:	830	  IPIN (0,3,3)  Pin: 7   clb.I[7] Switch: 0
+Node:	809	  SINK (0,3,3)  Class: 0  Switch: -1 Net_pin_index: 17
+Node:	2889	 CHANY (0,2,3) to (2,4)  Track: 3  Switch: 2
+Node:	2132	 CHANX (0,3,2) to (4,2)  Track: 4  Switch: 2
+Node:	3112	 CHANY (0,4,3)  Track: 34  Switch: 2
+Node:	2284	 CHANX (0,5,3)  Track: 34  Switch: 2
+Node:	3187	 CHANY (0,5,1) to (5,3)  Track: 31  Switch: 1
+Node:	432	  IPIN (0,6,1)  Pin: 11   clb.I[11] Switch: 0
+Node:	410	  SINK (0,6,1)  Class: 0  Switch: -1 Net_pin_index: 11
+Node:	2701	 CHANY (0,0,4) to (0,6)  Track: 33  Switch: 2
+Node:	2198	 CHANX (0,1,3)  Track: 12  Switch: 1
+Node:	1015	  IPIN (0,1,4)  Pin: 6   clb.I[6] Switch: 0
+Node:	997	  SINK (0,1,4)  Class: 0  Switch: -1 Net_pin_index: 29
+Node:	2198	 CHANX (0,1,3)  Track: 12  Switch: 2
+Node:	2763	 CHANY (0,1,1) to (1,3)  Track: 31  Switch: 1
+Node:	520	  IPIN (0,1,2)  Pin: 5   clb.I[5] Switch: 0
+Node:	505	  SINK (0,1,2)  Class: 0  Switch: -1 Net_pin_index: 25
+Node:	2763	 CHANY (0,1,1) to (1,3)  Track: 31  Switch: 2
+Node:	2085	 CHANX (0,1,2)  Track: 5  Switch: 1
+Node:	743	  IPIN (0,1,3)  Pin: 10   clb.I[10] Switch: 0
+Node:	724	  SINK (0,1,3)  Class: 0  Switch: -1 Net_pin_index: 21
+Node:	2763	 CHANY (0,1,1) to (1,3)  Track: 31  Switch: 1
+Node:	246	  IPIN (0,1,1)  Pin: 1   clb.I[1] Switch: 0
+Node:	232	  SINK (0,1,1)  Class: 0  Switch: -1 Net_pin_index: 30
+Node:	2701	 CHANY (0,0,4) to (0,6)  Track: 33  Switch: 1
+Node:	1236	  IPIN (0,1,5)  Pin: 3   clb.I[3] Switch: 0
+Node:	1216	  SINK (0,1,5)  Class: 0  Switch: -1 Net_pin_index: 28
+Node:	1685	  OPIN (0,1,7)  Pad: 3  Switch: 2
+Node:	2530	 CHANX (0,1,6) to (4,6)  Track: 10  Switch: 2
+Node:	3131	 CHANY (0,4,5) to (4,6)  Track: 7  Switch: 1
+Node:	1346	  IPIN (0,4,5)  Pin: 1   clb.I[1] Switch: 0
+Node:	1332	  SINK (0,4,5)  Class: 0  Switch: -1 Net_pin_index: 9
+Node:	3131	 CHANY (0,4,5) to (4,6)  Track: 7  Switch: 2
+Node:	2382	 CHANX (0,5,4)  Track: 8  Switch: 1
+Node:	1101	  IPIN (0,5,4)  Pin: 4   clb.I[4] Switch: 0
+Node:	1090	  SINK (0,5,4)  Class: 0  Switch: -1 Net_pin_index: 10
+Node:	2382	 CHANX (0,5,4)  Track: 8  Switch: 2
+Node:	3209	 CHANY (0,5,3) to (5,4)  Track: 7  Switch: 1
+Node:	885	  IPIN (0,5,3)  Pin: 1   clb.I[1] Switch: 0
+Node:	871	  SINK (0,5,3)  Class: 0  Switch: -1 Net_pin_index: 13
+Node:	3209	 CHANY (0,5,3) to (5,4)  Track: 7  Switch: 2
+Node:	2176	 CHANX (0,6,2)  Track: 8  Switch: 1
+Node:	640	  IPIN (0,6,2)  Pin: 4   clb.I[4] Switch: 0
+Node:	629	  SINK (0,6,2)  Class: 0  Switch: -1 Net_pin_index: 7
+Node:	3209	 CHANY (0,5,3) to (5,4)  Track: 7  Switch: 1
+Node:	1143	  IPIN (0,6,4)  Pin: 11   clb.I[11] Switch: 0
+Node:	1121	  SINK (0,6,4)  Class: 0  Switch: -1 Net_pin_index: 5
+Node:	3131	 CHANY (0,4,5) to (4,6)  Track: 7  Switch: 2
+Node:	2494	 CHANX (0,5,5) to (6,5)  Track: 4  Switch: 1
+Node:	1404	  IPIN (0,6,5)  Pin: 0   clb.I[0] Switch: 0
+Node:	1394	  SINK (0,6,5)  Class: 0  Switch: -1 Net_pin_index: 3
+Node:	2530	 CHANX (0,1,6) to (4,6)  Track: 10  Switch: 2
+Node:	3041	 CHANY (0,3,6)  Track: 9  Switch: 1
+Node:	1535	  IPIN (0,3,6)  Pin: 5   clb.I[5] Switch: 0
+Node:	1520	  SINK (0,3,6)  Class: 0  Switch: -1 Net_pin_index: 26
+Node:	3041	 CHANY (0,3,6)  Track: 9  Switch: 2
+Node:	2484	 CHANX (0,4,5) to (6,5)  Track: 10  Switch: 1
+Node:	1600	  IPIN (0,5,6)  Pin: 6   clb.I[6] Switch: 0
+Node:	1582	  SINK (0,5,6)  Class: 0  Switch: -1 Net_pin_index: 1
+Node:	2484	 CHANX (0,4,5) to (6,5)  Track: 10  Switch: 1
+Node:	1632	  IPIN (0,6,6)  Pin: 10   clb.I[10] Switch: 0
+Node:	1613	  SINK (0,6,6)  Class: 0  Switch: -1 Net_pin_index: 2
+Node:	2530	 CHANX (0,1,6) to (4,6)  Track: 10  Switch: 2
+Node:	2813	 CHANY (0,1,5) to (1,6)  Track: 7  Switch: 2
+Node:	2340	 CHANX (0,2,4)  Track: 8  Switch: 2
+Node:	2891	 CHANY (0,2,3) to (2,4)  Track: 7  Switch: 1
+Node:	1050	  IPIN (0,3,4)  Pin: 11   clb.I[11] Switch: 0
+Node:	1028	  SINK (0,3,4)  Class: 0  Switch: -1 Net_pin_index: 27
+Node:	2891	 CHANY (0,2,3) to (2,4)  Track: 7  Switch: 2
+Node:	2134	 CHANX (0,3,2)  Track: 8  Switch: 1
+Node:	547	  IPIN (0,3,2)  Pin: 4   clb.I[4] Switch: 0
+Node:	536	  SINK (0,3,2)  Class: 0  Switch: -1 Net_pin_index: 19
+Node:	1685	  OPIN (0,1,7)  Pad: 3  Switch: 2
+Node:	2532	 CHANX (0,1,6) to (3,6)  Track: 12  Switch: 2
+Node:	2935	 CHANY (0,2,6)  Track: 9  Switch: 2
+Node:	2448	 CHANX (0,3,5)  Track: 6  Switch: 2
+Node:	3009	 CHANY (0,3,4) to (3,5)  Track: 3  Switch: 2
+Node:	2260	 CHANX (0,4,3) to (5,3)  Track: 4  Switch: 2
+Node:	3193	 CHANY (0,5,2) to (5,3)  Track: 3  Switch: 1
+Node:	922	  IPIN (0,6,3)  Pin: 3   clb.I[3] Switch: 0
+Node:	902	  SINK (0,6,3)  Class: 0  Switch: -1 Net_pin_index: 12
+Node:	2532	 CHANX (0,1,6) to (3,6)  Track: 12  Switch: 2
+Node:	3025	 CHANY (0,3,5) to (3,6)  Track: 7  Switch: 2
+Node:	2368	 CHANX (0,4,4)  Track: 8  Switch: 1
+Node:	1070	  IPIN (0,4,4)  Pin: 4   clb.I[4] Switch: 0
+Node:	1059	  SINK (0,4,4)  Class: 0  Switch: -1 Net_pin_index: 8
+Node:	2368	 CHANX (0,4,4)  Track: 8  Switch: 2
+Node:	3103	 CHANY (0,4,3) to (4,4)  Track: 7  Switch: 2
+Node:	2162	 CHANX (0,5,2)  Track: 8  Switch: 1
+Node:	609	  IPIN (0,5,2)  Pin: 4   clb.I[4] Switch: 0
+Node:	598	  SINK (0,5,2)  Class: 0  Switch: -1 Net_pin_index: 14
+Node:	3103	 CHANY (0,4,3) to (4,4)  Track: 7  Switch: 1
+Node:	854	  IPIN (0,4,3)  Pin: 1   clb.I[1] Switch: 0
+Node:	840	  SINK (0,4,3)  Class: 0  Switch: -1 Net_pin_index: 15
+Node:	3025	 CHANY (0,3,5) to (3,6)  Track: 7  Switch: 2
+Node:	2480	 CHANX (0,4,5) to (5,5)  Track: 4  Switch: 1
+Node:	1373	  IPIN (0,5,5)  Pin: 0   clb.I[0] Switch: 0
+Node:	1363	  SINK (0,5,5)  Class: 0  Switch: -1 Net_pin_index: 4
+Node:	3025	 CHANY (0,3,5) to (3,6)  Track: 7  Switch: 1
+Node:	1573	  IPIN (0,4,6)  Pin: 11   clb.I[11] Switch: 0
+Node:	1551	  SINK (0,4,6)  Class: 0  Switch: -1 Net_pin_index: 6
+Node:	3025	 CHANY (0,3,5) to (3,6)  Track: 7  Switch: 1
+Node:	1315	  IPIN (0,3,5)  Pin: 1   clb.I[1] Switch: 0
+Node:	1301	  SINK (0,3,5)  Class: 0  Switch: -1 Net_pin_index: 24
+Node:	1685	  OPIN (0,1,7)  Pad: 3  Switch: 2
+Node:	2539	 CHANX (0,1,6)  Track: 19  Switch: 1
+Node:	1500	  IPIN (0,1,6)  Pin: 4   clb.I[4] Switch: 0
+Node:	1489	  SINK (0,1,6)  Class: 0  Switch: -1 Net_pin_index: 23
+
+
+Net 4 (y[11])
+
+Node:	1574	SOURCE (0,5,6)  Class: 1  Switch: 0
+Node:	1584	  OPIN (0,5,6)  Pin: 12   clb.O[0] Switch: 2
+Node:	2604	 CHANX (0,5,6) to (6,6)  Track: 10  Switch: 2
+Node:	3237	 CHANY (0,5,5) to (5,6)  Track: 7  Switch: 2
+Node:	2396	 CHANX (0,6,4)  Track: 8  Switch: 2
+Node:	3346	 CHANY (0,6,5) to (6,6)  Track: 10  Switch: 1
+Node:	1444	  IPIN (0,7,5)  Pad: 6  Switch: 0
+Node:	1428	  SINK (0,7,5)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 5 (y[10])
+
+Node:	1575	SOURCE (0,5,6)  Class: 2  Switch: 0
+Node:	1586	  OPIN (0,5,6)  Pin: 13   clb.O[1] Switch: 2
+Node:	3217	 CHANY (0,5,3) to (5,6)  Track: 33  Switch: 2
+Node:	2508	 CHANX (0,6,5)  Track: 4  Switch: 2
+Node:	3329	 CHANY (0,6,4) to (6,5)  Track: 7  Switch: 1
+Node:	1443	  IPIN (0,7,5)  Pad: 4  Switch: 0
+Node:	1427	  SINK (0,7,5)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 6 (y[9])
+
+Node:	1576	SOURCE (0,5,6)  Class: 3  Switch: 0
+Node:	1588	  OPIN (0,5,6)  Pin: 14   clb.O[2] Switch: 2
+Node:	2457	 CHANX (0,3,5) to (5,5)  Track: 15  Switch: 2
+Node:	2987	 CHANY (0,3,2) to (3,5)  Track: 17  Switch: 2
+Node:	2264	 CHANX (0,4,3) to (6,3)  Track: 10  Switch: 2
+Node:	3326	 CHANY (0,6,4) to (6,5)  Track: 0  Switch: 1
+Node:	1442	  IPIN (0,7,5)  Pad: 2  Switch: 0
+Node:	1426	  SINK (0,7,5)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 7 (y[0])
+
+Node:	1577	SOURCE (0,5,6)  Class: 4  Switch: 0
+Node:	1590	  OPIN (0,5,6)  Pin: 15   clb.O[3] Switch: 2
+Node:	3152	 CHANY (0,4,6)  Track: 26  Switch: 2
+Node:	2610	 CHANX (0,5,6)  Track: 34  Switch: 2
+Node:	3213	 CHANY (0,5,3) to (5,6)  Track: 17  Switch: 2
+Node:	2294	 CHANX (0,6,3)  Track: 18  Switch: 2
+Node:	3336	 CHANY (0,6,4) to (6,6)  Track: 26  Switch: 1
+Node:	1660	  IPIN (0,7,6)  Pad: 0  Switch: 0
+Node:	1644	  SINK (0,7,6)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 8 (y[15])
+
+Node:	1605	SOURCE (0,6,6)  Class: 1  Switch: 0
+Node:	1615	  OPIN (0,6,6)  Pin: 12   clb.O[0] Switch: 2
+Node:	2581	 CHANX (0,3,6) to (6,6)  Track: 33  Switch: 2
+Node:	3109	 CHANY (0,4,3) to (4,6)  Track: 25  Switch: 2
+Node:	2502	 CHANX (0,5,5) to (6,5)  Track: 26  Switch: 2
+Node:	3353	 CHANY (0,6,5)  Track: 35  Switch: 1
+Node:	1448	  IPIN (0,7,5)  Pad: 14  Switch: 0
+Node:	1432	  SINK (0,7,5)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 9 (y[14])
+
+Node:	1606	SOURCE (0,6,6)  Class: 2  Switch: 0
+Node:	1617	  OPIN (0,6,6)  Pin: 13   clb.O[1] Switch: 2
+Node:	3357	 CHANY (0,6,6)  Track: 7  Switch: 2
+Node:	2519	 CHANX (0,6,5)  Track: 35  Switch: 2
+Node:	3247	 CHANY (0,5,5)  Track: 35  Switch: 2
+Node:	2367	 CHANX (0,4,4) to (5,4)  Track: 7  Switch: 2
+Node:	3022	 CHANY (0,3,5) to (3,6)  Track: 0  Switch: 2
+Node:	2592	 CHANX (0,4,6) to (6,6)  Track: 18  Switch: 2
+Node:	3335	 CHANY (0,6,4) to (6,6)  Track: 25  Switch: 1
+Node:	1447	  IPIN (0,7,5)  Pad: 12  Switch: 0
+Node:	1431	  SINK (0,7,5)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 10 (y[13])
+
+Node:	1607	SOURCE (0,6,6)  Class: 3  Switch: 0
+Node:	1619	  OPIN (0,6,6)  Pin: 14   clb.O[2] Switch: 2
+Node:	2493	 CHANX (0,5,5) to (6,5)  Track: 3  Switch: 2
+Node:	3221	 CHANY (0,5,4) to (5,5)  Track: 3  Switch: 2
+Node:	2392	 CHANX (0,6,4)  Track: 0  Switch: 2
+Node:	3340	 CHANY (0,6,5) to (6,6)  Track: 0  Switch: 1
+Node:	1446	  IPIN (0,7,5)  Pad: 10  Switch: 0
+Node:	1430	  SINK (0,7,5)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 11 (y[1])
+
+Node:	1608	SOURCE (0,6,6)  Class: 4  Switch: 0
+Node:	1621	  OPIN (0,6,6)  Pin: 15   clb.O[3] Switch: 2
+Node:	3252	 CHANY (0,5,6)  Track: 8  Switch: 2
+Node:	2614	 CHANX (0,6,6)  Track: 4  Switch: 2
+Node:	3355	 CHANY (0,6,6)  Track: 3  Switch: 1
+Node:	1661	  IPIN (0,7,6)  Pad: 2  Switch: 0
+Node:	1645	  SINK (0,7,6)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 12 (y[19])
+
+Node:	1386	SOURCE (0,6,5)  Class: 1  Switch: 0
+Node:	1396	  OPIN (0,6,5)  Pin: 12   clb.O[0] Switch: 2
+Node:	2499	 CHANX (0,5,5) to (6,5)  Track: 17  Switch: 2
+Node:	3133	 CHANY (0,4,5)  Track: 9  Switch: 2
+Node:	2384	 CHANX (0,5,4) to (6,4)  Track: 10  Switch: 2
+Node:	3295	 CHANY (0,6,1) to (6,4)  Track: 33  Switch: 1
+Node:	1171	  IPIN (0,7,4)  Pad: 6  Switch: 0
+Node:	1155	  SINK (0,7,4)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 13 (y[18])
+
+Node:	1387	SOURCE (0,6,5)  Class: 2  Switch: 0
+Node:	1398	  OPIN (0,6,5)  Pin: 13   clb.O[1] Switch: 2
+Node:	3305	 CHANY (0,6,2) to (6,5)  Track: 17  Switch: 2
+Node:	2063	 CHANX (0,5,1) to (6,1)  Track: 33  Switch: 2
+Node:	3198	 CHANY (0,5,2) to (5,5)  Track: 10  Switch: 2
+Node:	2400	 CHANX (0,6,4)  Track: 18  Switch: 2
+Node:	3315	 CHANY (0,6,3) to (6,4)  Track: 7  Switch: 1
+Node:	1170	  IPIN (0,7,4)  Pad: 4  Switch: 0
+Node:	1154	  SINK (0,7,4)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 14 (y[17])
+
+Node:	1388	SOURCE (0,6,5)  Class: 3  Switch: 0
+Node:	1400	  OPIN (0,6,5)  Pin: 14   clb.O[2] Switch: 2
+Node:	2357	 CHANX (0,3,4) to (6,4)  Track: 17  Switch: 2
+Node:	3030	 CHANY (0,3,5) to (3,6)  Track: 18  Switch: 2
+Node:	2488	 CHANX (0,4,5) to (6,5)  Track: 26  Switch: 2
+Node:	3327	 CHANY (0,6,4) to (6,5)  Track: 3  Switch: 1
+Node:	1169	  IPIN (0,7,4)  Pad: 2  Switch: 0
+Node:	1153	  SINK (0,7,4)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 15 (y[2])
+
+Node:	1389	SOURCE (0,6,5)  Class: 4  Switch: 0
+Node:	1402	  OPIN (0,6,5)  Pin: 15   clb.O[3] Switch: 2
+Node:	3244	 CHANY (0,5,5) to (5,6)  Track: 26  Switch: 2
+Node:	2622	 CHANX (0,6,6)  Track: 26  Switch: 2
+Node:	3363	 CHANY (0,6,6)  Track: 25  Switch: 1
+Node:	1662	  IPIN (0,7,6)  Pad: 4  Switch: 0
+Node:	1646	  SINK (0,7,6)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 16 (y[23])
+
+Node:	1355	SOURCE (0,5,5)  Class: 1  Switch: 0
+Node:	1365	  OPIN (0,5,5)  Pin: 12   clb.O[0] Switch: 2
+Node:	2473	 CHANX (0,3,5) to (5,5)  Track: 31  Switch: 2
+Node:	3027	 CHANY (0,3,5)  Track: 9  Switch: 2
+Node:	2370	 CHANX (0,4,4) to (6,4)  Track: 10  Switch: 2
+Node:	3339	 CHANY (0,6,4)  Track: 35  Switch: 1
+Node:	1175	  IPIN (0,7,4)  Pad: 14  Switch: 0
+Node:	1159	  SINK (0,7,4)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 17 (y[22])
+
+Node:	1356	SOURCE (0,5,5)  Class: 2  Switch: 0
+Node:	1367	  OPIN (0,5,5)  Pin: 13   clb.O[1] Switch: 2
+Node:	3203	 CHANY (0,5,2) to (5,5)  Track: 33  Switch: 2
+Node:	2078	 CHANX (0,6,1)  Track: 34  Switch: 2
+Node:	3306	 CHANY (0,6,2) to (6,5)  Track: 18  Switch: 1
+Node:	1174	  IPIN (0,7,4)  Pad: 12  Switch: 0
+Node:	1158	  SINK (0,7,4)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 18 (y[21])
+
+Node:	1357	SOURCE (0,5,5)  Class: 3  Switch: 0
+Node:	1369	  OPIN (0,5,5)  Pin: 14   clb.O[2] Switch: 2
+Node:	2378	 CHANX (0,5,4) to (6,4)  Track: 0  Switch: 2
+Node:	3313	 CHANY (0,6,3) to (6,4)  Track: 3  Switch: 1
+Node:	1173	  IPIN (0,7,4)  Pad: 10  Switch: 0
+Node:	1157	  SINK (0,7,4)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 19 (y[3])
+
+Node:	1358	SOURCE (0,5,5)  Class: 4  Switch: 0
+Node:	1371	  OPIN (0,5,5)  Pin: 15   clb.O[3] Switch: 2
+Node:	3115	 CHANY (0,4,4) to (4,5)  Track: 3  Switch: 2
+Node:	2274	 CHANX (0,5,3) to (6,3)  Track: 4  Switch: 2
+Node:	3222	 CHANY (0,5,4) to (5,5)  Track: 4  Switch: 2
+Node:	2514	 CHANX (0,6,5)  Track: 18  Switch: 2
+Node:	3364	 CHANY (0,6,6)  Track: 26  Switch: 1
+Node:	1663	  IPIN (0,7,6)  Pad: 6  Switch: 0
+Node:	1647	  SINK (0,7,6)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 20 (y[27])
+
+Node:	1113	SOURCE (0,6,4)  Class: 1  Switch: 0
+Node:	1123	  OPIN (0,6,4)  Pin: 12   clb.O[0] Switch: 2
+Node:	2385	 CHANX (0,5,4) to (6,4)  Track: 17  Switch: 2
+Node:	3181	 CHANY (0,5,1) to (5,4)  Track: 25  Switch: 2
+Node:	2296	 CHANX (0,6,3)  Track: 26  Switch: 2
+Node:	3293	 CHANY (0,6,1) to (6,3)  Track: 31  Switch: 1
+Node:	952	  IPIN (0,7,3)  Pad: 6  Switch: 0
+Node:	936	  SINK (0,7,3)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 21 (y[26])
+
+Node:	1114	SOURCE (0,6,4)  Class: 2  Switch: 0
+Node:	1125	  OPIN (0,6,4)  Pin: 13   clb.O[1] Switch: 2
+Node:	3332	 CHANY (0,6,4) to (6,6)  Track: 10  Switch: 2
+Node:	2381	 CHANX (0,5,4) to (6,4)  Track: 7  Switch: 2
+Node:	3128	 CHANY (0,4,5) to (4,6)  Track: 0  Switch: 2
+Node:	2606	 CHANX (0,5,6) to (6,6)  Track: 18  Switch: 2
+Node:	3321	 CHANY (0,6,3) to (6,6)  Track: 25  Switch: 1
+Node:	951	  IPIN (0,7,3)  Pad: 4  Switch: 0
+Node:	935	  SINK (0,7,3)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 22 (y[25])
+
+Node:	1115	SOURCE (0,6,4)  Class: 3  Switch: 0
+Node:	1127	  OPIN (0,6,4)  Pin: 14   clb.O[2] Switch: 2
+Node:	2286	 CHANX (0,6,3)  Track: 0  Switch: 2
+Node:	3325	 CHANY (0,6,3)  Track: 35  Switch: 2
+Node:	2181	 CHANX (0,6,2)  Track: 25  Switch: 2
+Node:	3163	 CHANY (0,5,1) to (5,2)  Track: 7  Switch: 2
+Node:	1960	 CHANX (0,6,0)  Track: 18  Switch: 2
+Node:	3280	 CHANY (0,6,1) to (6,4)  Track: 18  Switch: 1
+Node:	950	  IPIN (0,7,3)  Pad: 2  Switch: 0
+Node:	934	  SINK (0,7,3)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 23 (y[4])
+
+Node:	1116	SOURCE (0,6,4)  Class: 4  Switch: 0
+Node:	1129	  OPIN (0,6,4)  Pin: 15   clb.O[3] Switch: 2
+Node:	3230	 CHANY (0,5,4) to (5,6)  Track: 26  Switch: 2
+Node:	2394	 CHANX (0,6,4)  Track: 4  Switch: 2
+Node:	3350	 CHANY (0,6,5) to (6,6)  Track: 26  Switch: 1
+Node:	1664	  IPIN (0,7,6)  Pad: 8  Switch: 0
+Node:	1648	  SINK (0,7,6)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 24 (y[31])
+
+Node:	1543	SOURCE (0,4,6)  Class: 1  Switch: 0
+Node:	1553	  OPIN (0,4,6)  Pin: 12   clb.O[0] Switch: 2
+Node:	2589	 CHANX (0,4,6)  Track: 9  Switch: 2
+Node:	3019	 CHANY (0,3,4) to (3,6)  Track: 33  Switch: 2
+Node:	2315	 CHANX (0,1,4) to (3,4)  Track: 15  Switch: 2
+Node:	2920	 CHANY (0,2,5)  Track: 8  Switch: 2
+Node:	2470	 CHANX (0,3,5) to (5,5)  Track: 28  Switch: 2
+Node:	3093	 CHANY (0,4,2) to (4,5)  Track: 17  Switch: 2
+Node:	2166	 CHANX (0,5,2) to (6,2)  Track: 18  Switch: 2
+Node:	3320	 CHANY (0,6,3) to (6,6)  Track: 18  Switch: 1
+Node:	956	  IPIN (0,7,3)  Pad: 14  Switch: 0
+Node:	940	  SINK (0,7,3)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 25 (y[30])
+
+Node:	1544	SOURCE (0,4,6)  Class: 2  Switch: 0
+Node:	1555	  OPIN (0,4,6)  Pin: 13   clb.O[1] Switch: 2
+Node:	3142	 CHANY (0,4,6)  Track: 0  Switch: 2
+Node:	2608	 CHANX (0,5,6) to (6,6)  Track: 26  Switch: 2
+Node:	3323	 CHANY (0,6,3) to (6,6)  Track: 33  Switch: 1
+Node:	955	  IPIN (0,7,3)  Pad: 12  Switch: 0
+Node:	939	  SINK (0,7,3)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 26 (y[29])
+
+Node:	1545	SOURCE (0,4,6)  Class: 3  Switch: 0
+Node:	1557	  OPIN (0,4,6)  Pin: 14   clb.O[2] Switch: 2
+Node:	2445	 CHANX (0,3,5) to (4,5)  Track: 3  Switch: 2
+Node:	2883	 CHANY (0,2,2) to (2,5)  Track: 25  Switch: 2
+Node:	2012	 CHANX (0,3,1) to (6,1)  Track: 10  Switch: 2
+Node:	3175	 CHANY (0,5,1)  Track: 19  Switch: 2
+Node:	1958	 CHANX (0,6,0)  Track: 10  Switch: 2
+Node:	3288	 CHANY (0,6,1) to (6,4)  Track: 26  Switch: 1
+Node:	954	  IPIN (0,7,3)  Pad: 10  Switch: 0
+Node:	938	  SINK (0,7,3)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 27 (y[5])
+
+Node:	1546	SOURCE (0,4,6)  Class: 4  Switch: 0
+Node:	1559	  OPIN (0,4,6)  Pin: 15   clb.O[3] Switch: 2
+Node:	3040	 CHANY (0,3,6)  Track: 8  Switch: 2
+Node:	2586	 CHANX (0,4,6) to (5,6)  Track: 4  Switch: 2
+Node:	3235	 CHANY (0,5,5) to (5,6)  Track: 3  Switch: 2
+Node:	2506	 CHANX (0,6,5)  Track: 0  Switch: 2
+Node:	3354	 CHANY (0,6,6)  Track: 0  Switch: 1
+Node:	1665	  IPIN (0,7,6)  Pad: 10  Switch: 0
+Node:	1649	  SINK (0,7,6)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 28 (y[35])
+
+Node:	621	SOURCE (0,6,2)  Class: 1  Switch: 0
+Node:	631	  OPIN (0,6,2)  Pin: 12   clb.O[0] Switch: 2
+Node:	2161	 CHANX (0,5,2) to (6,2)  Track: 7  Switch: 2
+Node:	3208	 CHANY (0,5,3) to (5,4)  Track: 4  Switch: 2
+Node:	2288	 CHANX (0,6,3)  Track: 4  Switch: 2
+Node:	3301	 CHANY (0,6,2) to (6,3)  Track: 7  Switch: 1
+Node:	679	  IPIN (0,7,2)  Pad: 6  Switch: 0
+Node:	663	  SINK (0,7,2)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 29 (y[34])
+
+Node:	622	SOURCE (0,6,2)  Class: 2  Switch: 0
+Node:	633	  OPIN (0,6,2)  Pin: 13   clb.O[1] Switch: 2
+Node:	3304	 CHANY (0,6,2) to (6,5)  Track: 10  Switch: 2
+Node:	2511	 CHANX (0,6,5)  Track: 9  Switch: 2
+Node:	3199	 CHANY (0,5,2) to (5,5)  Track: 17  Switch: 2
+Node:	2180	 CHANX (0,6,2)  Track: 18  Switch: 2
+Node:	3269	 CHANY (0,6,1) to (6,2)  Track: 7  Switch: 1
+Node:	678	  IPIN (0,7,2)  Pad: 4  Switch: 0
+Node:	662	  SINK (0,7,2)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 30 (y[33])
+
+Node:	623	SOURCE (0,6,2)  Class: 3  Switch: 0
+Node:	635	  OPIN (0,6,2)  Pin: 14   clb.O[2] Switch: 2
+Node:	2019	 CHANX (0,3,1) to (6,1)  Track: 17  Switch: 2
+Node:	2857	 CHANY (0,2,1)  Track: 19  Switch: 2
+Node:	1916	 CHANX (0,3,0) to (6,0)  Track: 10  Switch: 2
+Node:	3282	 CHANY (0,6,1) to (6,3)  Track: 20  Switch: 1
+Node:	677	  IPIN (0,7,2)  Pad: 2  Switch: 0
+Node:	661	  SINK (0,7,2)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 31 (y[6])
+
+Node:	624	SOURCE (0,6,2)  Class: 4  Switch: 0
+Node:	637	  OPIN (0,6,2)  Pin: 15   clb.O[3] Switch: 2
+Node:	3202	 CHANY (0,5,2) to (5,5)  Track: 26  Switch: 2
+Node:	2174	 CHANX (0,6,2)  Track: 4  Switch: 2
+Node:	3322	 CHANY (0,6,3) to (6,6)  Track: 26  Switch: 1
+Node:	1666	  IPIN (0,7,6)  Pad: 12  Switch: 0
+Node:	1650	  SINK (0,7,6)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 32 (y[39])
+
+Node:	1051	SOURCE (0,4,4)  Class: 1  Switch: 0
+Node:	1061	  OPIN (0,4,4)  Pin: 12   clb.O[0] Switch: 2
+Node:	2374	 CHANX (0,4,4) to (6,4)  Track: 26  Switch: 2
+Node:	3238	 CHANY (0,5,5)  Track: 8  Switch: 2
+Node:	2512	 CHANX (0,6,5)  Track: 10  Switch: 2
+Node:	3307	 CHANY (0,6,2) to (6,5)  Track: 25  Switch: 1
+Node:	683	  IPIN (0,7,2)  Pad: 14  Switch: 0
+Node:	667	  SINK (0,7,2)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 33 (y[38])
+
+Node:	1052	SOURCE (0,4,4)  Class: 2  Switch: 0
+Node:	1063	  OPIN (0,4,4)  Pin: 13   clb.O[1] Switch: 2
+Node:	3120	 CHANY (0,4,4) to (4,6)  Track: 10  Switch: 2
+Node:	2498	 CHANX (0,5,5) to (6,5)  Track: 10  Switch: 2
+Node:	3309	 CHANY (0,6,2) to (6,5)  Track: 33  Switch: 1
+Node:	682	  IPIN (0,7,2)  Pad: 12  Switch: 0
+Node:	666	  SINK (0,7,2)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 34 (y[37])
+
+Node:	1053	SOURCE (0,4,4)  Class: 3  Switch: 0
+Node:	1065	  OPIN (0,4,4)  Pin: 14   clb.O[2] Switch: 2
+Node:	2258	 CHANX (0,4,3) to (5,3)  Track: 0  Switch: 2
+Node:	3087	 CHANY (0,4,2) to (4,3)  Track: 3  Switch: 2
+Node:	2158	 CHANX (0,5,2) to (6,2)  Track: 0  Switch: 2
+Node:	3265	 CHANY (0,6,1) to (6,2)  Track: 3  Switch: 1
+Node:	681	  IPIN (0,7,2)  Pad: 10  Switch: 0
+Node:	665	  SINK (0,7,2)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 35 (y[7])
+
+Node:	1054	SOURCE (0,4,4)  Class: 4  Switch: 0
+Node:	1067	  OPIN (0,4,4)  Pin: 15   clb.O[3] Switch: 2
+Node:	3018	 CHANY (0,3,4) to (3,6)  Track: 26  Switch: 2
+Node:	2366	 CHANX (0,4,4) to (5,4)  Track: 4  Switch: 2
+Node:	3246	 CHANY (0,5,5)  Track: 34  Switch: 2
+Node:	2518	 CHANX (0,6,5)  Track: 34  Switch: 2
+Node:	3362	 CHANY (0,6,6)  Track: 18  Switch: 1
+Node:	1667	  IPIN (0,7,6)  Pad: 14  Switch: 0
+Node:	1651	  SINK (0,7,6)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 36 (y[43])
+
+Node:	1324	SOURCE (0,4,5)  Class: 1  Switch: 0
+Node:	1334	  OPIN (0,4,5)  Pin: 12   clb.O[0] Switch: 2
+Node:	2482	 CHANX (0,4,5)  Track: 8  Switch: 2
+Node:	3117	 CHANY (0,4,4) to (4,5)  Track: 7  Switch: 2
+Node:	2276	 CHANX (0,5,3)  Track: 8  Switch: 2
+Node:	3195	 CHANY (0,5,2) to (5,3)  Track: 7  Switch: 2
+Node:	2070	 CHANX (0,6,1)  Track: 8  Switch: 2
+Node:	3273	 CHANY (0,6,1)  Track: 11  Switch: 1
+Node:	460	  IPIN (0,7,1)  Pad: 6  Switch: 0
+Node:	444	  SINK (0,7,1)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 37 (y[42])
+
+Node:	1325	SOURCE (0,4,5)  Class: 2  Switch: 0
+Node:	1336	  OPIN (0,4,5)  Pin: 13   clb.O[1] Switch: 2
+Node:	3134	 CHANY (0,4,5) to (4,6)  Track: 10  Switch: 2
+Node:	2571	 CHANX (0,3,6) to (4,6)  Track: 3  Switch: 2
+Node:	2941	 CHANY (0,2,6)  Track: 33  Switch: 2
+Node:	2454	 CHANX (0,3,5) to (5,5)  Track: 12  Switch: 2
+Node:	3095	 CHANY (0,4,2) to (4,5)  Track: 25  Switch: 2
+Node:	2062	 CHANX (0,5,1) to (6,1)  Track: 26  Switch: 2
+Node:	3297	 CHANY (0,6,1)  Track: 35  Switch: 1
+Node:	459	  IPIN (0,7,1)  Pad: 4  Switch: 0
+Node:	443	  SINK (0,7,1)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 38 (y[41])
+
+Node:	1326	SOURCE (0,4,5)  Class: 3  Switch: 0
+Node:	1338	  OPIN (0,4,5)  Pin: 14   clb.O[2] Switch: 2
+Node:	2351	 CHANX (0,3,4) to (4,4)  Track: 3  Switch: 2
+Node:	2871	 CHANY (0,2,1) to (2,4)  Track: 33  Switch: 2
+Node:	2022	 CHANX (0,3,1) to (5,1)  Track: 20  Switch: 2
+Node:	3167	 CHANY (0,5,1)  Track: 11  Switch: 2
+Node:	1964	 CHANX (0,6,0)  Track: 34  Switch: 2
+Node:	3264	 CHANY (0,6,1)  Track: 2  Switch: 1
+Node:	458	  IPIN (0,7,1)  Pad: 2  Switch: 0
+Node:	442	  SINK (0,7,1)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 39 (y[8])
+
+Node:	1327	SOURCE (0,4,5)  Class: 4  Switch: 0
+Node:	1340	  OPIN (0,4,5)  Pin: 15   clb.O[3] Switch: 2
+Node:	3032	 CHANY (0,3,5) to (3,6)  Track: 26  Switch: 2
+Node:	2594	 CHANX (0,4,6) to (6,6)  Track: 26  Switch: 2
+Node:	3337	 CHANY (0,6,4) to (6,6)  Track: 33  Switch: 1
+Node:	1441	  IPIN (0,7,5)  Pad: 0  Switch: 0
+Node:	1425	  SINK (0,7,5)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 40 (y[47])
+
+Node:	1082	SOURCE (0,5,4)  Class: 1  Switch: 0
+Node:	1092	  OPIN (0,5,4)  Pin: 12   clb.O[0] Switch: 2
+Node:	2383	 CHANX (0,5,4)  Track: 9  Switch: 2
+Node:	3130	 CHANY (0,4,5) to (4,6)  Track: 4  Switch: 2
+Node:	2545	 CHANX (0,1,6) to (4,6)  Track: 25  Switch: 2
+Node:	2909	 CHANY (0,2,4) to (2,6)  Track: 17  Switch: 2
+Node:	2230	 CHANX (0,3,3)  Track: 8  Switch: 2
+Node:	2983	 CHANY (0,3,2) to (3,3)  Track: 7  Switch: 2
+Node:	2042	 CHANX (0,4,1)  Track: 8  Switch: 2
+Node:	3055	 CHANY (0,4,1)  Track: 5  Switch: 2
+Node:	1944	 CHANX (0,5,0) to (6,0)  Track: 10  Switch: 2
+Node:	3286	 CHANY (0,6,1)  Track: 24  Switch: 1
+Node:	464	  IPIN (0,7,1)  Pad: 14  Switch: 0
+Node:	448	  SINK (0,7,1)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 41 (y[46])
+
+Node:	1083	SOURCE (0,5,4)  Class: 2  Switch: 0
+Node:	1094	  OPIN (0,5,4)  Pin: 13   clb.O[1] Switch: 2
+Node:	3189	 CHANY (0,5,1) to (5,4)  Track: 33  Switch: 2
+Node:	2017	 CHANX (0,3,1) to (5,1)  Track: 15  Switch: 2
+Node:	2886	 CHANY (0,2,2)  Track: 34  Switch: 2
+Node:	2142	 CHANX (0,3,2)  Track: 34  Switch: 2
+Node:	2996	 CHANY (0,3,3) to (3,4)  Track: 4  Switch: 2
+Node:	2372	 CHANX (0,4,4) to (6,4)  Track: 18  Switch: 2
+Node:	3279	 CHANY (0,6,1) to (6,4)  Track: 17  Switch: 1
+Node:	463	  IPIN (0,7,1)  Pad: 12  Switch: 0
+Node:	447	  SINK (0,7,1)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 42 (y[45])
+
+Node:	1084	SOURCE (0,5,4)  Class: 3  Switch: 0
+Node:	1096	  OPIN (0,5,4)  Pin: 14   clb.O[2] Switch: 2
+Node:	2278	 CHANX (0,5,3) to (6,3)  Track: 10  Switch: 2
+Node:	3211	 CHANY (0,5,3)  Track: 9  Switch: 2
+Node:	2178	 CHANX (0,6,2)  Track: 10  Switch: 2
+Node:	3283	 CHANY (0,6,1) to (6,2)  Track: 21  Switch: 1
+Node:	462	  IPIN (0,7,1)  Pad: 10  Switch: 0
+Node:	446	  SINK (0,7,1)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 43 (y[12])
+
+Node:	1085	SOURCE (0,5,4)  Class: 4  Switch: 0
+Node:	1098	  OPIN (0,5,4)  Pin: 15   clb.O[3] Switch: 2
+Node:	3124	 CHANY (0,4,4) to (4,6)  Track: 26  Switch: 2
+Node:	2380	 CHANX (0,5,4) to (6,4)  Track: 4  Switch: 2
+Node:	3348	 CHANY (0,6,5) to (6,6)  Track: 18  Switch: 1
+Node:	1445	  IPIN (0,7,5)  Pad: 8  Switch: 0
+Node:	1429	  SINK (0,7,5)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 44 (y[51])
+
+Node:	402	SOURCE (0,6,1)  Class: 1  Switch: 0
+Node:	412	  OPIN (0,6,1)  Pin: 12   clb.O[0] Switch: 2
+Node:	2055	 CHANX (0,5,1) to (6,1)  Track: 7  Switch: 2
+Node:	3194	 CHANY (0,5,2) to (5,3)  Track: 4  Switch: 2
+Node:	2147	 CHANX (0,4,2) to (5,2)  Track: 7  Switch: 2
+Node:	2965	 CHANY (0,3,1) to (3,2)  Track: 21  Switch: 2
+Node:	1932	 CHANX (0,4,0) to (6,0)  Track: 18  Switch: 1
+Node:	187	  IPIN (0,6,0)  Pad: 6  Switch: 0
+Node:	171	  SINK (0,6,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 45 (y[50])
+
+Node:	403	SOURCE (0,6,1)  Class: 2  Switch: 0
+Node:	414	  OPIN (0,6,1)  Pin: 13   clb.O[1] Switch: 2
+Node:	3262	 CHANY (0,6,1) to (6,2)  Track: 0  Switch: 2
+Node:	2173	 CHANX (0,6,2)  Track: 3  Switch: 2
+Node:	3185	 CHANY (0,5,1) to (5,2)  Track: 29  Switch: 2
+Node:	2041	 CHANX (0,4,1) to (5,1)  Track: 7  Switch: 2
+Node:	2963	 CHANY (0,3,1)  Track: 19  Switch: 2
+Node:	1930	 CHANX (0,4,0) to (6,0)  Track: 10  Switch: 1
+Node:	186	  IPIN (0,6,0)  Pad: 4  Switch: 0
+Node:	170	  SINK (0,6,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 46 (y[49])
+
+Node:	404	SOURCE (0,6,1)  Class: 3  Switch: 0
+Node:	416	  OPIN (0,6,1)  Pin: 14   clb.O[2] Switch: 2
+Node:	1939	 CHANX (0,5,0) to (6,0)  Track: 3  Switch: 2
+Node:	3156	 CHANY (0,5,1) to (5,2)  Track: 0  Switch: 2
+Node:	2182	 CHANX (0,6,2)  Track: 26  Switch: 2
+Node:	3291	 CHANY (0,6,1) to (6,2)  Track: 29  Switch: 2
+Node:	1957	 CHANX (0,6,0)  Track: 9  Switch: 1
+Node:	185	  IPIN (0,6,0)  Pad: 2  Switch: 0
+Node:	169	  SINK (0,6,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 47 (y[16])
+
+Node:	405	SOURCE (0,6,1)  Class: 4  Switch: 0
+Node:	418	  OPIN (0,6,1)  Pin: 15   clb.O[3] Switch: 2
+Node:	3160	 CHANY (0,5,1) to (5,2)  Track: 4  Switch: 2
+Node:	2068	 CHANX (0,6,1)  Track: 4  Switch: 2
+Node:	3308	 CHANY (0,6,2) to (6,5)  Track: 26  Switch: 1
+Node:	1168	  IPIN (0,7,4)  Pad: 0  Switch: 0
+Node:	1152	  SINK (0,7,4)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 48 (y[55])
+
+Node:	894	SOURCE (0,6,3)  Class: 1  Switch: 0
+Node:	904	  OPIN (0,6,3)  Pin: 12   clb.O[0] Switch: 2
+Node:	2275	 CHANX (0,5,3) to (6,3)  Track: 7  Switch: 2
+Node:	3073	 CHANY (0,4,1) to (4,3)  Track: 23  Switch: 2
+Node:	2064	 CHANX (0,5,1)  Track: 34  Switch: 2
+Node:	3183	 CHANY (0,5,1)  Track: 27  Switch: 2
+Node:	1952	 CHANX (0,6,0)  Track: 0  Switch: 1
+Node:	191	  IPIN (0,6,0)  Pad: 14  Switch: 0
+Node:	175	  SINK (0,6,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 49 (y[54])
+
+Node:	895	SOURCE (0,6,3)  Class: 2  Switch: 0
+Node:	906	  OPIN (0,6,3)  Pin: 13   clb.O[1] Switch: 2
+Node:	3277	 CHANY (0,6,1) to (6,3)  Track: 15  Switch: 2
+Node:	1947	 CHANX (0,5,0) to (6,0)  Track: 25  Switch: 1
+Node:	190	  IPIN (0,6,0)  Pad: 12  Switch: 0
+Node:	174	  SINK (0,6,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 50 (y[53])
+
+Node:	896	SOURCE (0,6,3)  Class: 3  Switch: 0
+Node:	908	  OPIN (0,6,3)  Pin: 14   clb.O[2] Switch: 2
+Node:	2167	 CHANX (0,5,2) to (6,2)  Track: 25  Switch: 2
+Node:	3057	 CHANY (0,4,1) to (4,2)  Track: 7  Switch: 2
+Node:	1946	 CHANX (0,5,0) to (6,0)  Track: 18  Switch: 1
+Node:	189	  IPIN (0,6,0)  Pad: 10  Switch: 0
+Node:	173	  SINK (0,6,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 51 (y[20])
+
+Node:	897	SOURCE (0,6,3)  Class: 4  Switch: 0
+Node:	910	  OPIN (0,6,3)  Pin: 15   clb.O[3] Switch: 2
+Node:	3210	 CHANY (0,5,3)  Track: 8  Switch: 2
+Node:	2292	 CHANX (0,6,3)  Track: 10  Switch: 2
+Node:	3330	 CHANY (0,6,4)  Track: 8  Switch: 1
+Node:	1172	  IPIN (0,7,4)  Pad: 8  Switch: 0
+Node:	1156	  SINK (0,7,4)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 52 (y[59])
+
+Node:	863	SOURCE (0,5,3)  Class: 1  Switch: 0
+Node:	873	  OPIN (0,5,3)  Pin: 12   clb.O[0] Switch: 2
+Node:	2277	 CHANX (0,5,3)  Track: 9  Switch: 2
+Node:	3065	 CHANY (0,4,1) to (4,3)  Track: 15  Switch: 2
+Node:	2015	 CHANX (0,3,1) to (4,1)  Track: 13  Switch: 2
+Node:	2884	 CHANY (0,2,2) to (2,5)  Track: 26  Switch: 2
+Node:	2240	 CHANX (0,3,3) to (6,3)  Track: 18  Switch: 2
+Node:	3285	 CHANY (0,6,1) to (6,3)  Track: 23  Switch: 2
+Node:	1945	 CHANX (0,5,0) to (6,0)  Track: 17  Switch: 1
+Node:	155	  IPIN (0,5,0)  Pad: 6  Switch: 0
+Node:	139	  SINK (0,5,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 53 (y[58])
+
+Node:	864	SOURCE (0,5,3)  Class: 2  Switch: 0
+Node:	875	  OPIN (0,5,3)  Pin: 13   clb.O[1] Switch: 2
+Node:	3212	 CHANY (0,5,3) to (5,6)  Track: 10  Switch: 2
+Node:	2398	 CHANX (0,6,4)  Track: 10  Switch: 2
+Node:	3287	 CHANY (0,6,1) to (6,4)  Track: 25  Switch: 2
+Node:	1931	 CHANX (0,4,0) to (6,0)  Track: 17  Switch: 1
+Node:	154	  IPIN (0,5,0)  Pad: 4  Switch: 0
+Node:	138	  SINK (0,5,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 54 (y[57])
+
+Node:	865	SOURCE (0,5,3)  Class: 3  Switch: 0
+Node:	877	  OPIN (0,5,3)  Pin: 14   clb.O[2] Switch: 2
+Node:	2145	 CHANX (0,4,2) to (5,2)  Track: 3  Switch: 2
+Node:	3053	 CHANY (0,4,1) to (4,2)  Track: 3  Switch: 2
+Node:	1942	 CHANX (0,5,0)  Track: 8  Switch: 1
+Node:	153	  IPIN (0,5,0)  Pad: 2  Switch: 0
+Node:	137	  SINK (0,5,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 55 (y[24])
+
+Node:	866	SOURCE (0,5,3)  Class: 4  Switch: 0
+Node:	879	  OPIN (0,5,3)  Pin: 15   clb.O[3] Switch: 2
+Node:	3104	 CHANY (0,4,3)  Track: 8  Switch: 2
+Node:	2235	 CHANX (0,3,3) to (4,3)  Track: 13  Switch: 2
+Node:	2999	 CHANY (0,3,3)  Track: 9  Switch: 2
+Node:	2150	 CHANX (0,4,2) to (6,2)  Track: 10  Switch: 2
+Node:	3312	 CHANY (0,6,3) to (6,4)  Track: 0  Switch: 1
+Node:	949	  IPIN (0,7,3)  Pad: 0  Switch: 0
+Node:	933	  SINK (0,7,3)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 56 (y[63])
+
+Node:	590	SOURCE (0,5,2)  Class: 1  Switch: 0
+Node:	600	  OPIN (0,5,2)  Pin: 12   clb.O[0] Switch: 2
+Node:	2163	 CHANX (0,5,2)  Track: 9  Switch: 2
+Node:	3063	 CHANY (0,4,1) to (4,2)  Track: 13  Switch: 2
+Node:	1938	 CHANX (0,5,0) to (6,0)  Track: 0  Switch: 1
+Node:	159	  IPIN (0,5,0)  Pad: 14  Switch: 0
+Node:	143	  SINK (0,5,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 57 (y[62])
+
+Node:	591	SOURCE (0,5,2)  Class: 2  Switch: 0
+Node:	602	  OPIN (0,5,2)  Pin: 13   clb.O[1] Switch: 2
+Node:	3197	 CHANY (0,5,2)  Track: 9  Switch: 2
+Node:	2033	 CHANX (0,3,1) to (5,1)  Track: 31  Switch: 2
+Node:	2953	 CHANY (0,3,1)  Track: 9  Switch: 2
+Node:	1934	 CHANX (0,4,0) to (6,0)  Track: 26  Switch: 1
+Node:	158	  IPIN (0,5,0)  Pad: 12  Switch: 0
+Node:	142	  SINK (0,5,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 58 (y[61])
+
+Node:	592	SOURCE (0,5,2)  Class: 3  Switch: 0
+Node:	604	  OPIN (0,5,2)  Pin: 14   clb.O[2] Switch: 2
+Node:	2058	 CHANX (0,5,1) to (6,1)  Track: 10  Switch: 2
+Node:	3165	 CHANY (0,5,1)  Track: 9  Switch: 2
+Node:	1903	 CHANX (0,2,0) to (5,0)  Track: 17  Switch: 1
+Node:	157	  IPIN (0,5,0)  Pad: 10  Switch: 0
+Node:	141	  SINK (0,5,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 59 (y[28])
+
+Node:	593	SOURCE (0,5,2)  Class: 4  Switch: 0
+Node:	606	  OPIN (0,5,2)  Pin: 15   clb.O[3] Switch: 2
+Node:	3096	 CHANY (0,4,2) to (4,5)  Track: 26  Switch: 2
+Node:	2491	 CHANX (0,4,5)  Track: 35  Switch: 2
+Node:	3046	 CHANY (0,3,6)  Track: 26  Switch: 2
+Node:	2596	 CHANX (0,4,6)  Track: 34  Switch: 2
+Node:	3107	 CHANY (0,4,3) to (4,6)  Track: 17  Switch: 2
+Node:	2280	 CHANX (0,5,3) to (6,3)  Track: 18  Switch: 2
+Node:	3317	 CHANY (0,6,3)  Track: 9  Switch: 1
+Node:	953	  IPIN (0,7,3)  Pad: 8  Switch: 0
+Node:	937	  SINK (0,7,3)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 60 (y[67])
+
+Node:	832	SOURCE (0,4,3)  Class: 1  Switch: 0
+Node:	842	  OPIN (0,4,3)  Pin: 12   clb.O[0] Switch: 2
+Node:	2251	 CHANX (0,3,3) to (4,3)  Track: 29  Switch: 2
+Node:	2869	 CHANY (0,2,1) to (2,3)  Track: 31  Switch: 2
+Node:	2020	 CHANX (0,3,1) to (6,1)  Track: 18  Switch: 2
+Node:	3281	 CHANY (0,6,1)  Track: 19  Switch: 2
+Node:	1919	 CHANX (0,3,0) to (6,0)  Track: 25  Switch: 1
+Node:	123	  IPIN (0,4,0)  Pad: 6  Switch: 0
+Node:	107	  SINK (0,4,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 61 (y[66])
+
+Node:	833	SOURCE (0,4,3)  Class: 2  Switch: 0
+Node:	844	  OPIN (0,4,3)  Pin: 13   clb.O[1] Switch: 2
+Node:	3081	 CHANY (0,4,1) to (4,3)  Track: 31  Switch: 2
+Node:	2133	 CHANX (0,3,2) to (4,2)  Track: 7  Switch: 2
+Node:	2859	 CHANY (0,2,1) to (2,2)  Track: 21  Switch: 2
+Node:	1918	 CHANX (0,3,0) to (6,0)  Track: 18  Switch: 1
+Node:	122	  IPIN (0,4,0)  Pad: 4  Switch: 0
+Node:	106	  SINK (0,4,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 62 (y[65])
+
+Node:	834	SOURCE (0,4,3)  Class: 3  Switch: 0
+Node:	846	  OPIN (0,4,3)  Pin: 14   clb.O[2] Switch: 2
+Node:	2131	 CHANX (0,3,2) to (4,2)  Track: 3  Switch: 2
+Node:	2947	 CHANY (0,3,1) to (3,2)  Track: 3  Switch: 2
+Node:	1928	 CHANX (0,4,0)  Track: 8  Switch: 1
+Node:	121	  IPIN (0,4,0)  Pad: 2  Switch: 0
+Node:	105	  SINK (0,4,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 63 (y[32])
+
+Node:	835	SOURCE (0,4,3)  Class: 4  Switch: 0
+Node:	848	  OPIN (0,4,3)  Pin: 15   clb.O[3] Switch: 2
+Node:	2981	 CHANY (0,3,2) to (3,3)  Track: 3  Switch: 2
+Node:	2144	 CHANX (0,4,2) to (5,2)  Track: 0  Switch: 2
+Node:	3205	 CHANY (0,5,2)  Track: 35  Switch: 2
+Node:	2066	 CHANX (0,6,1)  Track: 0  Switch: 2
+Node:	3298	 CHANY (0,6,2) to (6,3)  Track: 0  Switch: 1
+Node:	676	  IPIN (0,7,2)  Pad: 0  Switch: 0
+Node:	660	  SINK (0,7,2)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 64 (y[71])
+
+Node:	559	SOURCE (0,4,2)  Class: 1  Switch: 0
+Node:	569	  OPIN (0,4,2)  Pin: 12   clb.O[0] Switch: 2
+Node:	2149	 CHANX (0,4,2)  Track: 9  Switch: 2
+Node:	2957	 CHANY (0,3,1) to (3,2)  Track: 13  Switch: 2
+Node:	1924	 CHANX (0,4,0) to (5,0)  Track: 0  Switch: 1
+Node:	127	  IPIN (0,4,0)  Pad: 14  Switch: 0
+Node:	111	  SINK (0,4,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 65 (y[70])
+
+Node:	560	SOURCE (0,4,2)  Class: 2  Switch: 0
+Node:	571	  OPIN (0,4,2)  Pin: 13   clb.O[1] Switch: 2
+Node:	3079	 CHANY (0,4,1) to (4,2)  Track: 29  Switch: 2
+Node:	2009	 CHANX (0,3,1) to (4,1)  Track: 7  Switch: 2
+Node:	2847	 CHANY (0,2,1)  Track: 9  Switch: 2
+Node:	1920	 CHANX (0,3,0) to (6,0)  Track: 26  Switch: 1
+Node:	126	  IPIN (0,4,0)  Pad: 12  Switch: 0
+Node:	110	  SINK (0,4,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 66 (y[69])
+
+Node:	561	SOURCE (0,4,2)  Class: 3  Switch: 0
+Node:	573	  OPIN (0,4,2)  Pin: 14   clb.O[2] Switch: 2
+Node:	2038	 CHANX (0,4,1) to (5,1)  Track: 0  Switch: 2
+Node:	3191	 CHANY (0,5,1)  Track: 35  Switch: 2
+Node:	1905	 CHANX (0,2,0) to (5,0)  Track: 25  Switch: 1
+Node:	125	  IPIN (0,4,0)  Pad: 10  Switch: 0
+Node:	109	  SINK (0,4,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 67 (y[36])
+
+Node:	562	SOURCE (0,4,2)  Class: 4  Switch: 0
+Node:	575	  OPIN (0,4,2)  Pin: 15   clb.O[3] Switch: 2
+Node:	2990	 CHANY (0,3,2) to (3,5)  Track: 26  Switch: 2
+Node:	2262	 CHANX (0,4,3)  Track: 8  Switch: 2
+Node:	3089	 CHANY (0,4,2) to (4,3)  Track: 7  Switch: 2
+Node:	2160	 CHANX (0,5,2) to (6,2)  Track: 4  Switch: 2
+Node:	3303	 CHANY (0,6,2)  Track: 9  Switch: 1
+Node:	680	  IPIN (0,7,2)  Pad: 8  Switch: 0
+Node:	664	  SINK (0,7,2)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 68 (y[75])
+
+Node:	801	SOURCE (0,3,3)  Class: 1  Switch: 0
+Node:	811	  OPIN (0,3,3)  Pin: 12   clb.O[0] Switch: 2
+Node:	2231	 CHANX (0,3,3)  Track: 9  Switch: 2
+Node:	2908	 CHANY (0,2,4) to (2,6)  Track: 10  Switch: 2
+Node:	2527	 CHANX (0,1,6) to (2,6)  Track: 7  Switch: 2
+Node:	2687	 CHANY (0,0,3) to (0,6)  Track: 33  Switch: 2
+Node:	2092	 CHANX (0,1,2) to (3,2)  Track: 12  Switch: 2
+Node:	2745	 CHANY (0,1,1) to (1,2)  Track: 13  Switch: 2
+Node:	1896	 CHANX (0,2,0) to (3,0)  Track: 0  Switch: 1
+Node:	91	  IPIN (0,3,0)  Pad: 6  Switch: 0
+Node:	75	  SINK (0,3,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 69 (y[74])
+
+Node:	802	SOURCE (0,3,3)  Class: 2  Switch: 0
+Node:	813	  OPIN (0,3,3)  Pin: 13   clb.O[1] Switch: 2
+Node:	2975	 CHANY (0,3,1) to (3,3)  Track: 31  Switch: 2
+Node:	2119	 CHANX (0,2,2) to (3,2)  Track: 7  Switch: 2
+Node:	2753	 CHANY (0,1,1) to (1,2)  Track: 21  Switch: 2
+Node:	1904	 CHANX (0,2,0) to (5,0)  Track: 18  Switch: 1
+Node:	90	  IPIN (0,3,0)  Pad: 4  Switch: 0
+Node:	74	  SINK (0,3,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 70 (y[73])
+
+Node:	803	SOURCE (0,3,3)  Class: 3  Switch: 0
+Node:	815	  OPIN (0,3,3)  Pin: 14   clb.O[2] Switch: 2
+Node:	2130	 CHANX (0,3,2) to (4,2)  Track: 0  Switch: 2
+Node:	2994	 CHANY (0,3,3) to (3,4)  Track: 0  Switch: 2
+Node:	2339	 CHANX (0,2,4) to (3,4)  Track: 7  Switch: 2
+Node:	2810	 CHANY (0,1,5) to (1,6)  Track: 0  Switch: 2
+Node:	2564	 CHANX (0,2,6) to (5,6)  Track: 18  Switch: 2
+Node:	2895	 CHANY (0,2,3) to (2,6)  Track: 17  Switch: 2
+Node:	2313	 CHANX (0,1,4) to (2,4)  Track: 13  Switch: 2
+Node:	2703	 CHANY (0,0,4)  Track: 35  Switch: 2
+Node:	2200	 CHANX (0,1,3)  Track: 14  Switch: 2
+Node:	2795	 CHANY (0,1,3)  Track: 35  Switch: 2
+Node:	2116	 CHANX (0,2,2) to (3,2)  Track: 0  Switch: 2
+Node:	2841	 CHANY (0,2,1) to (2,2)  Track: 3  Switch: 2
+Node:	1914	 CHANX (0,3,0)  Track: 8  Switch: 1
+Node:	89	  IPIN (0,3,0)  Pad: 2  Switch: 0
+Node:	73	  SINK (0,3,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 71 (y[40])
+
+Node:	804	SOURCE (0,3,3)  Class: 4  Switch: 0
+Node:	817	  OPIN (0,3,3)  Pin: 15   clb.O[3] Switch: 2
+Node:	2875	 CHANY (0,2,2) to (2,3)  Track: 3  Switch: 2
+Node:	2004	 CHANX (0,3,1)  Track: 2  Switch: 2
+Node:	2979	 CHANY (0,3,1)  Track: 35  Switch: 2
+Node:	1883	 CHANX (0,1,0) to (3,0)  Track: 23  Switch: 2
+Node:	2646	 CHANY (0,0,1) to (0,3)  Track: 20  Switch: 2
+Node:	2210	 CHANX (0,1,3)  Track: 24  Switch: 2
+Node:	2755	 CHANY (0,1,1) to (1,3)  Track: 23  Switch: 2
+Node:	1906	 CHANX (0,2,0) to (5,0)  Track: 26  Switch: 2
+Node:	2962	 CHANY (0,3,1) to (3,4)  Track: 18  Switch: 2
+Node:	2048	 CHANX (0,4,1) to (6,1)  Track: 26  Switch: 2
+Node:	3263	 CHANY (0,6,1)  Track: 1  Switch: 1
+Node:	457	  IPIN (0,7,1)  Pad: 0  Switch: 0
+Node:	441	  SINK (0,7,1)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 72 (y[79])
+
+Node:	371	SOURCE (0,5,1)  Class: 1  Switch: 0
+Node:	381	  OPIN (0,5,1)  Pin: 12   clb.O[0] Switch: 2
+Node:	2057	 CHANX (0,5,1)  Track: 9  Switch: 2
+Node:	3088	 CHANY (0,4,2) to (4,3)  Track: 4  Switch: 2
+Node:	2263	 CHANX (0,4,3)  Track: 9  Switch: 2
+Node:	2959	 CHANY (0,3,1) to (3,3)  Track: 15  Switch: 2
+Node:	1897	 CHANX (0,2,0) to (3,0)  Track: 3  Switch: 1
+Node:	95	  IPIN (0,3,0)  Pad: 14  Switch: 0
+Node:	79	  SINK (0,3,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 73 (y[78])
+
+Node:	372	SOURCE (0,5,1)  Class: 2  Switch: 0
+Node:	383	  OPIN (0,5,1)  Pin: 13   clb.O[1] Switch: 2
+Node:	3166	 CHANY (0,5,1) to (5,4)  Track: 10  Switch: 2
+Node:	2345	 CHANX (0,2,4) to (5,4)  Track: 25  Switch: 2
+Node:	3083	 CHANY (0,4,1) to (4,4)  Track: 33  Switch: 2
+Node:	1893	 CHANX (0,1,0) to (4,0)  Track: 33  Switch: 1
+Node:	94	  IPIN (0,3,0)  Pad: 12  Switch: 0
+Node:	78	  SINK (0,3,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 74 (y[77])
+
+Node:	373	SOURCE (0,5,1)  Class: 3  Switch: 0
+Node:	385	  OPIN (0,5,1)  Pin: 14   clb.O[2] Switch: 2
+Node:	1925	 CHANX (0,4,0) to (5,0)  Track: 3  Switch: 2
+Node:	2978	 CHANY (0,3,1)  Track: 34  Switch: 2
+Node:	2050	 CHANX (0,4,1)  Track: 34  Switch: 2
+Node:	3077	 CHANY (0,4,1)  Track: 27  Switch: 2
+Node:	1913	 CHANX (0,3,0) to (4,0)  Track: 7  Switch: 1
+Node:	93	  IPIN (0,3,0)  Pad: 10  Switch: 0
+Node:	77	  SINK (0,3,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 75 (y[44])
+
+Node:	374	SOURCE (0,5,1)  Class: 4  Switch: 0
+Node:	387	  OPIN (0,5,1)  Pin: 15   clb.O[3] Switch: 2
+Node:	3064	 CHANY (0,4,1) to (4,2)  Track: 14  Switch: 2
+Node:	2060	 CHANX (0,5,1) to (6,1)  Track: 18  Switch: 2
+Node:	3271	 CHANY (0,6,1)  Track: 9  Switch: 1
+Node:	461	  IPIN (0,7,1)  Pad: 8  Switch: 0
+Node:	445	  SINK (0,7,1)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 76 (y[83])
+
+Node:	528	SOURCE (0,3,2)  Class: 1  Switch: 0
+Node:	538	  OPIN (0,3,2)  Pin: 12   clb.O[0] Switch: 2
+Node:	2111	 CHANX (0,1,2) to (3,2)  Track: 31  Switch: 2
+Node:	2647	 CHANY (0,0,1) to (0,2)  Track: 21  Switch: 2
+Node:	1976	 CHANX (0,1,1)  Track: 10  Switch: 2
+Node:	2751	 CHANY (0,1,1)  Track: 19  Switch: 2
+Node:	1902	 CHANX (0,2,0) to (5,0)  Track: 10  Switch: 1
+Node:	59	  IPIN (0,2,0)  Pad: 6  Switch: 0
+Node:	43	  SINK (0,2,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 77 (y[82])
+
+Node:	529	SOURCE (0,3,2)  Class: 2  Switch: 0
+Node:	540	  OPIN (0,3,2)  Pin: 13   clb.O[1] Switch: 2
+Node:	2980	 CHANY (0,3,2) to (3,3)  Track: 0  Switch: 2
+Node:	2117	 CHANX (0,2,2) to (3,2)  Track: 3  Switch: 2
+Node:	2761	 CHANY (0,1,1) to (1,2)  Track: 29  Switch: 2
+Node:	1898	 CHANX (0,2,0) to (3,0)  Track: 4  Switch: 1
+Node:	58	  IPIN (0,2,0)  Pad: 4  Switch: 0
+Node:	42	  SINK (0,2,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 78 (y[81])
+
+Node:	530	SOURCE (0,3,2)  Class: 3  Switch: 0
+Node:	542	  OPIN (0,3,2)  Pin: 14   clb.O[2] Switch: 2
+Node:	2002	 CHANX (0,3,1) to (4,1)  Track: 0  Switch: 2
+Node:	3085	 CHANY (0,4,1)  Track: 35  Switch: 2
+Node:	1885	 CHANX (0,1,0) to (4,0)  Track: 25  Switch: 1
+Node:	57	  IPIN (0,2,0)  Pad: 2  Switch: 0
+Node:	41	  SINK (0,2,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 79 (y[48])
+
+Node:	531	SOURCE (0,3,2)  Class: 4  Switch: 0
+Node:	544	  OPIN (0,3,2)  Pin: 15   clb.O[3] Switch: 2
+Node:	2851	 CHANY (0,2,1) to (2,2)  Track: 13  Switch: 2
+Node:	2006	 CHANX (0,3,1) to (4,1)  Track: 4  Switch: 2
+Node:	3051	 CHANY (0,4,1)  Track: 1  Switch: 2
+Node:	1940	 CHANX (0,5,0) to (6,0)  Track: 4  Switch: 1
+Node:	184	  IPIN (0,6,0)  Pad: 0  Switch: 0
+Node:	168	  SINK (0,6,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 80 (y[87])
+
+Node:	340	SOURCE (0,4,1)  Class: 1  Switch: 0
+Node:	350	  OPIN (0,4,1)  Pin: 12   clb.O[0] Switch: 2
+Node:	2031	 CHANX (0,3,1) to (4,1)  Track: 29  Switch: 2
+Node:	2865	 CHANY (0,2,1)  Track: 27  Switch: 2
+Node:	1867	 CHANX (0,1,0) to (2,0)  Track: 7  Switch: 1
+Node:	63	  IPIN (0,2,0)  Pad: 14  Switch: 0
+Node:	47	  SINK (0,2,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 81 (y[86])
+
+Node:	341	SOURCE (0,4,1)  Class: 2  Switch: 0
+Node:	352	  OPIN (0,4,1)  Pin: 13   clb.O[1] Switch: 2
+Node:	3060	 CHANY (0,4,1) to (4,4)  Track: 10  Switch: 2
+Node:	2056	 CHANX (0,5,1)  Track: 8  Switch: 2
+Node:	3161	 CHANY (0,5,1)  Track: 5  Switch: 2
+Node:	1907	 CHANX (0,2,0) to (5,0)  Track: 33  Switch: 1
+Node:	62	  IPIN (0,2,0)  Pad: 12  Switch: 0
+Node:	46	  SINK (0,2,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 82 (y[85])
+
+Node:	342	SOURCE (0,4,1)  Class: 3  Switch: 0
+Node:	354	  OPIN (0,4,1)  Pin: 14   clb.O[2] Switch: 2
+Node:	1877	 CHANX (0,1,0) to (4,0)  Track: 17  Switch: 1
+Node:	61	  IPIN (0,2,0)  Pad: 10  Switch: 0
+Node:	45	  SINK (0,2,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 83 (y[52])
+
+Node:	343	SOURCE (0,4,1)  Class: 4  Switch: 0
+Node:	356	  OPIN (0,4,1)  Pin: 15   clb.O[3] Switch: 2
+Node:	2948	 CHANY (0,3,1) to (3,2)  Track: 4  Switch: 2
+Node:	2152	 CHANX (0,4,2) to (6,2)  Track: 18  Switch: 2
+Node:	3275	 CHANY (0,6,1) to (6,2)  Track: 13  Switch: 2
+Node:	1961	 CHANX (0,6,0)  Track: 25  Switch: 1
+Node:	188	  IPIN (0,6,0)  Pad: 8  Switch: 0
+Node:	172	  SINK (0,6,0)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 84 (y[91])
+
+Node:	716	SOURCE (0,1,3)  Class: 1  Switch: 0
+Node:	726	  OPIN (0,1,3)  Pin: 12   clb.O[0] Switch: 2
+Node:	2201	 CHANX (0,1,3)  Track: 15  Switch: 2
+Node:	2657	 CHANY (0,0,1) to (0,3)  Track: 31  Switch: 2
+Node:	1892	 CHANX (0,1,0)  Track: 32  Switch: 1
+Node:	27	  IPIN (0,1,0)  Pad: 6  Switch: 0
+Node:	11	  SINK (0,1,0)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 85 (y[90])
+
+Node:	717	SOURCE (0,1,3)  Class: 2  Switch: 0
+Node:	728	  OPIN (0,1,3)  Pin: 13   clb.O[1] Switch: 2
+Node:	2747	 CHANY (0,1,1) to (1,3)  Track: 15  Switch: 2
+Node:	1861	 CHANX (0,1,0)  Track: 1  Switch: 1
+Node:	26	  IPIN (0,1,0)  Pad: 4  Switch: 0
+Node:	10	  SINK (0,1,0)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 86 (y[89])
+
+Node:	718	SOURCE (0,1,3)  Class: 3  Switch: 0
+Node:	730	  OPIN (0,1,3)  Pin: 14   clb.O[2] Switch: 2
+Node:	2102	 CHANX (0,1,2) to (2,2)  Track: 22  Switch: 2
+Node:	2735	 CHANY (0,1,1) to (1,2)  Track: 3  Switch: 2
+Node:	1895	 CHANX (0,1,0)  Track: 35  Switch: 2
+Node:	2658	 CHANY (0,0,1)  Track: 32  Switch: 2
+Node:	1988	 CHANX (0,1,1)  Track: 22  Switch: 2
+Node:	2743	 CHANY (0,1,1)  Track: 11  Switch: 2
+Node:	1869	 CHANX (0,1,0)  Track: 9  Switch: 1
+Node:	25	  IPIN (0,1,0)  Pad: 2  Switch: 0
+Node:	9	  SINK (0,1,0)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 87 (y[56])
+
+Node:	719	SOURCE (0,1,3)  Class: 4  Switch: 0
+Node:	732	  OPIN (0,1,3)  Pin: 15   clb.O[3] Switch: 2
+Node:	2663	 CHANY (0,0,2) to (0,3)  Track: 3  Switch: 2
+Node:	2080	 CHANX (0,1,2) to (2,2)  Track: 0  Switch: 2
+Node:	2887	 CHANY (0,2,2)  Track: 35  Switch: 2
+Node:	2016	 CHANX (0,3,1) to (4,1)  Track: 14  Switch: 2
+Node:	3059	 CHANY (0,4,1)  Track: 9  Switch: 2
+Node:	1948	 CHANX (0,5,0) to (6,0)  Track: 26  Switch: 1
+Node:	152	  IPIN (0,5,0)  Pad: 0  Switch: 0
+Node:	136	  SINK (0,5,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 88 (y[95])
+
+Node:	309	SOURCE (0,3,1)  Class: 1  Switch: 0
+Node:	319	  OPIN (0,3,1)  Pin: 12   clb.O[0] Switch: 2
+Node:	2028	 CHANX (0,3,1) to (6,1)  Track: 26  Switch: 2
+Node:	2949	 CHANY (0,3,1)  Track: 5  Switch: 2
+Node:	1891	 CHANX (0,1,0) to (3,0)  Track: 31  Switch: 1
+Node:	31	  IPIN (0,1,0)  Pad: 14  Switch: 0
+Node:	15	  SINK (0,1,0)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 89 (y[94])
+
+Node:	310	SOURCE (0,3,1)  Class: 2  Switch: 0
+Node:	321	  OPIN (0,3,1)  Pin: 13   clb.O[1] Switch: 2
+Node:	2954	 CHANY (0,3,1) to (3,4)  Track: 10  Switch: 2
+Node:	2011	 CHANX (0,3,1)  Track: 9  Switch: 2
+Node:	2843	 CHANY (0,2,1)  Track: 5  Switch: 2
+Node:	1889	 CHANX (0,1,0) to (2,0)  Track: 29  Switch: 1
+Node:	30	  IPIN (0,1,0)  Pad: 12  Switch: 0
+Node:	14	  SINK (0,1,0)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 90 (y[93])
+
+Node:	311	SOURCE (0,3,1)  Class: 3  Switch: 0
+Node:	323	  OPIN (0,3,1)  Pin: 14   clb.O[2] Switch: 2
+Node:	1875	 CHANX (0,1,0) to (3,0)  Track: 15  Switch: 2
+Node:	2638	 CHANY (0,0,1) to (0,3)  Track: 12  Switch: 2
+Node:	1972	 CHANX (0,1,1)  Track: 6  Switch: 2
+Node:	2741	 CHANY (0,1,1)  Track: 9  Switch: 2
+Node:	1871	 CHANX (0,1,0)  Track: 11  Switch: 1
+Node:	29	  IPIN (0,1,0)  Pad: 10  Switch: 0
+Node:	13	  SINK (0,1,0)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 91 (y[60])
+
+Node:	312	SOURCE (0,3,1)  Class: 4  Switch: 0
+Node:	325	  OPIN (0,3,1)  Pin: 15   clb.O[3] Switch: 2
+Node:	2846	 CHANY (0,2,1)  Track: 8  Switch: 2
+Node:	2030	 CHANX (0,3,1) to (5,1)  Track: 28  Switch: 2
+Node:	3061	 CHANY (0,4,1)  Track: 11  Switch: 2
+Node:	1950	 CHANX (0,5,0)  Track: 34  Switch: 1
+Node:	156	  IPIN (0,5,0)  Pad: 8  Switch: 0
+Node:	140	  SINK (0,5,0)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 92 (y[99])
+
+Node:	1481	SOURCE (0,1,6)  Class: 1  Switch: 0
+Node:	1491	  OPIN (0,1,6)  Pin: 12   clb.O[0] Switch: 2
+Node:	2526	 CHANX (0,1,6)  Track: 6  Switch: 2
+Node:	2811	 CHANY (0,1,5) to (1,6)  Track: 3  Switch: 2
+Node:	2301	 CHANX (0,1,4)  Track: 1  Switch: 2
+Node:	2659	 CHANY (0,0,1) to (0,4)  Track: 33  Switch: 1
+Node:	219	  IPIN (0,0,1)  Pad: 6  Switch: 0
+Node:	203	  SINK (0,0,1)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 93 (y[98])
+
+Node:	1482	SOURCE (0,1,6)  Class: 2  Switch: 0
+Node:	1493	  OPIN (0,1,6)  Pin: 13   clb.O[1] Switch: 2
+Node:	2819	 CHANY (0,1,5) to (1,6)  Track: 25  Switch: 2
+Node:	2311	 CHANX (0,1,4)  Track: 11  Switch: 2
+Node:	2677	 CHANY (0,0,3) to (0,4)  Track: 3  Switch: 2
+Node:	2082	 CHANX (0,1,2)  Track: 2  Switch: 2
+Node:	2781	 CHANY (0,1,2)  Track: 35  Switch: 2
+Node:	1991	 CHANX (0,1,1)  Track: 25  Switch: 2
+Node:	2627	 CHANY (0,0,1)  Track: 1  Switch: 1
+Node:	218	  IPIN (0,0,1)  Pad: 4  Switch: 0
+Node:	202	  SINK (0,0,1)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 94 (y[97])
+
+Node:	1483	SOURCE (0,1,6)  Class: 3  Switch: 0
+Node:	1495	  OPIN (0,1,6)  Pin: 14   clb.O[2] Switch: 2
+Node:	2429	 CHANX (0,1,5)  Track: 23  Switch: 2
+Node:	2693	 CHANY (0,0,4) to (0,5)  Track: 7  Switch: 2
+Node:	2190	 CHANX (0,1,3)  Track: 4  Switch: 2
+Node:	2771	 CHANY (0,1,2) to (1,3)  Track: 7  Switch: 2
+Node:	2001	 CHANX (0,1,1)  Track: 35  Switch: 2
+Node:	2635	 CHANY (0,0,1)  Track: 9  Switch: 1
+Node:	217	  IPIN (0,0,1)  Pad: 2  Switch: 0
+Node:	201	  SINK (0,0,1)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 95 (y[64])
+
+Node:	1484	SOURCE (0,1,6)  Class: 4  Switch: 0
+Node:	1497	  OPIN (0,1,6)  Pin: 15   clb.O[3] Switch: 2
+Node:	2705	 CHANY (0,0,5) to (0,6)  Track: 3  Switch: 2
+Node:	2406	 CHANX (0,1,5)  Track: 0  Switch: 2
+Node:	2823	 CHANY (0,1,5)  Track: 35  Switch: 2
+Node:	2336	 CHANX (0,2,4) to (3,4)  Track: 0  Switch: 2
+Node:	3021	 CHANY (0,3,4)  Track: 35  Switch: 2
+Node:	2227	 CHANX (0,3,3)  Track: 5  Switch: 2
+Node:	2853	 CHANY (0,2,1) to (2,3)  Track: 15  Switch: 2
+Node:	1912	 CHANX (0,3,0) to (4,0)  Track: 4  Switch: 1
+Node:	120	  IPIN (0,4,0)  Pad: 0  Switch: 0
+Node:	104	  SINK (0,4,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 96 (y[103])
+
+Node:	1293	SOURCE (0,3,5)  Class: 1  Switch: 0
+Node:	1303	  OPIN (0,3,5)  Pin: 12   clb.O[0] Switch: 2
+Node:	2456	 CHANX (0,3,5) to (4,5)  Track: 14  Switch: 2
+Node:	2989	 CHANY (0,3,2) to (3,5)  Track: 25  Switch: 2
+Node:	2013	 CHANX (0,3,1)  Track: 11  Switch: 2
+Node:	2839	 CHANY (0,2,1)  Track: 1  Switch: 2
+Node:	1863	 CHANX (0,1,0) to (2,0)  Track: 3  Switch: 2
+Node:	2626	 CHANY (0,0,1) to (0,2)  Track: 0  Switch: 1
+Node:	223	  IPIN (0,0,1)  Pad: 14  Switch: 0
+Node:	207	  SINK (0,0,1)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 97 (y[102])
+
+Node:	1294	SOURCE (0,3,5)  Class: 2  Switch: 0
+Node:	1305	  OPIN (0,3,5)  Pin: 13   clb.O[1] Switch: 2
+Node:	2991	 CHANY (0,3,2) to (3,5)  Track: 33  Switch: 2
+Node:	2095	 CHANX (0,1,2) to (3,2)  Track: 15  Switch: 2
+Node:	2655	 CHANY (0,0,1) to (0,2)  Track: 29  Switch: 1
+Node:	222	  IPIN (0,0,1)  Pad: 12  Switch: 0
+Node:	206	  SINK (0,0,1)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 98 (y[101])
+
+Node:	1295	SOURCE (0,3,5)  Class: 3  Switch: 0
+Node:	1307	  OPIN (0,3,5)  Pin: 14   clb.O[2] Switch: 2
+Node:	2337	 CHANX (0,2,4) to (3,4)  Track: 3  Switch: 2
+Node:	2765	 CHANY (0,1,1) to (1,4)  Track: 33  Switch: 2
+Node:	2089	 CHANX (0,1,2)  Track: 9  Switch: 2
+Node:	2633	 CHANY (0,0,1) to (0,2)  Track: 7  Switch: 1
+Node:	221	  IPIN (0,0,1)  Pad: 10  Switch: 0
+Node:	205	  SINK (0,0,1)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 99 (y[68])
+
+Node:	1296	SOURCE (0,3,5)  Class: 4  Switch: 0
+Node:	1309	  OPIN (0,3,5)  Pin: 15   clb.O[3] Switch: 2
+Node:	2881	 CHANY (0,2,2) to (2,5)  Track: 17  Switch: 2
+Node:	2138	 CHANX (0,3,2) to (6,2)  Track: 18  Switch: 2
+Node:	2973	 CHANY (0,3,1) to (3,2)  Track: 29  Switch: 2
+Node:	1926	 CHANX (0,4,0) to (5,0)  Track: 4  Switch: 1
+Node:	124	  IPIN (0,4,0)  Pad: 8  Switch: 0
+Node:	108	  SINK (0,4,0)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 100 (y[107])
+
+Node:	497	SOURCE (0,1,2)  Class: 1  Switch: 0
+Node:	507	  OPIN (0,1,2)  Pin: 12   clb.O[0] Switch: 2
+Node:	2094	 CHANX (0,1,2) to (2,2)  Track: 14  Switch: 2
+Node:	2790	 CHANY (0,1,3) to (1,6)  Track: 18  Switch: 2
+Node:	2421	 CHANX (0,1,5)  Track: 15  Switch: 2
+Node:	2673	 CHANY (0,0,2) to (0,5)  Track: 33  Switch: 1
+Node:	492	  IPIN (0,0,2)  Pad: 6  Switch: 0
+Node:	476	  SINK (0,0,2)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 101 (y[106])
+
+Node:	498	SOURCE (0,1,2)  Class: 2  Switch: 0
+Node:	509	  OPIN (0,1,2)  Pin: 13   clb.O[1] Switch: 2
+Node:	2768	 CHANY (0,1,2) to (1,3)  Track: 0  Switch: 2
+Node:	2189	 CHANX (0,1,3)  Track: 3  Switch: 2
+Node:	2649	 CHANY (0,0,1) to (0,3)  Track: 23  Switch: 1
+Node:	491	  IPIN (0,0,2)  Pad: 4  Switch: 0
+Node:	475	  SINK (0,0,2)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 102 (y[105])
+
+Node:	499	SOURCE (0,1,2)  Class: 3  Switch: 0
+Node:	511	  OPIN (0,1,2)  Pin: 14   clb.O[2] Switch: 2
+Node:	1977	 CHANX (0,1,1)  Track: 11  Switch: 2
+Node:	2670	 CHANY (0,0,2) to (0,5)  Track: 18  Switch: 1
+Node:	490	  IPIN (0,0,2)  Pad: 2  Switch: 0
+Node:	474	  SINK (0,0,2)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 103 (y[72])
+
+Node:	500	SOURCE (0,1,2)  Class: 4  Switch: 0
+Node:	513	  OPIN (0,1,2)  Pin: 15   clb.O[3] Switch: 2
+Node:	2666	 CHANY (0,0,2)  Track: 8  Switch: 2
+Node:	2108	 CHANX (0,1,2) to (3,2)  Track: 28  Switch: 2
+Node:	2773	 CHANY (0,1,2)  Track: 9  Switch: 2
+Node:	1999	 CHANX (0,1,1)  Track: 33  Switch: 2
+Node:	2637	 CHANY (0,0,1)  Track: 11  Switch: 2
+Node:	1872	 CHANX (0,1,0) to (3,0)  Track: 12  Switch: 1
+Node:	88	  IPIN (0,3,0)  Pad: 0  Switch: 0
+Node:	72	  SINK (0,3,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 104 (y[111])
+
+Node:	1512	SOURCE (0,3,6)  Class: 1  Switch: 0
+Node:	1522	  OPIN (0,3,6)  Pin: 12   clb.O[0] Switch: 2
+Node:	2575	 CHANX (0,3,6)  Track: 9  Switch: 2
+Node:	2913	 CHANY (0,2,4) to (2,6)  Track: 33  Switch: 2
+Node:	2234	 CHANX (0,3,3) to (5,3)  Track: 12  Switch: 2
+Node:	3122	 CHANY (0,4,4) to (4,6)  Track: 18  Switch: 2
+Node:	2333	 CHANX (0,1,4) to (4,4)  Track: 33  Switch: 2
+Node:	2643	 CHANY (0,0,1) to (0,4)  Track: 17  Switch: 1
+Node:	496	  IPIN (0,0,2)  Pad: 14  Switch: 0
+Node:	480	  SINK (0,0,2)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 105 (y[110])
+
+Node:	1513	SOURCE (0,3,6)  Class: 2  Switch: 0
+Node:	1524	  OPIN (0,3,6)  Pin: 13   clb.O[1] Switch: 2
+Node:	3015	 CHANY (0,3,4) to (3,6)  Track: 17  Switch: 2
+Node:	2453	 CHANX (0,3,5)  Track: 11  Switch: 2
+Node:	2903	 CHANY (0,2,4) to (2,5)  Track: 3  Switch: 2
+Node:	2303	 CHANX (0,1,4) to (2,4)  Track: 3  Switch: 2
+Node:	2651	 CHANY (0,0,1) to (0,4)  Track: 25  Switch: 1
+Node:	495	  IPIN (0,0,2)  Pad: 12  Switch: 0
+Node:	479	  SINK (0,0,2)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 106 (y[109])
+
+Node:	1514	SOURCE (0,3,6)  Class: 3  Switch: 0
+Node:	1526	  OPIN (0,3,6)  Pin: 14   clb.O[2] Switch: 2
+Node:	2443	 CHANX (0,3,5)  Track: 1  Switch: 2
+Node:	2885	 CHANY (0,2,2) to (2,5)  Track: 33  Switch: 2
+Node:	2014	 CHANX (0,3,1) to (5,1)  Track: 12  Switch: 2
+Node:	3094	 CHANY (0,4,2) to (4,5)  Track: 18  Switch: 2
+Node:	2113	 CHANX (0,1,2) to (4,2)  Track: 33  Switch: 2
+Node:	2639	 CHANY (0,0,1) to (0,2)  Track: 13  Switch: 1
+Node:	494	  IPIN (0,0,2)  Pad: 10  Switch: 0
+Node:	478	  SINK (0,0,2)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 107 (y[76])
+
+Node:	1515	SOURCE (0,3,6)  Class: 4  Switch: 0
+Node:	1528	  OPIN (0,3,6)  Pin: 15   clb.O[3] Switch: 2
+Node:	2917	 CHANY (0,2,5) to (2,6)  Track: 3  Switch: 2
+Node:	2442	 CHANX (0,3,5) to (4,5)  Track: 0  Switch: 2
+Node:	3141	 CHANY (0,4,5)  Track: 35  Switch: 2
+Node:	2353	 CHANX (0,3,4) to (4,4)  Track: 7  Switch: 2
+Node:	2863	 CHANY (0,2,1) to (2,4)  Track: 25  Switch: 2
+Node:	1922	 CHANX (0,3,0)  Track: 34  Switch: 1
+Node:	92	  IPIN (0,3,0)  Pad: 8  Switch: 0
+Node:	76	  SINK (0,3,0)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 108 (y[115])
+
+Node:	1020	SOURCE (0,3,4)  Class: 1  Switch: 0
+Node:	1030	  OPIN (0,3,4)  Pin: 12   clb.O[0] Switch: 2
+Node:	2360	 CHANX (0,3,4) to (6,4)  Track: 26  Switch: 2
+Node:	3024	 CHANY (0,3,5) to (3,6)  Track: 4  Switch: 2
+Node:	2543	 CHANX (0,1,6) to (3,6)  Track: 23  Switch: 2
+Node:	2683	 CHANY (0,0,3) to (0,6)  Track: 17  Switch: 1
+Node:	711	  IPIN (0,0,3)  Pad: 6  Switch: 0
+Node:	695	  SINK (0,0,3)  Pad: 6  Switch: -1 Net_pin_index: 1
+
+
+Net 109 (y[114])
+
+Node:	1021	SOURCE (0,3,4)  Class: 2  Switch: 0
+Node:	1032	  OPIN (0,3,4)  Pin: 13   clb.O[1] Switch: 2
+Node:	2977	 CHANY (0,3,1) to (3,4)  Track: 33  Switch: 2
+Node:	2044	 CHANX (0,4,1) to (6,1)  Track: 10  Switch: 2
+Node:	3090	 CHANY (0,4,2)  Track: 8  Switch: 2
+Node:	2097	 CHANX (0,1,2) to (4,2)  Track: 17  Switch: 2
+Node:	2676	 CHANY (0,0,3) to (0,4)  Track: 0  Switch: 1
+Node:	710	  IPIN (0,0,3)  Pad: 4  Switch: 0
+Node:	694	  SINK (0,0,3)  Pad: 4  Switch: -1 Net_pin_index: 1
+
+
+Net 110 (y[113])
+
+Node:	1022	SOURCE (0,3,4)  Class: 3  Switch: 0
+Node:	1034	  OPIN (0,3,4)  Pin: 14   clb.O[2] Switch: 2
+Node:	2222	 CHANX (0,3,3) to (4,3)  Track: 0  Switch: 2
+Node:	3008	 CHANY (0,3,4) to (3,5)  Track: 0  Switch: 2
+Node:	2447	 CHANX (0,3,5)  Track: 5  Switch: 2
+Node:	2932	 CHANY (0,2,6)  Track: 4  Switch: 2
+Node:	2533	 CHANX (0,1,6) to (2,6)  Track: 13  Switch: 2
+Node:	2699	 CHANY (0,0,4) to (0,6)  Track: 25  Switch: 2
+Node:	2314	 CHANX (0,1,4) to (2,4)  Track: 14  Switch: 2
+Node:	2924	 CHANY (0,2,5) to (2,6)  Track: 18  Switch: 2
+Node:	2541	 CHANX (0,1,6) to (2,6)  Track: 21  Switch: 2
+Node:	2697	 CHANY (0,0,4) to (0,6)  Track: 17  Switch: 2
+Node:	2308	 CHANX (0,1,4)  Track: 8  Switch: 2
+Node:	2785	 CHANY (0,1,3) to (1,4)  Track: 7  Switch: 2
+Node:	2115	 CHANX (0,1,2)  Track: 35  Switch: 2
+Node:	2680	 CHANY (0,0,3)  Track: 8  Switch: 1
+Node:	709	  IPIN (0,0,3)  Pad: 2  Switch: 0
+Node:	693	  SINK (0,0,3)  Pad: 2  Switch: -1 Net_pin_index: 1
+
+
+Net 111 (y[80])
+
+Node:	1023	SOURCE (0,3,4)  Class: 4  Switch: 0
+Node:	1036	  OPIN (0,3,4)  Pin: 15   clb.O[3] Switch: 2
+Node:	2904	 CHANY (0,2,4) to (2,5)  Track: 4  Switch: 2
+Node:	2352	 CHANX (0,3,4) to (4,4)  Track: 4  Switch: 2
+Node:	3101	 CHANY (0,4,3) to (4,4)  Track: 3  Switch: 2
+Node:	2225	 CHANX (0,3,3) to (4,3)  Track: 3  Switch: 2
+Node:	2861	 CHANY (0,2,1) to (2,3)  Track: 23  Switch: 2
+Node:	1873	 CHANX (0,1,0) to (2,0)  Track: 13  Switch: 1
+Node:	56	  IPIN (0,2,0)  Pad: 0  Switch: 0
+Node:	40	  SINK (0,2,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 112 (y[119])
+
+Node:	1208	SOURCE (0,1,5)  Class: 1  Switch: 0
+Node:	1218	  OPIN (0,1,5)  Pin: 12   clb.O[0] Switch: 2
+Node:	2432	 CHANX (0,1,5)  Track: 26  Switch: 2
+Node:	2826	 CHANY (0,1,6)  Track: 4  Switch: 2
+Node:	2562	 CHANX (0,2,6) to (5,6)  Track: 10  Switch: 2
+Node:	3147	 CHANY (0,4,6)  Track: 9  Switch: 2
+Node:	2471	 CHANX (0,3,5) to (4,5)  Track: 29  Switch: 2
+Node:	3038	 CHANY (0,3,6)  Track: 4  Switch: 2
+Node:	2535	 CHANX (0,1,6) to (3,6)  Track: 15  Switch: 2
+Node:	2685	 CHANY (0,0,3) to (0,6)  Track: 25  Switch: 1
+Node:	715	  IPIN (0,0,3)  Pad: 14  Switch: 0
+Node:	699	  SINK (0,0,3)  Pad: 14  Switch: -1 Net_pin_index: 1
+
+
+Net 113 (y[118])
+
+Node:	1209	SOURCE (0,1,5)  Class: 2  Switch: 0
+Node:	1220	  OPIN (0,1,5)  Pin: 13   clb.O[1] Switch: 2
+Node:	2775	 CHANY (0,1,2) to (1,5)  Track: 17  Switch: 2
+Node:	2193	 CHANX (0,1,3)  Track: 7  Switch: 2
+Node:	2681	 CHANY (0,0,3)  Track: 9  Switch: 1
+Node:	714	  IPIN (0,0,3)  Pad: 12  Switch: 0
+Node:	698	  SINK (0,0,3)  Pad: 12  Switch: -1 Net_pin_index: 1
+
+
+Net 114 (y[117])
+
+Node:	1210	SOURCE (0,1,5)  Class: 3  Switch: 0
+Node:	1222	  OPIN (0,1,5)  Pin: 14   clb.O[2] Switch: 2
+Node:	2322	 CHANX (0,1,4) to (2,4)  Track: 22  Switch: 2
+Node:	2855	 CHANY (0,2,1) to (2,4)  Track: 17  Switch: 2
+Node:	2093	 CHANX (0,1,2) to (2,2)  Track: 13  Switch: 2
+Node:	2686	 CHANY (0,0,3) to (0,6)  Track: 26  Switch: 1
+Node:	713	  IPIN (0,0,3)  Pad: 10  Switch: 0
+Node:	697	  SINK (0,0,3)  Pad: 10  Switch: -1 Net_pin_index: 1
+
+
+Net 115 (y[84])
+
+Node:	1211	SOURCE (0,1,5)  Class: 4  Switch: 0
+Node:	1224	  OPIN (0,1,5)  Pin: 15   clb.O[3] Switch: 2
+Node:	2691	 CHANY (0,0,4) to (0,5)  Track: 3  Switch: 2
+Node:	2300	 CHANX (0,1,4) to (2,4)  Track: 0  Switch: 2
+Node:	2783	 CHANY (0,1,3) to (1,4)  Track: 3  Switch: 2
+Node:	2118	 CHANX (0,2,2) to (3,2)  Track: 4  Switch: 2
+Node:	2845	 CHANY (0,2,1) to (2,2)  Track: 7  Switch: 2
+Node:	1881	 CHANX (0,1,0) to (2,0)  Track: 21  Switch: 1
+Node:	60	  IPIN (0,2,0)  Pad: 8  Switch: 0
+Node:	44	  SINK (0,2,0)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 116 (y[108])
+
+Node:	989	SOURCE (0,1,4)  Class: 1  Switch: 0
+Node:	999	  OPIN (0,1,4)  Pin: 12   clb.O[0] Switch: 2
+Node:	2304	 CHANX (0,1,4) to (2,4)  Track: 4  Switch: 2
+Node:	2812	 CHANY (0,1,5) to (1,6)  Track: 4  Switch: 2
+Node:	2409	 CHANX (0,1,5)  Track: 3  Switch: 2
+Node:	2671	 CHANY (0,0,2) to (0,5)  Track: 25  Switch: 1
+Node:	493	  IPIN (0,0,2)  Pad: 8  Switch: 0
+Node:	477	  SINK (0,0,2)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 117 (y[112])
+
+Node:	990	SOURCE (0,1,4)  Class: 2  Switch: 0
+Node:	1001	  OPIN (0,1,4)  Pin: 13   clb.O[1] Switch: 2
+Node:	2802	 CHANY (0,1,4) to (1,6)  Track: 10  Switch: 2
+Node:	2309	 CHANX (0,1,4)  Track: 9  Switch: 2
+Node:	2679	 CHANY (0,0,3) to (0,4)  Track: 7  Switch: 1
+Node:	708	  IPIN (0,0,3)  Pad: 0  Switch: 0
+Node:	692	  SINK (0,0,3)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 118 (y[116])
+
+Node:	991	SOURCE (0,1,4)  Class: 3  Switch: 0
+Node:	1003	  OPIN (0,1,4)  Pin: 14   clb.O[2] Switch: 2
+Node:	2209	 CHANX (0,1,3)  Track: 23  Switch: 2
+Node:	2665	 CHANY (0,0,2) to (0,3)  Track: 7  Switch: 1
+Node:	712	  IPIN (0,0,3)  Pad: 8  Switch: 0
+Node:	696	  SINK (0,0,3)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 119 (y[88])
+
+Node:	992	SOURCE (0,1,4)  Class: 4  Switch: 0
+Node:	1005	  OPIN (0,1,4)  Pin: 15   clb.O[3] Switch: 2
+Node:	2694	 CHANY (0,0,4)  Track: 8  Switch: 2
+Node:	2328	 CHANX (0,1,4) to (3,4)  Track: 28  Switch: 2
+Node:	2801	 CHANY (0,1,4)  Track: 9  Switch: 2
+Node:	2219	 CHANX (0,1,3)  Track: 33  Switch: 2
+Node:	2641	 CHANY (0,0,1) to (0,3)  Track: 15  Switch: 2
+Node:	1876	 CHANX (0,1,0)  Track: 16  Switch: 1
+Node:	24	  IPIN (0,1,0)  Pad: 0  Switch: 0
+Node:	8	  SINK (0,1,0)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 120 (y[96])
+
+Node:	224	SOURCE (0,1,1)  Class: 1  Switch: 0
+Node:	234	  OPIN (0,1,1)  Pin: 12   clb.O[0] Switch: 2
+Node:	1981	 CHANX (0,1,1)  Track: 15  Switch: 2
+Node:	2653	 CHANY (0,0,1)  Track: 27  Switch: 1
+Node:	216	  IPIN (0,0,1)  Pad: 0  Switch: 0
+Node:	200	  SINK (0,0,1)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 121 (y[100])
+
+Node:	225	SOURCE (0,1,1)  Class: 2  Switch: 0
+Node:	236	  OPIN (0,1,1)  Pin: 13   clb.O[1] Switch: 2
+Node:	2742	 CHANY (0,1,1) to (1,4)  Track: 10  Switch: 2
+Node:	2091	 CHANX (0,1,2)  Track: 11  Switch: 2
+Node:	2629	 CHANY (0,0,1) to (0,2)  Track: 3  Switch: 2
+Node:	1864	 CHANX (0,1,0) to (2,0)  Track: 4  Switch: 2
+Node:	2734	 CHANY (0,1,1)  Track: 2  Switch: 2
+Node:	1969	 CHANX (0,1,1)  Track: 3  Switch: 2
+Node:	2645	 CHANY (0,0,1)  Track: 19  Switch: 1
+Node:	220	  IPIN (0,0,1)  Pad: 8  Switch: 0
+Node:	204	  SINK (0,0,1)  Pad: 8  Switch: -1 Net_pin_index: 1
+
+
+Net 122 (y[104])
+
+Node:	226	SOURCE (0,1,1)  Class: 3  Switch: 0
+Node:	238	  OPIN (0,1,1)  Pin: 14   clb.O[2] Switch: 2
+Node:	1882	 CHANX (0,1,0) to (2,0)  Track: 22  Switch: 2
+Node:	2746	 CHANY (0,1,1) to (1,2)  Track: 14  Switch: 2
+Node:	1975	 CHANX (0,1,1)  Track: 9  Switch: 2
+Node:	2668	 CHANY (0,0,2) to (0,5)  Track: 10  Switch: 1
+Node:	489	  IPIN (0,0,2)  Pad: 0  Switch: 0
+Node:	473	  SINK (0,0,2)  Pad: 0  Switch: -1 Net_pin_index: 1
+
+
+Net 123 (y[92])
+
+Node:	227	SOURCE (0,1,1)  Class: 4  Switch: 0
+Node:	240	  OPIN (0,1,1)  Pin: 15   clb.O[3] Switch: 2
+Node:	2652	 CHANY (0,0,1) to (0,4)  Track: 26  Switch: 2
+Node:	2098	 CHANX (0,1,2) to (4,2)  Track: 18  Switch: 2
+Node:	2900	 CHANY (0,2,3)  Track: 34  Switch: 2
+Node:	2242	 CHANX (0,3,3) to (5,3)  Track: 20  Switch: 2
+Node:	3114	 CHANY (0,4,4) to (4,5)  Track: 0  Switch: 2
+Node:	2449	 CHANX (0,3,5) to (4,5)  Track: 7  Switch: 2
+Node:	3011	 CHANY (0,3,4) to (3,5)  Track: 7  Switch: 2
+Node:	2257	 CHANX (0,3,3)  Track: 35  Switch: 2
+Node:	2893	 CHANY (0,2,3)  Track: 9  Switch: 2
+Node:	2109	 CHANX (0,1,2) to (2,2)  Track: 29  Switch: 2
+Node:	2739	 CHANY (0,1,1) to (1,2)  Track: 7  Switch: 2
+Node:	1879	 CHANX (0,1,0)  Track: 19  Switch: 1
+Node:	28	  IPIN (0,1,0)  Pad: 8  Switch: 0
+Node:	12	  SINK (0,1,0)  Pad: 8  Switch: -1 Net_pin_index: 1

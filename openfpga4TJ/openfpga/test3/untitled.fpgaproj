@@ -1,0 +1,9 @@
+{
+    "designFiles": [
+        "E:/guok/openfpga/test3/mem256.v"
+    ],
+    "name": "untitled",
+    "path": "E:/guok/openfpga/test3",
+    "targetDevice": "",
+    "topModule": "mem256"
+}

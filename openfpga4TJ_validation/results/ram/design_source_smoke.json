@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "scope": "Delivered design.v + logical native primitive wrapper + unchanged dpram128.v; full expected.csv, no fabricated initialization, external output checks only; not a replacement for full-fabric bitstream proof.",
+  "cases": [
+    {
+      "case_id": "ram_001",
+      "pass": true,
+      "stimulus_rows": 6480,
+      "gpio_checks": 153576,
+      "design_sha256": "88366fd2a11f73d778cb14b3795d953ebae68a8bd49cd20fd77b8c2e1b30f63b",
+      "expected_sha256": "db2ff7f2a7f1da507e2bb247623ad965f9171d4b555e03e0bc3a73da5ab19ac7"
+    },
+    {
+      "case_id": "ram_002",
+      "pass": true,
+      "stimulus_rows": 6480,
+      "gpio_checks": 153576,
+      "design_sha256": "88366fd2a11f73d778cb14b3795d953ebae68a8bd49cd20fd77b8c2e1b30f63b",
+      "expected_sha256": "2b0a91b3ce487346258370533b1bc870ae3db30846b2c19790f91b7a1f61989d"
+    },
+    {
+      "case_id": "ram_003",
+      "pass": true,
+      "stimulus_rows": 6480,
+      "gpio_checks": 153576,
+      "design_sha256": "88366fd2a11f73d778cb14b3795d953ebae68a8bd49cd20fd77b8c2e1b30f63b",
+      "expected_sha256": "89deb15c1dc4c4099a54a7725ba17f0e2cfd3dd045ef9c3930979b8ae43e70af"
+    },
+    {
+      "case_id": "ram_004",
+      "pass": true,
+      "stimulus_rows": 6480,
+      "gpio_checks": 153576,
+      "design_sha256": "88366fd2a11f73d778cb14b3795d953ebae68a8bd49cd20fd77b8c2e1b30f63b",
+      "expected_sha256": "8c6dbd41110c495fbda61392977e8b993d8eb8dec0820a9588de2027a1d46dda"
+    }
+  ]
+}

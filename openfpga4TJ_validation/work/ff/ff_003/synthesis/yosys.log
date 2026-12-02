@@ -1,0 +1,57 @@
+command: ["/mnt/d/openFPGA/openfpga4TJ/openfpga/io_constraint_tool_win/tools/bin/yosys", "-s", "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_003/synthesis.ys"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ff/ff_003/synthesis
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2024  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.43+22 (git sha1 28ebefda4, g++ 9.4.0-1ubuntu1~20.04.2 -fPIC -Os)
+
+-- Executing script file `/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_003/synthesis.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_003/design.v
+Parsing Verilog input from `/mnt/d/openFPGA/openfpga4TJ_validation/vectors/ff/ff_003/design.v' to AST representation.
+Generating RTLIL representation for module `\ff_test'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \ff_test
+
+2.2. Analyzing design hierarchy..
+Top module:  \ff_test
+Removed 0 unused modules.
+
+3. Executing CHECK pass (checking for obvious problems).
+Checking module ff_test...
+Found and reported 0 problems.
+
+4. Printing statistics.
+
+=== ff_test ===
+
+   Number of wires:                  6
+   Number of wire bits:            484
+   Number of public wires:           6
+   Number of public wire bits:     484
+   Number of ports:                  4
+   Number of port bits:              4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                480
+     $_DFF_P_                      240
+     $lut                          240
+
+5. Executing BLIF backend.
+
+6. Executing JSON backend.
+
+End of script. Logfile hash: 1941a89175, CPU: user 0.07s system 0.02s, MEM: 17.62 MB peak
+Yosys 0.43+22 (git sha1 28ebefda4, g++ 9.4.0-1ubuntu1~20.04.2 -fPIC -Os)
+Time spent: 78% 2x read_verilog (0 sec), 11% 2x write_json (0 sec), ...
+
+returncode: 0
+elapsed_seconds: 0.225699

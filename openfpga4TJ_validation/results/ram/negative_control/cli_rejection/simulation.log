@@ -1,0 +1,8 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/work/ram/negative_workspace/results/ram/ram_001/rejected_output_loss/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/ram/negative_workspace/vectors/ram/ram_001", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/work/ram/negative_workspace/results/ram/ram_001/rejected_output_loss", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=10", "+STIMULUS_ROWS=6480", "+DATA_SETUP_NS=10", "+GPIO_CHECKS=153576", "+MEMORY_CHECKS=2473536"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/ram/negative_workspace/work/ram/ram_001/simulation
+FPGA_CONFIG_DONE rows=18784
+FATAL: /mnt/d/openFPGA/openfpga4TJ_validation/work/ram/negative_workspace/vectors/ram/ram_001/tb.v:322: RAM_FAIL case=ram_001 mismatched_rows=6399
+       Time: 411465000 Scope: tb
+
+returncode: 0
+elapsed_seconds: 141.295791

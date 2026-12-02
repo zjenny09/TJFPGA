@@ -1,0 +1,83 @@
+# Yosys synthesis script for alu8_mem256_top
+# BRAM flow without alumacc - for pure LUT architectures with BRAM support
+
+#########################
+# Parse input files
+#########################
+read_verilog -nolatches ./benchmark/alu8_mem256_top.v ./benchmark/alu8.v ./benchmark/mem256.v
+read_verilog -lib -specify /home/ubuntu/Desktop/OpenFPGA/openfpga_flow/openfpga_yosys_techlib/k4n4_mem64_cell_sim.v
+
+#########################
+# Prepare for synthesis
+#########################
+hierarchy -check -top alu8_mem256_top
+proc
+flatten
+tribuf -logic
+opt_expr
+opt_clean
+deminout
+opt -nodffe -nosdff
+
+opt_expr
+opt_clean
+check
+opt -nodffe -nosdff
+wreduce -keepdc
+peepopt
+pmuxtree
+opt_clean
+
+#########################
+# Run coarse synthesis
+# NOTE: NO alumacc here - let arithmetic map to LUTs naturally
+#########################
+share
+opt -nodffe -nosdff
+fsm
+opt -fast #-nodffe -nosdff
+memory -nomap
+opt_clean
+
+#########################
+# Map logics to BRAMs
+#########################
+memory_bram -rules /home/ubuntu/Desktop/OpenFPGA/openfpga_flow/openfpga_yosys_techlib/k4n4_mem64_bram.txt
+techmap -map /home/ubuntu/Desktop/OpenFPGA/openfpga_flow/openfpga_yosys_techlib/k4n4_mem64_bram_map.v
+opt -fast -mux_undef -undriven -fine -nodffe -nosdff
+memory_map
+opt -undriven -fine -nodffe -nosdff
+
+#########################
+# Map flip-flops
+#########################
+# simplemap converts $dffe to $_DFFE_PP_, $dff to $_DFF_P_/.latch
+simplemap
+# techmap replaces $_DFFE_PP_ with $_DFF_P_ + mux logic
+techmap -map /home/ubuntu/Desktop/OpenFPGA/openfpga_flow/openfpga_yosys_techlib/k4n4_dff_map.v
+opt_expr -mux_undef
+opt_merge
+opt_dff -nodffe -nosdff
+opt_clean
+opt -nodffe -nosdff
+
+#########################
+# Map LUTs
+#########################
+# Decompose remaining tech cells ($add, $sub, $mux, etc.) to basic logic
+techmap
+opt -fast -nodffe -nosdff
+# Map to LUTs
+abc -lut 4
+
+#########################
+# Check and show statistics
+#########################
+hierarchy -check
+stat
+
+#########################
+# Output netlists
+#########################
+opt_clean -purge
+write_blif alu8_mem256_top_yosys_out.blif

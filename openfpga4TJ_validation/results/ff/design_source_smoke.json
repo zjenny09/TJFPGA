@@ -1,0 +1,44 @@
+{
+  "pass": true,
+  "scope": "Ordinary source FF clock/data chain; starts unknown and is flushed with 240 real clocks. Dedicated global SET/RST are tested only in the complete fixed-fabric testbench.",
+  "cases": [
+    {
+      "case_id": "ff_001",
+      "pass": true,
+      "source_sha256": "682b92115c6b7ccc449e5c5034147211fdc865029da47f3a39fec2487f734e1d",
+      "flush_clocks": 240,
+      "capture_checks": 512,
+      "hold_high_checks": 512,
+      "falling_hold_checks": 512
+    },
+    {
+      "case_id": "ff_002",
+      "pass": true,
+      "source_sha256": "484181fcba1261acc4a9af883b1f134b32bb8e9587df6e9a7cd9348d8b867717",
+      "flush_clocks": 240,
+      "capture_checks": 512,
+      "hold_high_checks": 512,
+      "falling_hold_checks": 512
+    },
+    {
+      "case_id": "ff_003",
+      "pass": true,
+      "source_sha256": "eb1cbc08a7f6c18748d9abea9e897fbde14b3d2ee1383b65a7cb3b9a0adaf20d",
+      "flush_clocks": 240,
+      "capture_checks": 512,
+      "hold_high_checks": 512,
+      "falling_hold_checks": 512
+    },
+    {
+      "case_id": "ff_004",
+      "pass": true,
+      "source_sha256": "2b74e781b5db8b9203430de675cfd3084f104c58aaf0835cb10d2498575f6693",
+      "flush_clocks": 240,
+      "capture_checks": 512,
+      "hold_high_checks": 512,
+      "falling_hold_checks": 512
+    }
+  ],
+  "ff_primitive_sha256": "63997f6b110559f9a6f608eae38b7e33f6fbd45948354f7709441a7fb2540b6d",
+  "lut_primitive_sha256": "e544e0912fa36278ac3d1b0e5910debc079a1f5010e1c552368641d2c9da5c91"
+}

@@ -1,0 +1,1318 @@
+<?xml version="1.0"?>
+<block name="mem256.net" instance="FPGA_packed_netlist[0]" architecture_id="SHA256:f0783e9670527055bfc896f82eea0ab33a130df834a6514fbc300b3c91544d47" atom_netlist_id="SHA256:4f8b8671c5fbef5fb99aedc98097bd4d0e476213a1958a6bf98b54c8596186ec">
+	<inputs>waddr[0] waddr[1] waddr[2] waddr[3] waddr[4] raddr[0] raddr[1] raddr[2] raddr[3] raddr[4] d_in[0] d_in[1] d_in[2] d_in[3] d_in[4] d_in[5] d_in[6] d_in[7] wen ren clk</inputs>
+	<outputs>out:d_out[0] out:d_out[1] out:d_out[2] out:d_out[3] out:d_out[4] out:d_out[5] out:d_out[6] out:d_out[7]</outputs>
+	<clocks>clk</clocks>
+	<block name="$abc$159$auto$memory_bram.cc:964:replace_memory$45[0]" instance="memory[0]" mode="mem_16x8_dp">
+		<inputs>
+			<port name="waddr">waddr[0] waddr[1] waddr[2] waddr[3]</port>
+			<port name="raddr">raddr[0] raddr[1] raddr[2] raddr[3]</port>
+			<port name="d_in">d_in[0] d_in[1] d_in[2] d_in[3] d_in[4] d_in[5] d_in[6] d_in[7]</port>
+			<port name="wen">$abc$159$auto$rtlil.cc:2603:Mux$42</port>
+			<port name="ren">$abc$159$auto$rtlil.cc:2515:And$49</port>
+		</inputs>
+		<outputs>
+			<port name="d_out">mem_16x8_dp[0].d_out[0]-&gt;dataout mem_16x8_dp[0].d_out[1]-&gt;dataout mem_16x8_dp[0].d_out[2]-&gt;dataout mem_16x8_dp[0].d_out[3]-&gt;dataout mem_16x8_dp[0].d_out[4]-&gt;dataout mem_16x8_dp[0].d_out[5]-&gt;dataout mem_16x8_dp[0].d_out[6]-&gt;dataout mem_16x8_dp[0].d_out[7]-&gt;dataout</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="$abc$159$auto$memory_bram.cc:964:replace_memory$45[0]" instance="mem_16x8_dp[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="waddr">memory.waddr[0]-&gt;waddress memory.waddr[1]-&gt;waddress memory.waddr[2]-&gt;waddress memory.waddr[3]-&gt;waddress</port>
+				<port name="raddr">memory.raddr[0]-&gt;raddress memory.raddr[1]-&gt;raddress memory.raddr[2]-&gt;raddress memory.raddr[3]-&gt;raddress</port>
+				<port name="d_in">memory.d_in[0]-&gt;data_input memory.d_in[1]-&gt;data_input memory.d_in[2]-&gt;data_input memory.d_in[3]-&gt;data_input memory.d_in[4]-&gt;data_input memory.d_in[5]-&gt;data_input memory.d_in[6]-&gt;data_input memory.d_in[7]-&gt;data_input</port>
+				<port name="wen">memory.wen[0]-&gt;writeen</port>
+				<port name="ren">memory.ren[0]-&gt;readen</port>
+			</inputs>
+			<outputs>
+				<port name="d_out">$abc$159$auto$memory_bram.cc:964:replace_memory$45[0] $abc$159$auto$memory_bram.cc:964:replace_memory$45[1] $abc$159$auto$memory_bram.cc:964:replace_memory$45[2] $abc$159$auto$memory_bram.cc:964:replace_memory$45[3] $abc$159$auto$memory_bram.cc:964:replace_memory$45[4] $abc$159$auto$memory_bram.cc:964:replace_memory$45[5] $abc$159$auto$memory_bram.cc:964:replace_memory$45[6] $abc$159$auto$memory_bram.cc:964:replace_memory$45[7]</port>
+			</outputs>
+			<clocks>
+				<port name="clk">memory.clk[0]-&gt;clk</port>
+			</clocks>
+		</block>
+	</block>
+	<block name="$abc$159$auto$memory_bram.cc:964:replace_memory$56[0]" instance="memory[1]" mode="mem_16x8_dp">
+		<inputs>
+			<port name="waddr">waddr[0] waddr[1] waddr[2] waddr[3]</port>
+			<port name="raddr">raddr[0] raddr[1] raddr[2] raddr[3]</port>
+			<port name="d_in">d_in[0] d_in[1] d_in[2] d_in[3] d_in[4] d_in[5] d_in[6] d_in[7]</port>
+			<port name="wen">$abc$159$auto$rtlil.cc:2603:Mux$53</port>
+			<port name="ren">$abc$159$auto$rtlil.cc:2515:And$60</port>
+		</inputs>
+		<outputs>
+			<port name="d_out">mem_16x8_dp[0].d_out[0]-&gt;dataout mem_16x8_dp[0].d_out[1]-&gt;dataout mem_16x8_dp[0].d_out[2]-&gt;dataout mem_16x8_dp[0].d_out[3]-&gt;dataout mem_16x8_dp[0].d_out[4]-&gt;dataout mem_16x8_dp[0].d_out[5]-&gt;dataout mem_16x8_dp[0].d_out[6]-&gt;dataout mem_16x8_dp[0].d_out[7]-&gt;dataout</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="$abc$159$auto$memory_bram.cc:964:replace_memory$56[0]" instance="mem_16x8_dp[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="waddr">memory.waddr[0]-&gt;waddress memory.waddr[1]-&gt;waddress memory.waddr[2]-&gt;waddress memory.waddr[3]-&gt;waddress</port>
+				<port name="raddr">memory.raddr[0]-&gt;raddress memory.raddr[1]-&gt;raddress memory.raddr[2]-&gt;raddress memory.raddr[3]-&gt;raddress</port>
+				<port name="d_in">memory.d_in[0]-&gt;data_input memory.d_in[1]-&gt;data_input memory.d_in[2]-&gt;data_input memory.d_in[3]-&gt;data_input memory.d_in[4]-&gt;data_input memory.d_in[5]-&gt;data_input memory.d_in[6]-&gt;data_input memory.d_in[7]-&gt;data_input</port>
+				<port name="wen">memory.wen[0]-&gt;writeen</port>
+				<port name="ren">memory.ren[0]-&gt;readen</port>
+			</inputs>
+			<outputs>
+				<port name="d_out">$abc$159$auto$memory_bram.cc:964:replace_memory$56[0] $abc$159$auto$memory_bram.cc:964:replace_memory$56[1] $abc$159$auto$memory_bram.cc:964:replace_memory$56[2] $abc$159$auto$memory_bram.cc:964:replace_memory$56[3] $abc$159$auto$memory_bram.cc:964:replace_memory$56[4] $abc$159$auto$memory_bram.cc:964:replace_memory$56[5] $abc$159$auto$memory_bram.cc:964:replace_memory$56[6] $abc$159$auto$memory_bram.cc:964:replace_memory$56[7]</port>
+			</outputs>
+			<clocks>
+				<port name="clk">memory.clk[0]-&gt;clk</port>
+			</clocks>
+		</block>
+	</block>
+	<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="clb[2]" mode="default">
+		<inputs>
+			<port name="I">raddr[4] $abc$159$auto$memory_bram.cc:964:replace_memory$56[7] $abc$159$auto$memory_bram.cc:964:replace_memory$56[6] $abc$159$auto$memory_bram.cc:964:replace_memory$56[5] ren $abc$159$auto$memory_bram.cc:964:replace_memory$45[7] $abc$159$auto$memory_bram.cc:964:replace_memory$45[6] $abc$159$auto$memory_bram.cc:964:replace_memory$45[5] open open open open</port>
+		</inputs>
+		<outputs>
+			<port name="O">open open open fle[3].out[0]-&gt;clbouts1 fle[0].out[1]-&gt;clbouts2 fle[1].out[1]-&gt;clbouts2 fle[2].out[1]-&gt;clbouts2 fle[3].out[1]-&gt;clbouts2</port>
+		</outputs>
+		<clocks>
+			<port name="clk">clk</port>
+		</clocks>
+		<block name="d_out[5]" instance="fle[0]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[7]-&gt;crossbar fle[3].out[1]-&gt;crossbar clb.I[3]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[5]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[5]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[5]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[5]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">1 0 2</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[5]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[6]" instance="fle[1]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[6]-&gt;crossbar clb.I[2]-&gt;crossbar fle[3].out[1]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[6]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[6]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[6]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[6]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">1 2 0</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[6]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[7]" instance="fle[2]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[5]-&gt;crossbar fle[3].out[1]-&gt;crossbar clb.I[1]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[7]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[7]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[7]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[7]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">1 0 2</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[7]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="fle[3]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[0]-&gt;crossbar clb.I[4]-&gt;crossbar fle[3].out[1]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">lut3inter[0].out[0]-&gt;direct2 lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">clb.clk[0]-&gt;clks</port>
+			</clocks>
+			<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">ble3[0].out[0]-&gt;direct3 ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">fle.clk[0]-&gt;direct3</port>
+				</clocks>
+				<block name="$abc$159$auto$rtlil.cc:2515:And$60" instance="ble3[0]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct1 lut3inter.in[1]-&gt;direct1 open</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="$abc$159$auto$rtlil.cc:2515:And$60" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 open</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="$abc$159$auto$rtlil.cc:2515:And$60" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 open</port>
+								<port_rotation_map name="in">0 1 open</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">$abc$159$auto$rtlil.cc:2515:And$60</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+				<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">ff[0].Q[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">lut3inter.clk[0]-&gt;complete1</port>
+					</clocks>
+					<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">2 0 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">$abc$159$techmap$techmap80$auto$ff.cc:266:slice$67.$ternary$E:/guok/openfpga/io_constraint_tool_win/tools/techlib/k4n4_dff_map.v:23$79_Y</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="$abc$159$auto$memory_bram.cc:969:replace_memory$46" instance="ff[0]">
+						<attributes />
+						<parameters />
+						<inputs>
+							<port name="D">lut3[0].out[0]-&gt;direct2</port>
+						</inputs>
+						<outputs>
+							<port name="Q">$abc$159$auto$memory_bram.cc:969:replace_memory$46</port>
+						</outputs>
+						<clocks>
+							<port name="clk">ble3.clk[0]-&gt;direct3</port>
+						</clocks>
+					</block>
+				</block>
+			</block>
+		</block>
+	</block>
+	<block name="d_out[0]" instance="clb[3]" mode="default">
+		<inputs>
+			<port name="I">open $abc$159$auto$memory_bram.cc:964:replace_memory$45[4] $abc$159$auto$memory_bram.cc:964:replace_memory$45[3] $abc$159$auto$memory_bram.cc:964:replace_memory$45[2] $abc$159$auto$memory_bram.cc:964:replace_memory$56[2] $abc$159$auto$memory_bram.cc:969:replace_memory$46 $abc$159$auto$memory_bram.cc:964:replace_memory$45[0] $abc$159$auto$memory_bram.cc:964:replace_memory$56[0] $abc$159$auto$memory_bram.cc:964:replace_memory$56[4] $abc$159$auto$memory_bram.cc:964:replace_memory$56[3] open open</port>
+		</inputs>
+		<outputs>
+			<port name="O">open open open open fle[0].out[1]-&gt;clbouts2 fle[1].out[1]-&gt;clbouts2 fle[2].out[1]-&gt;clbouts2 fle[3].out[1]-&gt;clbouts2</port>
+		</outputs>
+		<clocks>
+			<port name="clk">open</port>
+		</clocks>
+		<block name="d_out[2]" instance="fle[0]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[4]-&gt;crossbar clb.I[5]-&gt;crossbar clb.I[3]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[2]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[2]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[2]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[2]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">2 0 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[2]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[4]" instance="fle[1]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[5]-&gt;crossbar clb.I[8]-&gt;crossbar clb.I[1]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[4]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[4]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[4]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[4]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">0 2 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[4]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[3]" instance="fle[2]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[5]-&gt;crossbar clb.I[9]-&gt;crossbar clb.I[2]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[3]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[3]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[3]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[3]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">0 2 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[3]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[0]" instance="fle[3]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[6]-&gt;crossbar clb.I[5]-&gt;crossbar clb.I[7]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[0]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[0]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[0]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[0]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">1 0 2</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[0]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+	</block>
+	<block name="d_out[1]" instance="clb[4]" mode="default">
+		<inputs>
+			<port name="I">$abc$159$auto$memory_bram.cc:964:replace_memory$45[1] ren wen waddr[4] $abc$159$auto$memory_bram.cc:969:replace_memory$46 $abc$159$auto$memory_bram.cc:964:replace_memory$56[1] raddr[4] open open open open open</port>
+		</inputs>
+		<outputs>
+			<port name="O">fle[0].out[0]-&gt;clbouts1 open open open fle[0].out[1]-&gt;clbouts2 fle[1].out[1]-&gt;clbouts2 open fle[3].out[1]-&gt;clbouts2</port>
+		</outputs>
+		<clocks>
+			<port name="clk">open</port>
+		</clocks>
+		<block name="$abc$159$auto$rtlil.cc:2603:Mux$42" instance="fle[0]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[2]-&gt;crossbar open clb.I[3]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">lut3inter[0].out[0]-&gt;direct2 lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="$abc$159$auto$rtlil.cc:2603:Mux$42" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 open fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">ble3[0].out[0]-&gt;direct3 ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="$abc$159$auto$rtlil.cc:2603:Mux$53" instance="ble3[0]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct1 open lut3inter.in[2]-&gt;direct1</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="$abc$159$auto$rtlil.cc:2603:Mux$53" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 open ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="$abc$159$auto$rtlil.cc:2603:Mux$53" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 open lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">1 open 0</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">$abc$159$auto$rtlil.cc:2603:Mux$53</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+				<block name="$abc$159$auto$rtlil.cc:2603:Mux$42" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 open lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="$abc$159$auto$rtlil.cc:2603:Mux$42" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 open ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="$abc$159$auto$rtlil.cc:2603:Mux$42" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 open lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">0 open 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">$abc$159$auto$rtlil.cc:2603:Mux$42</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="d_out[1]" instance="fle[1]" mode="n2_lut3">
+			<inputs>
+				<port name="in">clb.I[5]-&gt;crossbar clb.I[0]-&gt;crossbar clb.I[4]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="d_out[1]" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">fle.in[0]-&gt;direct1 fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="d_out[1]" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">lut3inter.in[0]-&gt;direct2 lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="d_out[1]" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">ble3.in[0]-&gt;direct1 ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="d_out[1]" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">lut3.in[0]-&gt;direct:lut3 lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">2 1 0</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">d_out[1]</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+		<block name="open" instance="fle[2]" />
+		<block name="$abc$159$auto$rtlil.cc:2515:And$49" instance="fle[3]" mode="n2_lut3">
+			<inputs>
+				<port name="in">open clb.I[1]-&gt;crossbar clb.I[6]-&gt;crossbar open</port>
+			</inputs>
+			<outputs>
+				<port name="out">open lut3inter[0].out[1]-&gt;direct2</port>
+			</outputs>
+			<clocks>
+				<port name="clk">open</port>
+			</clocks>
+			<block name="$abc$159$auto$rtlil.cc:2515:And$49" instance="lut3inter[0]" mode="default">
+				<inputs>
+					<port name="in">open fle.in[1]-&gt;direct1 fle.in[2]-&gt;direct1</port>
+				</inputs>
+				<outputs>
+					<port name="out">open ble3[1].out[0]-&gt;direct3</port>
+				</outputs>
+				<clocks>
+					<port name="clk">open</port>
+				</clocks>
+				<block name="open" instance="ble3[0]" />
+				<block name="$abc$159$auto$rtlil.cc:2515:And$49" instance="ble3[1]" mode="default">
+					<inputs>
+						<port name="in">open lut3inter.in[1]-&gt;direct2 lut3inter.in[2]-&gt;direct2</port>
+					</inputs>
+					<outputs>
+						<port name="out">lut3[0].out[0]-&gt;mux1</port>
+					</outputs>
+					<clocks>
+						<port name="clk">open</port>
+					</clocks>
+					<block name="$abc$159$auto$rtlil.cc:2515:And$49" instance="lut3[0]" mode="lut3">
+						<inputs>
+							<port name="in">open ble3.in[1]-&gt;direct1 ble3.in[2]-&gt;direct1</port>
+						</inputs>
+						<outputs>
+							<port name="out">lut[0].out[0]-&gt;direct:lut3</port>
+						</outputs>
+						<clocks />
+						<block name="$abc$159$auto$rtlil.cc:2515:And$49" instance="lut[0]">
+							<attributes />
+							<parameters />
+							<inputs>
+								<port name="in">open lut3.in[1]-&gt;direct:lut3 lut3.in[2]-&gt;direct:lut3</port>
+								<port_rotation_map name="in">open 0 1</port_rotation_map>
+							</inputs>
+							<outputs>
+								<port name="out">$abc$159$auto$rtlil.cc:2515:And$49</port>
+							</outputs>
+							<clocks />
+						</block>
+					</block>
+					<block name="open" instance="ff[0]" />
+				</block>
+			</block>
+		</block>
+	</block>
+	<block name="out:d_out[0]" instance="io[5]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[0]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[0]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[1]" instance="io[6]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[1]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[1]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[2]" instance="io[7]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[2]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[2]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[3]" instance="io[8]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[3]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[3]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[4]" instance="io[9]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[4]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[4]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[5]" instance="io[10]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[5]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[5]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[6]" instance="io[11]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[6]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[6]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="out:d_out[7]" instance="io[12]" mode="outpad">
+		<inputs>
+			<port name="outpad">d_out[7]</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:d_out[7]" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[0]" instance="io[13]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[1]" instance="io[14]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[2]" instance="io[15]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[3]" instance="io[16]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="waddr[4]" instance="io[17]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="waddr[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">waddr[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[0]" instance="io[18]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[1]" instance="io[19]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[2]" instance="io[20]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[3]" instance="io[21]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="raddr[4]" instance="io[22]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="raddr[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">raddr[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[0]" instance="io[23]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[0]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[0]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[1]" instance="io[24]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[1]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[1]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[2]" instance="io[25]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[2]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[2]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[3]" instance="io[26]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[3]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[3]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[4]" instance="io[27]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[4]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[4]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[5]" instance="io[28]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[5]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[5]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[6]" instance="io[29]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[6]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[6]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="d_in[7]" instance="io[30]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="d_in[7]" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">d_in[7]</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="wen" instance="io[31]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="wen" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">wen</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="ren" instance="io[32]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="ren" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">ren</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+	<block name="clk" instance="io[33]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="clk" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">clk</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+</block>

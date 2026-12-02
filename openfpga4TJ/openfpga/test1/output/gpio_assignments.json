@@ -1,0 +1,23 @@
+{
+    "assignments": [
+        {
+            "edge": "TOP",
+            "gpioIndex": 0,
+            "signal": "a",
+            "subblock": 0,
+            "x": 1,
+            "y": 7
+        },
+        {
+            "edge": "RIGHT",
+            "gpioIndex": 48,
+            "signal": "b",
+            "subblock": 0,
+            "x": 7,
+            "y": 1
+        }
+    ],
+    "timestamp": "2026-04-28T09:25:23",
+    "topModule": "top",
+    "version": "1.0"
+}

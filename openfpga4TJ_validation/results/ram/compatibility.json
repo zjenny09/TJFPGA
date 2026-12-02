@@ -1,0 +1,33 @@
+{
+  "pass": true,
+  "scope": "One real newly executed case per previous family, not a rerun of all20cases",
+  "cases": [
+    {
+      "case_id": "lut4_001",
+      "pass": true,
+      "rows": 16,
+      "checks": 1920,
+      "mismatch_bits": 0,
+      "integrity_pass": true,
+      "result": "results/lut4/lut4_001/ram_compatibility/result.json"
+    },
+    {
+      "case_id": "lut3_001",
+      "pass": true,
+      "rows": 8,
+      "checks": 960,
+      "mismatch_bits": 0,
+      "integrity_pass": true,
+      "result": "results/lut3/lut3_001/ram_compatibility/result.json"
+    },
+    {
+      "case_id": "ff_001",
+      "pass": true,
+      "rows": 6421,
+      "checks": 1547461,
+      "mismatch_bits": 0,
+      "integrity_pass": true,
+      "result": "results/ff/ff_001/ram_compatibility/result.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "source_characters": 49380,
+  "chapters": 16,
+  "appendices": 5,
+  "pdf_pages": 42,
+  "tables": 40,
+  "source_sha256": "ed00ea4b5b16a46acd7a1c62684f4aaceddd137c2ee59cc63948b54aa353ab13",
+  "docx_sha256": "a981234b003694b7da6b56cae53f49bb096f68e5e1e3369a0bb99dc94a149391",
+  "pdf_sha256": "2825909470a2227201f868ab25d731c527b94ebb8da9ecf712e7a5bb9c6b175a",
+  "CJK_font_embedded": true,
+  "missing_body_font_glyphs": [],
+  "out_of_page_text_spans": 0,
+  "all24_case_identifiers_and_bit_hashes_in_PDF_and_DOCX": true,
+  "exact_case_to_SHA_table_valid": true,
+  "DOCX_container_CRC_and_XML_content_valid": true,
+  "native_Microsoft_Word_layout_rendered": false,
+  "native_Word_visual_limit": "Word/LibreOffice not installed; DOCX structural/content verification performed, PDF actual pages rendered and visually reviewed.",
+  "PDF_pages_visually_reviewed": [
+    15,
+    20,
+    26,
+    38
+  ]
+}

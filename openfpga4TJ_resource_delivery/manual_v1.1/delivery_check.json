@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "pass": true,
+  "generated_utc": "2026-11-24T08:18:47.920090+00:00",
+  "document_version": "v1.1",
+  "resource_vector_version": "v1.0",
+  "scope": "Documentation-only revision: design rationale and principles added; no FPGA, vector, runtime or acceptance change",
+  "archive": {
+    "file": "openfpga4TJ_resource_vectors_v1.0.zip",
+    "sha256": "51c1ebe5b7871d3212293aa56390dce0debff1740191bb69686248c4da911677",
+    "bytes": 13950034,
+    "sha256_size_crc_verified": true,
+    "external_sidecar_compared": true,
+    "verification_report": "archive_verification.json"
+  },
+  "document_check": "document_render_check.json",
+  "logical_pattern_property_checks": "design_rationale_checks.json",
+  "payload_comparison": {
+    "prior_archive": "D:\\openFPGA\\openfpga4TJ_resource_delivery\\openfpga4TJ_resource_vectors_v1.0.zip",
+    "prior_archive_sha256": "6237e84a437253d940559c193c355a870b9970f28abd0834a45a346e86f78ccb",
+    "same_member_inventory": true,
+    "file_count_excluding_manifest": 1346,
+    "unchanged_payload_files": 1342,
+    "changed_files": [
+      "openfpga4TJ_validation/README.md",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.docx",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.md",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.pdf"
+    ],
+    "all_24_case_summaries_identical": true,
+    "all_vectors_baseline_sim_scripts_work_and_acceptance_reports_byte_identical": true,
+    "external_inventory_csv_byte_identical": true,
+    "prior_archive_unchanged": true
+  },
+  "runtime_scope": {
+    "simulation_executed_this_revision": false,
+    "reason": "Only documentation changed; complete non-document archive payload matches previously verified release",
+    "prior_runtime_report": "D:\\openFPGA\\openfpga4TJ_resource_delivery\\delivery_check.json",
+    "prior_runtime_report_sha256": "07b0af9458724976e2e55eac49702f50c377f25ea5aff3c6a6579d5600420187",
+    "prior_runtime_cases": [
+      "lut4_001",
+      "lut3_001",
+      "ff_001",
+      "ram_001"
+    ],
+    "prior_formal_acceptance_cases": 24,
+    "no_new_ATE_SDF_or_fault_coverage_claim": true
+  }
+}

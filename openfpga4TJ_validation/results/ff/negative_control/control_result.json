@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "expected_cli_exit_code": 1,
+  "actual_cli_exit_code": 1,
+  "cli_exit_evidence": "Public scripts/run_case.py invocation returned code 1 in the negative-control execution; result.json exit_code is the separate simulator code.",
+  "simulator_exit_code": 0,
+  "configuration_records_loaded": 18784,
+  "configuration_data_bits_changed": 2,
+  "mode_change": "Registered FF.Q path 0 (100) to valid combinational bypass path 1 (010), tail stage 239 only",
+  "external_mismatch_bits": 2765,
+  "internal_state_mismatch_bits": 0,
+  "state_rows_checked": 6421,
+  "physical_ffs_per_row": 240,
+  "first_mismatch": {
+    "step": "3",
+    "phase": "async_set_hold",
+    "signal": "observed",
+    "chain_stage": "",
+    "gpio": "48",
+    "actual": "0",
+    "expected": "1",
+    "reason": "value_mismatch"
+  },
+  "private_workspace_deleted": true,
+  "original_bitstream_unchanged": true,
+  "evidence": "results/ff/negative_control/cli_rejection"
+}

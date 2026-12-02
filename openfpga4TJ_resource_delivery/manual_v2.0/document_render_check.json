@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "document_version": "v2.0",
+  "resource_vector_version": "v1.0",
+  "pass": true,
+  "source_characters": 32223,
+  "pdf_pages": 14,
+  "chapters": 8,
+  "appendices": 2,
+  "tables": 30,
+  "all_24_case_ids_and_bitstream_sha256s_present": true,
+  "out_of_page_text_spans": 0,
+  "missing_CJK_glyphs": [],
+  "visually_reviewed_final_pdf_pages": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    10,
+    13,
+    14
+  ],
+  "files": {
+    "md": {
+      "file": "资源测试向量说明书_v2.0.md",
+      "sha256": "8d7d42112219f729c6546d69004daf4eed8c36ddb64b9c4804ce9fcd8c344d4b",
+      "bytes": 50383
+    },
+    "docx": {
+      "file": "资源测试向量说明书_v2.0.docx",
+      "sha256": "427727a59eac7695289efb84730c3fcbd3c55d8878ee3b0ecfc5014fad0aaa7a",
+      "bytes": 77414
+    },
+    "pdf": {
+      "file": "资源测试向量说明书_v2.0.pdf",
+      "sha256": "981a9eb1ff8a9ef3570609d64a861fb35d709ff3d21b4f497a8f5abbe9ec5b6b",
+      "bytes": 459845
+    },
+    "readme": {
+      "file": "配套使用说明_README_v2.0.md",
+      "sha256": "d74675790db913fd12b863963d0d7cd0d7e933a8b523d504139a1be8be53d0ca",
+      "bytes": 7337
+    }
+  }
+}

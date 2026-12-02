@@ -1,0 +1,9 @@
+{
+    "designFiles": [
+        "E:/guok/openfpga/test1/top.v"
+    ],
+    "name": "untitled",
+    "path": "E:/guok/openfpga/test1",
+    "targetDevice": "",
+    "topModule": "top"
+}

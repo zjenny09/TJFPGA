@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<block name="top.net" instance="FPGA_packed_netlist[0]" architecture_id="SHA256:f0783e9670527055bfc896f82eea0ab33a130df834a6514fbc300b3c91544d47" atom_netlist_id="SHA256:0088459e9a6a9a523a4011b4448e3c5c76c6d02ffc9cbe3e4a307884db38516f">
+	<inputs>a</inputs>
+	<outputs>out:b</outputs>
+	<clocks></clocks>
+	<block name="out:b" instance="io[0]" mode="outpad">
+		<inputs>
+			<port name="outpad">a</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">open</port>
+		</outputs>
+		<clocks />
+		<block name="out:b" instance="outpad[0]">
+			<attributes />
+			<parameters />
+			<inputs>
+				<port name="outpad">io.outpad[0]-&gt;outpad</port>
+			</inputs>
+			<outputs />
+			<clocks />
+		</block>
+	</block>
+	<block name="a" instance="io[1]" mode="inpad">
+		<inputs>
+			<port name="outpad">open</port>
+		</inputs>
+		<outputs>
+			<port name="inpad">inpad[0].inpad[0]-&gt;inpad</port>
+		</outputs>
+		<clocks />
+		<block name="a" instance="inpad[0]">
+			<attributes />
+			<parameters />
+			<inputs />
+			<outputs>
+				<port name="inpad">a</port>
+			</outputs>
+			<clocks />
+		</block>
+	</block>
+</block>

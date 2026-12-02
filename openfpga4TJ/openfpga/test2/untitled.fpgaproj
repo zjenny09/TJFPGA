@@ -1,0 +1,10 @@
+{
+    "designFiles": [
+        "E:/guok/openfpga/test2/alu8.v",
+        "D:/guok/openfpga/test2/alu8.v"
+    ],
+    "name": "untitled",
+    "path": "E:/guok/openfpga/test2",
+    "targetDevice": "",
+    "topModule": "alu8"
+}

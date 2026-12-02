@@ -1,0 +1,2 @@
+vpr "/mnt/d/openFPGA/openfpga4TJ_validation/baseline/arch/vpr_arch.xml" "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_006/implementation/discovery.blif" --device 6x6 --constant_net_method route --route_chan_width 36 --pack
+exit

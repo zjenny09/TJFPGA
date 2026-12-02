@@ -1,0 +1,14 @@
+{
+  "archive": "/mnt/d/openFPGA/openfpga4TJ_resource_delivery/manual_v1.1/openfpga4TJ_resource_vectors_v1.0.zip",
+  "archive_bytes": 13950034,
+  "case_count": 24,
+  "declared_file_count": 1346,
+  "execution_performed": false,
+  "external_sidecar_compared": true,
+  "file_count": 1347,
+  "manifest_member": "openfpga4TJ_validation/delivery_manifest.json",
+  "mode": "verify",
+  "pass": true,
+  "sha256": "51c1ebe5b7871d3212293aa56390dce0debff1740191bb69686248c4da911677",
+  "sha256_size_crc_verified": true
+}

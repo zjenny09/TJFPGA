@@ -1,0 +1,5 @@
+command: ["/usr/bin/iverilog", "-B", "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_001/simulation/iverilog", "-g2012", "-s", "tb", "-I", "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_001/simulation", "-o", "/mnt/d/openFPGA/openfpga4TJ_validation/results/lut3/lut3_001/ff_compatibility/simulation.vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_001/simulation/fabric_netlists_external.v", "/mnt/d/openFPGA/openfpga4TJ_validation/sim/fpga_config_driver.v", "/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut3/lut3_001/tb.v"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut3/lut3_001/simulation
+
+returncode: 0
+elapsed_seconds: 20.699570

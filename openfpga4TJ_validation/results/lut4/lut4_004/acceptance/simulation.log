@@ -1,0 +1,7 @@
+command: ["/usr/bin/vvp", "/mnt/d/openFPGA/openfpga4TJ_validation/results/lut4/lut4_004/acceptance/simulation.vvp", "+CASE_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/vectors/lut4/lut4_004", "+RESULT_DIR=/mnt/d/openFPGA/openfpga4TJ_validation/results/lut4/lut4_004/acceptance", "+CONFIG_RESET_NS=100", "+CONFIG_SETUP_NS=5", "+CONFIG_WRITE_NS=5", "+CONFIG_HOLD_NS=5", "+SETTLE_NS=100"]
+cwd: /mnt/d/openFPGA/openfpga4TJ_validation/work/lut4/lut4_004/simulation
+LUT4_CONFIG_DONE rows=18784
+LUT4_PASS rows=16 checks=1920
+
+returncode: 0
+elapsed_seconds: 123.132134

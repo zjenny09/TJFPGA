@@ -1,0 +1,33 @@
+{
+  "pass": false,
+  "errors": [
+    "GPIO comparison failed"
+  ],
+  "physical_sites": {},
+  "physical_halves": {},
+  "bit_states": [],
+  "limits": [
+    "No transition fault coverage",
+    "No coupling fault coverage",
+    "No ATPG fault coverage",
+    "No timing signoff"
+  ],
+  "requirements": {
+    "cases": 8,
+    "physical_sites": 120,
+    "physical_halves": 240,
+    "clb_tiles": 30,
+    "truth_bits": 1920,
+    "truth_bit_state_pairs": 3840,
+    "input_combinations_per_half": 8,
+    "mode": 1,
+    "per_case": {
+      "physical_sites": 60,
+      "physical_halves": 120,
+      "clb_tiles": 15,
+      "gpio_rows": 8,
+      "gpio_bit_comparisons": 960
+    }
+  },
+  "case_id": "lut3_001"
+}

@@ -1,0 +1,46 @@
+{
+  "pass": false,
+  "errors": [
+    "Bit/frame/architecture memory disagreement"
+  ],
+  "requirements": {
+    "cases": 4,
+    "physical_ffs": 240,
+    "physical_sites": 120,
+    "clb_tiles": 30,
+    "logical_ffs_per_case": 240,
+    "xor_luts_per_case": 240,
+    "chain_length": 240,
+    "normal_capture_transitions": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "per_ff": [
+      "level_0",
+      "level_1",
+      "capture_00",
+      "capture_01",
+      "capture_10",
+      "capture_11",
+      "meaningful_hold_low",
+      "meaningful_hold_high",
+      "falling_hold",
+      "async_set_low",
+      "async_reset_low",
+      "reset_set_priority_low"
+    ],
+    "serial_oracle": "independent 240-bit stage-ordered state machine",
+    "mode": 1,
+    "output_mux_path_id": 0
+  },
+  "limits": [
+    "No timing signoff",
+    "No ATPG fault coverage",
+    "No exhaustive sequential-state coverage",
+    "No transition-delay or coupling-fault coverage"
+  ],
+  "physical_ffs": {},
+  "case_id": "ff_001"
+}

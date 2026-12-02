@@ -1,0 +1,355 @@
+{
+  "algorithm": "minimum_output_gpio_manhattan_bitmask_dp",
+  "total_cost": 426,
+  "cost_definition": "sum of Manhattan CLB-to-source-output-GPIO tile distances",
+  "clusters": [
+    {
+      "name": "y[0]",
+      "outputs": [
+        0,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coordinate": [
+        6,
+        5
+      ],
+      "subtile": 0,
+      "cost": 9
+    },
+    {
+      "name": "y[1]",
+      "outputs": [
+        1,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "coordinate": [
+        5,
+        4
+      ],
+      "subtile": 0,
+      "cost": 18
+    },
+    {
+      "name": "y[2]",
+      "outputs": [
+        2,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "coordinate": [
+        6,
+        3
+      ],
+      "subtile": 0,
+      "cost": 11
+    },
+    {
+      "name": "y[3]",
+      "outputs": [
+        3,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "coordinate": [
+        5,
+        2
+      ],
+      "subtile": 0,
+      "cost": 20
+    },
+    {
+      "name": "y[4]",
+      "outputs": [
+        4,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "coordinate": [
+        4,
+        1
+      ],
+      "subtile": 0,
+      "cost": 29
+    },
+    {
+      "name": "y[5]",
+      "outputs": [
+        5,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "coordinate": [
+        6,
+        1
+      ],
+      "subtile": 0,
+      "cost": 13
+    },
+    {
+      "name": "y[6]",
+      "outputs": [
+        6,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "coordinate": [
+        5,
+        6
+      ],
+      "subtile": 0,
+      "cost": 44
+    },
+    {
+      "name": "y[7]",
+      "outputs": [
+        7,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "coordinate": [
+        4,
+        5
+      ],
+      "subtile": 0,
+      "cost": 39
+    },
+    {
+      "name": "y[8]",
+      "outputs": [
+        8,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "coordinate": [
+        3,
+        6
+      ],
+      "subtile": 0,
+      "cost": 47
+    },
+    {
+      "name": "y[16]",
+      "outputs": [
+        16,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "coordinate": [
+        3,
+        4
+      ],
+      "subtile": 0,
+      "cost": 39
+    },
+    {
+      "name": "y[24]",
+      "outputs": [
+        24,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "coordinate": [
+        1,
+        4
+      ],
+      "subtile": 0,
+      "cost": 35
+    },
+    {
+      "name": "y[32]",
+      "outputs": [
+        32,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "coordinate": [
+        1,
+        2
+      ],
+      "subtile": 0,
+      "cost": 20
+    },
+    {
+      "name": "y[40]",
+      "outputs": [
+        40,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "coordinate": [
+        3,
+        2
+      ],
+      "subtile": 0,
+      "cost": 26
+    },
+    {
+      "name": "y[48]",
+      "outputs": [
+        48,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "coordinate": [
+        1,
+        6
+      ],
+      "subtile": 0,
+      "cost": 39
+    },
+    {
+      "name": "y[56]",
+      "outputs": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ],
+      "coordinate": [
+        4,
+        3
+      ],
+      "subtile": 0,
+      "cost": 37
+    }
+  ],
+  "group_id": "B",
+  "group_clb_coordinates": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      5
+    ]
+  ]
+}

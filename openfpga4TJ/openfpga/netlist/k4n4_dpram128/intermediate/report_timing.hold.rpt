@@ -1,0 +1,1839 @@
+#Timing report of worst 63 path(s)
+# Unit scale: 1e-09 seconds
+# Output precision: 3
+
+#Path 1
+Startpoint: mem_wen.inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].wen[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                Incr      Path
+-------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+input external delay                                                                                0.000     0.000
+mem_wen.inpad[0] (.input)                                                                           0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$104.in[0] (.names)                                                  0.191     0.191
+$abc$664$auto$rtlil.cc:2603:Mux$104.out[0] (.names)                                                 0.235     0.426
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].wen[0] (dual_port_ram)                       0.150     0.575
+data arrival time                                                                                             0.575
+
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+clk.inpad[0] (.input)                                                                               0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                       0.000     0.000
+clock uncertainty                                                                                   0.000     0.000
+cell hold time                                                                                      0.509     0.509
+data required time                                                                                            0.509
+-------------------------------------------------------------------------------------------------------------------
+data required time                                                                                           -0.509
+data arrival time                                                                                             0.575
+-------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                   0.066
+
+
+#Path 2
+Startpoint: mem_addr[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[2].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[2] (dual_port_ram)                       0.587     0.587
+data arrival time                                                                                               0.587
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.587
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.078
+
+
+#Path 3
+Startpoint: data_in[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[0].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[0].in[1] (.names)                                                                           0.166     0.166
+mem_d_in[0].out[0] (.names)                                                                          0.235     0.401
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[0] (dual_port_ram)                       0.223     0.624
+data arrival time                                                                                              0.624
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.624
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.115
+
+
+#Path 4
+Startpoint: mem_addr[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[0].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[0] (dual_port_ram)                       0.645     0.645
+data arrival time                                                                                               0.645
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.645
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.136
+
+
+#Path 5
+Startpoint: mem_addr[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[3].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[3] (dual_port_ram)                       0.654     0.654
+data arrival time                                                                                               0.654
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.654
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.145
+
+
+#Path 6
+Startpoint: mem_addr[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[0].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[0] (dual_port_ram)                       0.663     0.663
+data arrival time                                                                                               0.663
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.663
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.154
+
+
+#Path 7
+Startpoint: data_in[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[1].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[1].in[2] (.names)                                                                           0.226     0.226
+mem_d_in[1].out[0] (.names)                                                                          0.235     0.461
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[1] (dual_port_ram)                       0.301     0.762
+data arrival time                                                                                              0.762
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.762
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.253
+
+
+#Path 8
+Startpoint: data_in[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[3].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[3].in[2] (.names)                                                                           0.167     0.167
+mem_d_in[3].out[0] (.names)                                                                          0.235     0.402
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[3] (dual_port_ram)                       0.362     0.764
+data arrival time                                                                                              0.764
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.764
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.255
+
+
+#Path 9
+Startpoint: mem_ren.inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].ren[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                Incr      Path
+-------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+input external delay                                                                                0.000     0.000
+mem_ren.inpad[0] (.input)                                                                           0.000     0.000
+$abc$664$auto$rtlil.cc:2515:And$122.in[0] (.names)                                                  0.290     0.290
+$abc$664$auto$rtlil.cc:2515:And$122.out[0] (.names)                                                 0.235     0.525
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].ren[0] (dual_port_ram)                       0.262     0.787
+data arrival time                                                                                             0.787
+
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+clk.inpad[0] (.input)                                                                               0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                       0.000     0.000
+clock uncertainty                                                                                   0.000     0.000
+cell hold time                                                                                      0.509     0.509
+data required time                                                                                            0.509
+-------------------------------------------------------------------------------------------------------------------
+data required time                                                                                           -0.509
+data arrival time                                                                                             0.787
+-------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                   0.278
+
+
+#Path 10
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:969:replace_memory$108.D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                                                     0.000     0.000
+clock source latency                                                                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                                                                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]                                                       0.124     0.124
+$abc$664$techmap$techmap355$auto$ff.cc:266:slice$129.$ternary$yosys_techlib/k4n4_dff_map.v:23$354_Y.in[2] (.names)                        0.000     0.124
+$abc$664$techmap$techmap355$auto$ff.cc:266:slice$129.$ternary$yosys_techlib/k4n4_dff_map.v:23$354_Y.out[0] (.names)                       0.235     0.359
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.D[0] (.latch)                                                                         0.000     0.359
+data arrival time                                                                                                                                   0.359
+
+clock clk (rise edge)                                                                                                                     0.000     0.000
+clock source latency                                                                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                                                                       0.000     0.000
+clock uncertainty                                                                                                                         0.000     0.000
+cell hold time                                                                                                                            0.066     0.066
+data required time                                                                                                                                  0.066
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+data required time                                                                                                                                 -0.066
+data arrival time                                                                                                                                   0.359
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                                                         0.293
+
+
+#Path 11
+Startpoint: data_in[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[0].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[0].in[1] (.names)                                                                           0.166     0.166
+mem_d_in[0].out[0] (.names)                                                                          0.235     0.401
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[0] (dual_port_ram)                       0.410     0.811
+data arrival time                                                                                              0.811
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.811
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.302
+
+
+#Path 12
+Startpoint: data_in[6].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[6] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[6].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[6].in[2] (.names)                                                                           0.168     0.168
+mem_d_in[6].out[0] (.names)                                                                          0.235     0.403
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[6] (dual_port_ram)                       0.425     0.828
+data arrival time                                                                                              0.828
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.828
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.319
+
+
+#Path 13
+Startpoint: mem_addr[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[0].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[0] (dual_port_ram)                       0.834     0.834
+data arrival time                                                                                               0.834
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.834
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.325
+
+
+#Path 14
+Startpoint: mem_wen.inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].wen[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                Incr      Path
+-------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+input external delay                                                                                0.000     0.000
+mem_wen.inpad[0] (.input)                                                                           0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$115.in[1] (.names)                                                  0.191     0.191
+$abc$664$auto$rtlil.cc:2603:Mux$115.out[0] (.names)                                                 0.235     0.426
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].wen[0] (dual_port_ram)                       0.433     0.859
+data arrival time                                                                                             0.859
+
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+clk.inpad[0] (.input)                                                                               0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                       0.000     0.000
+clock uncertainty                                                                                   0.000     0.000
+cell hold time                                                                                      0.509     0.509
+data required time                                                                                            0.509
+-------------------------------------------------------------------------------------------------------------------
+data required time                                                                                           -0.509
+data arrival time                                                                                             0.859
+-------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                   0.350
+
+
+#Path 15
+Startpoint: alu_op[1].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[1].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+alu_op[1].inpad[0] (.input)                                                 0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$89[1].in[3] (.names)                        0.168     0.168
+$abc$664$auto$rtlil.cc:2603:Mux$89[1].out[0] (.names)                       0.261     0.429
+alu_result[1].D[0] (.latch)                                                 0.000     0.429
+data arrival time                                                                     0.429
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[1].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.429
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.363
+
+
+#Path 16
+Startpoint: mem_addr[0].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[0].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[0] (dual_port_ram)                       0.918     0.918
+data arrival time                                                                                               0.918
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.918
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.409
+
+
+#Path 17
+Startpoint: mem_addr[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[3].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[3] (dual_port_ram)                       0.967     0.967
+data arrival time                                                                                               0.967
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.967
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.458
+
+
+#Path 18
+Startpoint: mem_addr[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[1].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[1] (dual_port_ram)                       0.969     0.969
+data arrival time                                                                                               0.969
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.969
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.460
+
+
+#Path 19
+Startpoint: mem_addr[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[3].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[3] (dual_port_ram)                       0.972     0.972
+data arrival time                                                                                               0.972
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.972
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.463
+
+
+#Path 20
+Startpoint: data_in[5].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[5] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[5].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[5].in[2] (.names)                                                                           0.282     0.282
+mem_d_in[5].out[0] (.names)                                                                          0.235     0.517
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[5] (dual_port_ram)                       0.461     0.978
+data arrival time                                                                                              0.978
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              0.978
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.469
+
+
+#Path 21
+Startpoint: mem_addr[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[2].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].raddr[2] (dual_port_ram)                       0.987     0.987
+data arrival time                                                                                               0.987
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.987
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.478
+
+
+#Path 22
+Startpoint: mem_addr[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[1].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[1] (dual_port_ram)                       0.988     0.988
+data arrival time                                                                                               0.988
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.988
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.479
+
+
+#Path 23
+Startpoint: mem_addr[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[1].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[1] (dual_port_ram)                       0.988     0.988
+data arrival time                                                                                               0.988
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               0.988
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.479
+
+
+#Path 24
+Startpoint: alu_result[1].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[1].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[1].clk[0] (.latch)                                    0.000     0.000
+alu_result[1].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[1].outpad[0] (.output)                            0.358     0.482
+data arrival time                                                          0.482
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.482
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.482
+
+
+#Path 25
+Startpoint: alu_result[0].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[0].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[0].clk[0] (.latch)                                    0.000     0.000
+alu_result[0].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[0].outpad[0] (.output)                            0.366     0.490
+data arrival time                                                          0.490
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.490
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.490
+
+
+#Path 26
+Startpoint: mem_addr[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[3].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[3] (dual_port_ram)                       1.014     1.014
+data arrival time                                                                                               1.014
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               1.014
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.505
+
+
+#Path 27
+Startpoint: overflow.Q[0] (.latch clocked by clk)
+Endpoint  : out:overflow.outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+overflow.clk[0] (.latch)                                         0.000     0.000
+overflow.Q[0] (.latch) [clock-to-output]                         0.124     0.124
+out:overflow.outpad[0] (.output)                                 0.384     0.508
+data arrival time                                                          0.508
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.508
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.508
+
+
+#Path 28
+Startpoint: alu_op[2].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[2].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+alu_op[2].inpad[0] (.input)                                                 0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$89[2].in[1] (.names)                        0.356     0.356
+$abc$664$auto$rtlil.cc:2603:Mux$89[2].out[0] (.names)                       0.235     0.591
+alu_result[2].D[0] (.latch)                                                 0.000     0.591
+data arrival time                                                                     0.591
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[2].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.591
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.525
+
+
+#Path 29
+Startpoint: data_in[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[2].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[2].in[2] (.names)                                                                           0.401     0.401
+mem_d_in[2].out[0] (.names)                                                                          0.235     0.636
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[2] (dual_port_ram)                       0.398     1.034
+data arrival time                                                                                              1.034
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.034
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.525
+
+
+#Path 30
+Startpoint: mem_addr[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[2].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].raddr[2] (dual_port_ram)                       1.035     1.035
+data arrival time                                                                                               1.035
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               1.035
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.526
+
+
+#Path 31
+Startpoint: a[5].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[5].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+a[5].inpad[0] (.input)                                                      0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$89[5].in[1] (.names)                        0.348     0.348
+$abc$664$auto$rtlil.cc:2603:Mux$89[5].out[0] (.names)                       0.261     0.609
+alu_result[5].D[0] (.latch)                                                 0.000     0.609
+data arrival time                                                                     0.609
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[5].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.609
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.543
+
+
+#Path 32
+Startpoint: mem_addr[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[2].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].waddr[2] (dual_port_ram)                       1.056     1.056
+data arrival time                                                                                               1.056
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               1.056
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.547
+
+
+#Path 33
+Startpoint: a[4].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[4].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+a[4].inpad[0] (.input)                                                      0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$89[4].in[1] (.names)                        0.361     0.361
+$abc$664$auto$rtlil.cc:2603:Mux$89[4].out[0] (.names)                       0.261     0.622
+alu_result[4].D[0] (.latch)                                                 0.000     0.622
+data arrival time                                                                     0.622
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[4].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.622
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.556
+
+
+#Path 34
+Startpoint: alu_result[6].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[6].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[6].clk[0] (.latch)                                    0.000     0.000
+alu_result[6].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[6].outpad[0] (.output)                            0.471     0.595
+data arrival time                                                          0.595
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.595
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.595
+
+
+#Path 35
+Startpoint: alu_result[7].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[7].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[7].clk[0] (.latch)                                    0.000     0.000
+alu_result[7].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[7].outpad[0] (.output)                            0.475     0.599
+data arrival time                                                          0.599
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.599
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.599
+
+
+#Path 36
+Startpoint: data_in[6].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[6] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[6].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[6].in[2] (.names)                                                                           0.168     0.168
+mem_d_in[6].out[0] (.names)                                                                          0.235     0.403
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[6] (dual_port_ram)                       0.711     1.115
+data arrival time                                                                                              1.115
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.115
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.606
+
+
+#Path 37
+Startpoint: alu_result[7].Q[0] (.latch clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[7] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+alu_result[7].clk[0] (.latch)                                                                        0.000     0.000
+alu_result[7].Q[0] (.latch) [clock-to-output]                                                        0.124     0.124
+mem_d_in[7].in[1] (.names)                                                                           0.148     0.272
+mem_d_in[7].out[0] (.names)                                                                          0.235     0.507
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[7] (dual_port_ram)                       0.638     1.145
+data arrival time                                                                                              1.145
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.145
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.636
+
+
+#Path 38
+Startpoint: alu_op[1].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[3].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+alu_op[1].inpad[0] (.input)                                                 0.000     0.000
+$abc$664$auto$rtlil.cc:2603:Mux$89[3].in[1] (.names)                        0.445     0.445
+$abc$664$auto$rtlil.cc:2603:Mux$89[3].out[0] (.names)                       0.261     0.706
+alu_result[3].D[0] (.latch)                                                 0.000     0.706
+data arrival time                                                                     0.706
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[3].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.706
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.640
+
+
+#Path 39
+Startpoint: alu_result[7].Q[0] (.latch clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[7] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+alu_result[7].clk[0] (.latch)                                                                        0.000     0.000
+alu_result[7].Q[0] (.latch) [clock-to-output]                                                        0.124     0.124
+mem_d_in[7].in[1] (.names)                                                                           0.148     0.272
+mem_d_in[7].out[0] (.names)                                                                          0.235     0.507
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[7] (dual_port_ram)                       0.659     1.165
+data arrival time                                                                                              1.165
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.165
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.656
+
+
+#Path 40
+Startpoint: alu_op[2].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[0].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+alu_op[2].inpad[0] (.input)                                                 0.000     0.000
+$abc$664$new_n123.in[3] (.names)                                            0.262     0.262
+$abc$664$new_n123.out[0] (.names)                                           0.261     0.523
+$abc$664$auto$rtlil.cc:2603:Mux$89[0].in[0] (.names)                        0.000     0.523
+$abc$664$auto$rtlil.cc:2603:Mux$89[0].out[0] (.names)                       0.235     0.758
+alu_result[0].D[0] (.latch)                                                 0.000     0.758
+data arrival time                                                                     0.758
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[0].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.758
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.692
+
+
+#Path 41
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[6].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[6].in[0] (.names)                                                            0.000     0.124
+mem_data_out[6].out[0] (.names)                                                           0.235     0.359
+out:mem_data_out[6].outpad[0] (.output)                                                   0.338     0.697
+data arrival time                                                                                   0.697
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   0.697
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         0.697
+
+
+#Path 42
+Startpoint: data_in[3].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[3] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[3].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[3].in[2] (.names)                                                                           0.167     0.167
+mem_d_in[3].out[0] (.names)                                                                          0.235     0.402
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[3] (dual_port_ram)                       0.818     1.220
+data arrival time                                                                                              1.220
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.220
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.711
+
+
+#Path 43
+Startpoint: b[7].inpad[0] (.input clocked by clk)
+Endpoint  : overflow.D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                     Incr      Path
+----------------------------------------------------------------------------------------
+clock clk (rise edge)                                                    0.000     0.000
+clock source latency                                                     0.000     0.000
+input external delay                                                     0.000     0.000
+b[7].inpad[0] (.input)                                                   0.000     0.000
+$abc$664$new_n193.in[3] (.names)                                         0.261     0.261
+$abc$664$new_n193.out[0] (.names)                                        0.261     0.522
+$abc$664$auto$rtlil.cc:2603:Mux$69.in[2] (.names)                        0.000     0.522
+$abc$664$auto$rtlil.cc:2603:Mux$69.out[0] (.names)                       0.261     0.783
+overflow.D[0] (.latch)                                                   0.000     0.783
+data arrival time                                                                  0.783
+
+clock clk (rise edge)                                                    0.000     0.000
+clock source latency                                                     0.000     0.000
+clk.inpad[0] (.input)                                                    0.000     0.000
+overflow.clk[0] (.latch)                                                 0.000     0.000
+clock uncertainty                                                        0.000     0.000
+cell hold time                                                           0.066     0.066
+data required time                                                                 0.066
+----------------------------------------------------------------------------------------
+data required time                                                                -0.066
+data arrival time                                                                  0.783
+----------------------------------------------------------------------------------------
+slack (MET)                                                                        0.717
+
+
+#Path 44
+Startpoint: alu_result[4].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[4].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[4].clk[0] (.latch)                                    0.000     0.000
+alu_result[4].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[4].outpad[0] (.output)                            0.618     0.742
+data arrival time                                                          0.742
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.742
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.742
+
+
+#Path 45
+Startpoint: alu_result[3].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[3].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[3].clk[0] (.latch)                                    0.000     0.000
+alu_result[3].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[3].outpad[0] (.output)                            0.634     0.758
+data arrival time                                                          0.758
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.758
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.758
+
+
+#Path 46
+Startpoint: data_in[5].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[5] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[5].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[5].in[2] (.names)                                                                           0.282     0.282
+mem_d_in[5].out[0] (.names)                                                                          0.235     0.517
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[5] (dual_port_ram)                       0.755     1.272
+data arrival time                                                                                              1.272
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.272
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.763
+
+
+#Path 47
+Startpoint: mem_store_result.inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[4] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+mem_store_result.inpad[0] (.input)                                                                   0.000     0.000
+mem_d_in[4].in[0] (.names)                                                                           0.306     0.306
+mem_d_in[4].out[0] (.names)                                                                          0.235     0.541
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[4] (dual_port_ram)                       0.745     1.286
+data arrival time                                                                                              1.286
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.286
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.777
+
+
+#Path 48
+Startpoint: data_in[2].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[2] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[2].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[2].in[2] (.names)                                                                           0.401     0.401
+mem_d_in[2].out[0] (.names)                                                                          0.235     0.636
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].d_in[2] (dual_port_ram)                       0.675     1.311
+data arrival time                                                                                              1.311
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.311
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    0.802
+
+
+#Path 49
+Startpoint: mem_addr[4].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].ren[0] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                Incr      Path
+-------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+input external delay                                                                                0.000     0.000
+mem_addr[4].inpad[0] (.input)                                                                       0.000     0.000
+$abc$664$auto$rtlil.cc:2515:And$111.in[1] (.names)                                                  0.214     0.214
+$abc$664$auto$rtlil.cc:2515:And$111.out[0] (.names)                                                 0.235     0.449
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].ren[0] (dual_port_ram)                       0.886     1.334
+data arrival time                                                                                             1.334
+
+clock clk (rise edge)                                                                               0.000     0.000
+clock source latency                                                                                0.000     0.000
+clk.inpad[0] (.input)                                                                               0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                       0.000     0.000
+clock uncertainty                                                                                   0.000     0.000
+cell hold time                                                                                      0.509     0.509
+data required time                                                                                            0.509
+-------------------------------------------------------------------------------------------------------------------
+data required time                                                                                           -0.509
+data arrival time                                                                                             1.334
+-------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                   0.825
+
+
+#Path 50
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[5].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[5].in[0] (.names)                                                            0.000     0.124
+mem_data_out[5].out[0] (.names)                                                           0.235     0.359
+out:mem_data_out[5].outpad[0] (.output)                                                   0.469     0.828
+data arrival time                                                                                   0.828
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   0.828
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         0.828
+
+
+#Path 51
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[7].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[7].in[0] (.names)                                                            0.000     0.124
+mem_data_out[7].out[0] (.names)                                                           0.235     0.359
+out:mem_data_out[7].outpad[0] (.output)                                                   0.480     0.839
+data arrival time                                                                                   0.839
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   0.839
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         0.839
+
+
+#Path 52
+Startpoint: mem_addr[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                  Incr      Path
+---------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+input external delay                                                                                  0.000     0.000
+mem_addr[1].inpad[0] (.input)                                                                         0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].waddr[1] (dual_port_ram)                       1.351     1.351
+data arrival time                                                                                               1.351
+
+clock clk (rise edge)                                                                                 0.000     0.000
+clock source latency                                                                                  0.000     0.000
+clk.inpad[0] (.input)                                                                                 0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$107[0].clk[0] (dual_port_ram)                         0.000     0.000
+clock uncertainty                                                                                     0.000     0.000
+cell hold time                                                                                        0.509     0.509
+data required time                                                                                              0.509
+---------------------------------------------------------------------------------------------------------------------
+data required time                                                                                             -0.509
+data arrival time                                                                                               1.351
+---------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                     0.842
+
+
+#Path 53
+Startpoint: alu_result[5].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[5].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[5].clk[0] (.latch)                                    0.000     0.000
+alu_result[5].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[5].outpad[0] (.output)                            0.729     0.853
+data arrival time                                                          0.853
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.853
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.853
+
+
+#Path 54
+Startpoint: b[7].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[7].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+b[7].inpad[0] (.input)                                                      0.000     0.000
+$abc$664$new_n180.in[1] (.names)                                            0.168     0.168
+$abc$664$new_n180.out[0] (.names)                                           0.261     0.429
+$abc$664$auto$rtlil.cc:2603:Mux$89[7].in[2] (.names)                        0.258     0.687
+$abc$664$auto$rtlil.cc:2603:Mux$89[7].out[0] (.names)                       0.261     0.948
+alu_result[7].D[0] (.latch)                                                 0.000     0.948
+data arrival time                                                                     0.948
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[7].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     0.948
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           0.882
+
+
+#Path 55
+Startpoint: alu_result[2].Q[0] (.latch clocked by clk)
+Endpoint  : out:alu_result[2].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                             Incr      Path
+--------------------------------------------------------------------------------
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clk.inpad[0] (.input)                                            0.000     0.000
+alu_result[2].clk[0] (.latch)                                    0.000     0.000
+alu_result[2].Q[0] (.latch) [clock-to-output]                    0.124     0.124
+out:alu_result[2].outpad[0] (.output)                            0.824     0.948
+data arrival time                                                          0.948
+
+clock clk (rise edge)                                            0.000     0.000
+clock source latency                                             0.000     0.000
+clock uncertainty                                                0.000     0.000
+output external delay                                            0.000     0.000
+data required time                                                         0.000
+--------------------------------------------------------------------------------
+data required time                                                        -0.000
+data arrival time                                                          0.948
+--------------------------------------------------------------------------------
+slack (MET)                                                                0.948
+
+
+#Path 56
+Startpoint: mem_store_result.inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[4] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+mem_store_result.inpad[0] (.input)                                                                   0.000     0.000
+mem_d_in[4].in[0] (.names)                                                                           0.306     0.306
+mem_d_in[4].out[0] (.names)                                                                          0.235     0.541
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[4] (dual_port_ram)                       0.985     1.526
+data arrival time                                                                                              1.526
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.526
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    1.017
+
+
+#Path 57
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[2].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[2].in[0] (.names)                                                            0.526     0.650
+mem_data_out[2].out[0] (.names)                                                           0.235     0.885
+out:mem_data_out[2].outpad[0] (.output)                                                   0.168     1.053
+data arrival time                                                                                   1.053
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   1.053
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         1.053
+
+
+#Path 58
+Startpoint: b[6].inpad[0] (.input clocked by clk)
+Endpoint  : alu_result[6].D[0] (.latch clocked by clk)
+Path Type : hold
+
+Point                                                                        Incr      Path
+-------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+input external delay                                                        0.000     0.000
+b[6].inpad[0] (.input)                                                      0.000     0.000
+$abc$664$new_n168.in[0] (.names)                                            0.702     0.702
+$abc$664$new_n168.out[0] (.names)                                           0.261     0.963
+$abc$664$auto$rtlil.cc:2603:Mux$89[6].in[2] (.names)                        0.000     0.963
+$abc$664$auto$rtlil.cc:2603:Mux$89[6].out[0] (.names)                       0.235     1.198
+alu_result[6].D[0] (.latch)                                                 0.000     1.198
+data arrival time                                                                     1.198
+
+clock clk (rise edge)                                                       0.000     0.000
+clock source latency                                                        0.000     0.000
+clk.inpad[0] (.input)                                                       0.000     0.000
+alu_result[6].clk[0] (.latch)                                               0.000     0.000
+clock uncertainty                                                           0.000     0.000
+cell hold time                                                              0.066     0.066
+data required time                                                                    0.066
+-------------------------------------------------------------------------------------------
+data required time                                                                   -0.066
+data arrival time                                                                     1.198
+-------------------------------------------------------------------------------------------
+slack (MET)                                                                           1.132
+
+
+#Path 59
+Startpoint: data_in[1].inpad[0] (.input clocked by clk)
+Endpoint  : $abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[1] (dual_port_ram clocked by clk)
+Path Type : hold
+
+Point                                                                                                 Incr      Path
+--------------------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+input external delay                                                                                 0.000     0.000
+data_in[1].inpad[0] (.input)                                                                         0.000     0.000
+mem_d_in[1].in[2] (.names)                                                                           0.226     0.226
+mem_d_in[1].out[0] (.names)                                                                          0.235     0.461
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].d_in[1] (dual_port_ram)                       1.246     1.707
+data arrival time                                                                                              1.707
+
+clock clk (rise edge)                                                                                0.000     0.000
+clock source latency                                                                                 0.000     0.000
+clk.inpad[0] (.input)                                                                                0.000     0.000
+$abc$664$auto$memory_bram.cc:964:replace_memory$118[0].clk[0] (dual_port_ram)                        0.000     0.000
+clock uncertainty                                                                                    0.000     0.000
+cell hold time                                                                                       0.509     0.509
+data required time                                                                                             0.509
+--------------------------------------------------------------------------------------------------------------------
+data required time                                                                                            -0.509
+data arrival time                                                                                              1.707
+--------------------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                                    1.198
+
+
+#Path 60
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[4].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[4].in[0] (.names)                                                            0.526     0.650
+mem_data_out[4].out[0] (.names)                                                           0.235     0.885
+out:mem_data_out[4].outpad[0] (.output)                                                   0.384     1.269
+data arrival time                                                                                   1.269
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   1.269
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         1.269
+
+
+#Path 61
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[3].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[3].in[0] (.names)                                                            0.526     0.650
+mem_data_out[3].out[0] (.names)                                                           0.235     0.885
+out:mem_data_out[3].outpad[0] (.output)                                                   0.411     1.296
+data arrival time                                                                                   1.296
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   1.296
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         1.296
+
+
+#Path 62
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[1].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[1].in[0] (.names)                                                            0.508     0.632
+mem_data_out[1].out[0] (.names)                                                           0.235     0.867
+out:mem_data_out[1].outpad[0] (.output)                                                   0.449     1.316
+data arrival time                                                                                   1.316
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   1.316
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         1.316
+
+
+#Path 63
+Startpoint: $abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch clocked by clk)
+Endpoint  : out:mem_data_out[0].outpad[0] (.output clocked by clk)
+Path Type : hold
+
+Point                                                                                      Incr      Path
+---------------------------------------------------------------------------------------------------------
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clk.inpad[0] (.input)                                                                     0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.clk[0] (.latch)                       0.000     0.000
+$abc$664$auto$memory_bram.cc:969:replace_memory$108.Q[0] (.latch) [clock-to-output]       0.124     0.124
+mem_data_out[0].in[0] (.names)                                                            0.526     0.650
+mem_data_out[0].out[0] (.names)                                                           0.235     0.885
+out:mem_data_out[0].outpad[0] (.output)                                                   0.459     1.344
+data arrival time                                                                                   1.344
+
+clock clk (rise edge)                                                                     0.000     0.000
+clock source latency                                                                      0.000     0.000
+clock uncertainty                                                                         0.000     0.000
+output external delay                                                                     0.000     0.000
+data required time                                                                                  0.000
+---------------------------------------------------------------------------------------------------------
+data required time                                                                                 -0.000
+data arrival time                                                                                   1.344
+---------------------------------------------------------------------------------------------------------
+slack (MET)                                                                                         1.344
+
+
+#End of timing report

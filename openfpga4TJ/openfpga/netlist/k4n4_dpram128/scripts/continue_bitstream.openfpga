@@ -1,0 +1,23 @@
+# Continue OpenFPGA script - repack and bitstream
+# SRC already generated, skip to repack
+
+# Read OpenFPGA architecture (already loaded from previous run)
+read_openfpga_arch -f arch/openfpga_arch.xml
+read_openfpga_simulation_setting -f arch/simulation.xml
+
+# Link architecture
+link_openfpga_arch --sort_gsb_chan_node_in_edges
+
+# Load existing fabric with fabric_key
+build_fabric --compress_routing --load_fabric_key arch/fabric_key.xml
+
+# Repack design
+repack
+
+# Build bitstream
+build_architecture_bitstream --write_file bitstream/fabric_independent_bitstream.xml
+build_fabric_bitstream
+write_fabric_bitstream --file bitstream/fabric_bitstream.bit --format plain_text
+
+# Exit
+exit

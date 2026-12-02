@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "case_id": "ram_001",
+  "resource_type": "ram",
+  "top_module": "ram_test",
+  "logical_ram_count": 3,
+  "physical_ram_count": 3,
+  "depth": 16,
+  "data_width": 8,
+  "memory_bits": 384,
+  "pins": {
+    "waddr": [
+      0,
+      1,
+      2,
+      3,
+      18,
+      19,
+      20,
+      21,
+      36,
+      37,
+      38,
+      39
+    ],
+    "raddr": [
+      4,
+      5,
+      6,
+      7,
+      22,
+      23,
+      24,
+      25,
+      40,
+      41,
+      42,
+      43
+    ],
+    "data_in": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "wen": [
+      16,
+      34,
+      52
+    ],
+    "ren": [
+      17,
+      35,
+      53
+    ],
+    "data_out": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "clock_gpio": 54
+  },
+  "bank_coordinates": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "signature_xor": 0,
+  "clock_source": "dedicated fpga_top.clk; clock_gpio is the VPR placement placeholder and TB mirror only",
+  "configuration_bits": 18784,
+  "stimulus_rows": 6480,
+  "comparison_counts": {
+    "gpio": 153576,
+    "memory": 2473536,
+    "total": 2627112
+  },
+  "timing_ns": {
+    "config_reset": 100,
+    "config_setup": 5,
+    "config_write": 5,
+    "config_hold": 5,
+    "settle": 10,
+    "data_setup": 10
+  },
+  "artifacts": {
+    "architecture_bitstream.xml": "2a03fd402e735d38042b686f0803545709334ab70028934568f0d603ac6fe54c",
+    "design.bit": "46a7965e0e95b8a0b25796753557c3a18613dfa2929cf9a4fdd70da8ff675457",
+    "design.blif": "4d4c774a2cee25688e40e741f33b9ea4f4fcaee6c5dc300348d3cfb4139c3455",
+    "design.json": "352128d97d823a3346bbb0d9194fd88cae5fccd780f5db1e4c71301893c1ac1c",
+    "design.v": "88366fd2a11f73d778cb14b3795d953ebae68a8bd49cd20fd77b8c2e1b30f63b",
+    "expected.csv": "db2ff7f2a7f1da507e2bb247623ad965f9171d4b555e03e0bc3a73da5ab19ac7",
+    "fix_clusters.place": "c9427eafb4fad95ad44eb145f08175353f420fc6d8f2cdb9270703de64d539d5",
+    "fix_pins.place": "052bee38052ec0b0fbe8564e96554121801361d1a29a12acdeaaa5582095a954",
+    "frame_map.xml": "28aaea5f92cb65fa30726ce56adefde5828f2f7cadfe650abf4cdde612aa6dcf",
+    "implementation.openfpga": "61bd276144f222ec58fefba7a23f775ed7d276265650b20a76489c7b1f2cb1e0",
+    "packing.openfpga": "d926e41c9335fc278290c7be4ebbfd9caf6ea7dd79a81158da3b6608fa76eb61",
+    "pin_constraints.xml": "3a4079ccb1ea9a6ce6d5f409813349c7e5fa280015b430838dc643a129166129",
+    "resource_map.csv": "c79c4212516574f56af94dc2469d028875a1d8a03c68e76a5487ed94d6ef40b7",
+    "synthesis.ys": "c13712fadcfb63c399d34926af8dcb73cf2980213f5a2be425fa09afaacc38bd",
+    "tb.v": "fd3eb705312600155dad35c069520e4da24f054a8055e6f97043c80e3e236a91"
+  },
+  "coverage_requirements": {
+    "cases": 4,
+    "physical_rams": 3,
+    "depth": 16,
+    "data_width": 8,
+    "memory_bits": 384,
+    "addresses": 48,
+    "address_pairs": 768,
+    "cell_conditions": [
+      "write_0",
+      "write_1",
+      "read_0",
+      "read_1",
+      "write_01",
+      "write_10",
+      "write_disabled"
+    ],
+    "address_conditions": [
+      "written",
+      "read",
+      "read_first",
+      "read_disabled"
+    ],
+    "per_ram": [
+      "hold_high",
+      "hold_low",
+      "falling_hold",
+      "enable_00",
+      "enable_01",
+      "enable_10",
+      "enable_11"
+    ],
+    "bank_write_isolation_pairs": 6,
+    "bank_read_isolation_pairs": 6,
+    "clock_source": "dedicated fpga_top.clk",
+    "initialization": "explicit writes; no reset, preload, force, or invented initial state"
+  },
+  "implementation": {
+    "device": "6x6",
+    "route_chan_width": 36,
+    "max_router_iterations": 200,
+    "work_dir": "work/ram/ram_001/implementation",
+    "hashes": {
+      "work/ram/ram_001/synthesis/design.blif": "4d4c774a2cee25688e40e741f33b9ea4f4fcaee6c5dc300348d3cfb4139c3455",
+      "work/ram/ram_001/synthesis/design.json": "352128d97d823a3346bbb0d9194fd88cae5fccd780f5db1e4c71301893c1ac1c",
+      "work/ram/ram_001/synthesis/yosys.log": "8efdaf3cb59579e799eab72753c2f59b09c583fff3b385c1028924706b46b1e2",
+      "work/ram/ram_001/implementation/architecture_bitstream.xml": "2a03fd402e735d38042b686f0803545709334ab70028934568f0d603ac6fe54c",
+      "work/ram/ram_001/implementation/design.blif": "4d4c774a2cee25688e40e741f33b9ea4f4fcaee6c5dc300348d3cfb4139c3455",
+      "work/ram/ram_001/implementation/design.net": "37576a788821b9767997f45f1dafacd2e5f8819cc561d2f8008b5aba213015ba",
+      "work/ram/ram_001/implementation/design.net.post_routing": "bc8a4a5c9e60cce95f444d3f31dc513bb6ae77c1bdec336cac4a80272b054868",
+      "work/ram/ram_001/implementation/design.place": "76ba0ca81011b1e1d8f04208caaacbf601f97b71708d88d15c3ffd669b570c89",
+      "work/ram/ram_001/implementation/design.route": "9687c8c8a0dabad191893aec1f878e70c1d7ee2b1cb6daab170cc04376cf7bbf",
+      "work/ram/ram_001/implementation/fabric_bitstream.bit": "24494760f7f2ef5bfdb53cc9e71426e9e93d3e50609cc5ea47e5b13a4d2c5a50",
+      "work/ram/ram_001/implementation/fix_clusters.place": "c9427eafb4fad95ad44eb145f08175353f420fc6d8f2cdb9270703de64d539d5",
+      "work/ram/ram_001/implementation/fix_pins.place": "052bee38052ec0b0fbe8564e96554121801361d1a29a12acdeaaa5582095a954",
+      "work/ram/ram_001/implementation/frame_map.xml": "28aaea5f92cb65fa30726ce56adefde5828f2f7cadfe650abf4cdde612aa6dcf",
+      "work/ram/ram_001/implementation/openfpga.log": "490ada955f2b862aa888b9196a081036878946e6995e071a75c3f8c66c5eca7d",
+      "work/ram/ram_001/implementation/packed.net": "37576a788821b9767997f45f1dafacd2e5f8819cc561d2f8008b5aba213015ba",
+      "work/ram/ram_001/implementation/packing.log": "46cc95794aa91736230f790a021c7000631933a19c83aeacca430dcc1c5f1435",
+      "work/ram/ram_001/implementation/packing_pin_util.rpt": "04c725f997a081f6a50909627a37b303cba3536e8fa38f9a31d2cfd616f1ee3c",
+      "work/ram/ram_001/implementation/pre_pack.report_timing.setup.rpt": "acfd1e5fa43ded0fdec35bac84c1d3fb38240ba10670275a7d539144a9897d22",
+      "work/ram/ram_001/implementation/report_timing.hold.rpt": "e5827fcb544fa6f45d2ed9fc21fffde61015f84a9fad76c4525cf250a3ca4af7",
+      "work/ram/ram_001/implementation/report_timing.setup.rpt": "2c14046ba464826cb5bb8b32639e0380e477e8cdddfea11d9b429fccddaca49c",
+      "work/ram/ram_001/implementation/report_unconstrained_timing.hold.rpt": "a7199d762a2bfff75440657d7c3f3c3aba28e678cb0d7e172995e689e078d1f3",
+      "work/ram/ram_001/implementation/report_unconstrained_timing.setup.rpt": "4630c79791d7773493ca0086c6f045bdc434fffa1baf61491cca3ebd69ddb111",
+      "work/ram/ram_001/implementation/vpr_stdout.log": "8c69be4e47dd54ad632c5c1cf006edf93507aa80a5d0ea74768c0be454cbecec"
+    },
+    "synthesis_run": {
+      "returncode": 0,
+      "elapsed_seconds": 0.12311259099988092
+    },
+    "packing_run": {
+      "returncode": 0,
+      "elapsed_seconds": 0.6750640029999886
+    },
+    "implementation_run": {
+      "returncode": 0,
+      "elapsed_seconds": 15.268794894999928
+    }
+  }
+}

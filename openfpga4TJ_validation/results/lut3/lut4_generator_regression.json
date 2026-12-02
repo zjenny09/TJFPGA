@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "scope": "Generate LUT4_001 in an isolated copy using the extracted fabric helpers; production LUT4 files never written",
+  "tool_exit_code": 0,
+  "elapsed_seconds": 23.679567700019106,
+  "output_equivalence": {
+    "design.bit": true,
+    "expected.csv": true,
+    "fix_pins.place": true,
+    "pin_constraints.xml": true
+  }
+}

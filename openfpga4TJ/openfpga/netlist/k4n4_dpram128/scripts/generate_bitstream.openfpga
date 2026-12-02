@@ -1,0 +1,32 @@
+# Complete OpenFPGA script for bitstream generation
+# SRC already generated, need VPR first
+
+# Step 1: VPR with channel width 36
+vpr arch/vpr_arch.xml intermediate/alu8_mem256_top.blif --device 6x6 --constant_net_method route --route_chan_width 36
+
+# Step 2: Read OpenFPGA architecture
+read_openfpga_arch -f arch/openfpga_arch.xml
+read_openfpga_simulation_setting -f arch/simulation.xml
+
+# Step 3: Link architecture
+link_openfpga_arch --sort_gsb_chan_node_in_edges
+
+# Step 4: Check netlist naming
+check_netlist_naming_conflict --fix
+
+# Step 5: LUT truth table fixup
+lut_truth_table_fixup
+
+# Step 6: Build fabric with existing fabric_key (no need to write new one)
+build_fabric --compress_routing --load_fabric_key arch/fabric_key.xml
+
+# Step 7: Repack design
+repack
+
+# Step 8: Build bitstream
+build_architecture_bitstream --write_file bitstream/fabric_independent_bitstream.xml
+build_fabric_bitstream
+write_fabric_bitstream --file bitstream/fabric_bitstream.bit --format plain_text
+
+# Exit
+exit

@@ -1,0 +1,4 @@
+logical_ram,bank,ram_x,ram_y,physical_path,packed_cluster,physical_address_bit_order,physical_data_bit_order,output_gpio
+ram_0,0,2,5,grid_memory_2__5_.logical_tile_memory_mode_memory__0.logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp_0.dpram_16x8_0_,data_out[0],3;2;1;0,7;6;5;4;3;2;1;0,48;49;50;51;52;53;54;55
+ram_1,1,2,1,grid_memory_2__1_.logical_tile_memory_mode_memory__0.logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp_0.dpram_16x8_0_,data_out[8],3;2;1;0,7;6;5;4;3;2;1;0,56;57;58;59;60;61;62;63
+ram_2,2,2,3,grid_memory_2__3_.logical_tile_memory_mode_memory__0.logical_tile_memory_mode_mem_16x8_dp__mem_16x8_dp_0.dpram_16x8_0_,data_out[16],3;2;1;0,7;6;5;4;3;2;1;0,64;65;66;67;68;69;70;71

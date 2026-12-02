@@ -1,0 +1,64 @@
+# Yosys synthesis script for alu8_mem256_top
+# Usage: yosys regenerate_blif.ys
+
+# Read design files
+read_verilog benchmarks/alu8.v benchmarks/mem256.v benchmarks/alu8_mem256_top.v
+
+# Read cell simulation models
+read_verilog -lib yosys_techlib/k4n4_mem64_cell_sim.v
+
+# Set hierarchy
+hierarchy -check -top alu8_mem256_top
+
+# Synthesis flow
+proc
+flatten
+tribuf -logic
+opt_expr
+opt_clean
+deminout
+opt -nodffe -nosdff
+
+opt_expr
+opt_clean
+check
+opt -nodffe -nosdff
+wreduce -keepdc
+peepopt
+pmuxtree
+opt_clean
+
+share
+opt -nodffe -nosdff
+fsm
+opt -fast
+memory -nomap
+opt_clean
+
+# BRAM mapping
+memory_bram -rules yosys_techlib/k4n4_mem64_bram.txt
+techmap -map yosys_techlib/k4n4_mem64_bram_map.v
+opt -fast -mux_undef -undriven -fine -nodffe -nosdff
+memory_map
+opt -undriven -fine -nodffe -nosdff
+
+# DFF mapping (decompose DFFE)
+simplemap
+techmap -map yosys_techlib/k4n4_dff_map.v
+opt_expr -mux_undef
+opt_merge
+opt_dff -nodffe -nosdff
+opt_clean
+opt -nodffe -nosdff
+
+# LUT mapping
+techmap
+opt -fast -nodffe -nosdff
+abc -lut 4
+opt -fast -nodffe -nosdff
+
+# Final cleanup and output
+hierarchy -check
+stat
+opt_clean -purge
+write_blif intermediate/alu8_mem256_top.blif

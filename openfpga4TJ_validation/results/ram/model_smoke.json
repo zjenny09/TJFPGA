@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "scope": "Frozen actual memory wrapper + unmodified dpram128.v model, not a substitute RAM implementation",
+  "address_bit_order": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "data_bit_order": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "logical_addresses_checked": 16,
+  "logical_data_bit_positions_checked": 8,
+  "synchronous_read": true,
+  "same_address_read_first": true,
+  "read_enable_hold": true,
+  "write_enable_inhibit": true,
+  "high_falling_low_hold": true,
+  "model_sha256": "ab2b7bc59d95129add5417d1133bd1b9ea24acba853b25ef606c2f2174741b35",
+  "output": "RAM_MODEL_PASS address_mappings=16 data_bit_mappings=8 read_first=1 enable_hold=1 edge_hold=1"
+}

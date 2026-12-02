@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "pass": true,
+  "generated_utc": "2026-11-25T01:07:26.691888+00:00",
+  "document_version": "v2.0",
+  "resource_vector_version": "v1.0",
+  "scope": "Documentation-only revision (v2.0): focused on test intent, fault targeting, and concise engineering guidance; 24 cases and acceptance evidence unchanged.",
+  "archive": {
+    "file": "openfpga4TJ_resource_vectors_v1.0.zip",
+    "sha256": "63a1a9c10d1003b801e302bbf30ac00f5b5b57240054474e0207d1c0b5fa6fed",
+    "bytes": 13973293,
+    "sha256_size_crc_verified": true,
+    "external_sidecar_compared": true,
+    "verification_report": "archive_verification.json"
+  },
+  "document_check": "document_render_check.json",
+  "payload_comparison": {
+    "prior_archive": "D:\\openFPGA\\openfpga4TJ_resource_delivery\\openfpga4TJ_resource_vectors_v1.0.zip",
+    "prior_archive_sha256": "6237e84a437253d940559c193c355a870b9970f28abd0834a45a346e86f78ccb",
+    "same_member_inventory": true,
+    "file_count_excluding_manifest": 1346,
+    "unchanged_payload_files": 1342,
+    "changed_files": [
+      "openfpga4TJ_validation/README.md",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.docx",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.md",
+      "openfpga4TJ_validation/docs/resource_vector_manual_zh.pdf"
+    ],
+    "all_24_case_summaries_identical": true,
+    "external_inventory_csv_byte_identical": true
+  }
+}
